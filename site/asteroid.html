@@ -9,7 +9,7 @@
   <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-GD7LT48Y79');</script>
   <title>Asteroid occultation · Occult</title>
   <meta name="description" content="One asteroid occultation: the path on a map, how close it passes you, a finder chart, and the path as KML.">
-  <link rel="canonical" href="https://occult.alokm.com/asteroid">
+  
   <meta property="og:title" content="Asteroid occultation · Occult">
   <meta property="og:description" content="One asteroid occultation: the path on a map, how close it passes you, a finder chart, and the path as KML.">
   <meta property="og:type" content="article">
@@ -292,6 +292,11 @@
   META.cities = window.OccultCities || {};      // js/cities-<audience>.js, loaded just before this script
   var RAD = Math.PI / 180, params = new URLSearchParams(location.search);
   var id = params.get('e') || '', ym = id.slice(0, 7);
+  // the page's only canonical, set at once and from here alone: with a static /asteroid in the HTML as well, Google took
+  // that one whenever it skipped the script, and folded every event into a duplicate of one page
+  var canon = document.createElement('link'), base = location.origin + location.pathname.replace(/\.html$/, '');
+  canon.rel = 'canonical'; canon.href = base + (id ? '?e=' + encodeURIComponent(id) : '');
+  document.head.appendChild(canon);
   var ev = null, LOC = null, map = null, me = null, ticks = null, world = null, stns = null, SKY = null, play = null;
   var BAND_F = [0, 0.35, 0.62, 0.82, 0.94, 1];       // the ribbons the band is shaded in, as fractions of its half width
   var STATION_F = [-0.8, -0.4, 0, 0.4, 0.8];         // where a line of observers would stand across it
@@ -323,7 +328,7 @@
   function describe() {
     // one page serves every event, so the crawler needs telling which one this is — and told to ignore the pin in the
     // URL, or every spot anyone ever shared would be a page of its own
-    var url = location.origin + location.pathname.replace(/\.html$/, '') + '?e=' + encodeURIComponent(id);   // as the sitemap lists it
+    var url = canon.href;                                               // as the sitemap lists it
     var d = '(' + ev.asteroid.number + ') ' + ev.asteroid.name + ' hides a magnitude ' + F.r1(ev.star.v) + ' star on '
           + ev.el.t0.slice(0, 10) + ': the path across India on a map, how close it passes you, a finder chart, and the path as KML.';
     [['link[rel="canonical"]', 'href', url], ['meta[name="description"]', 'content', d],
@@ -335,6 +340,7 @@
   }
 
   function fail() {
+    canon.href = base;                                                  // a bogus id is not a page of its own
     el('ev-main').innerHTML = '<h1>Event not found</h1><p class="sub">That occultation is not on the site.</p>'
       + '<p><a href="/#asteroids">All asteroid months →</a></p>';
   }

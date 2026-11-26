@@ -1024,6 +1024,11 @@ EVENT_JS = r"""
   META.cities = window.OccultCities || {};      // js/cities-<audience>.js, loaded just before this script
   var RAD = Math.PI / 180, params = new URLSearchParams(location.search);
   var id = params.get('e') || '', ym = id.slice(0, 7);
+  // the page's only canonical, set at once and from here alone: with a static /asteroid in the HTML as well, Google took
+  // that one whenever it skipped the script, and folded every event into a duplicate of one page
+  var canon = document.createElement('link'), base = location.origin + location.pathname.replace(/\.html$/, '');
+  canon.rel = 'canonical'; canon.href = base + (id ? '?e=' + encodeURIComponent(id) : '');
+  document.head.appendChild(canon);
   var ev = null, LOC = null, map = null, me = null, ticks = null, world = null, stns = null, SKY = null, play = null;
   var BAND_F = [0, 0.35, 0.62, 0.82, 0.94, 1];       // the ribbons the band is shaded in, as fractions of its half width
   var STATION_F = [-0.8, -0.4, 0, 0.4, 0.8];         // where a line of observers would stand across it
@@ -1055,7 +1060,7 @@ EVENT_JS = r"""
   function describe() {
     // one page serves every event, so the crawler needs telling which one this is — and told to ignore the pin in the
     // URL, or every spot anyone ever shared would be a page of its own
-    var url = location.origin + location.pathname.replace(/\.html$/, '') + '?e=' + encodeURIComponent(id);   // as the sitemap lists it
+    var url = canon.href;                                               // as the sitemap lists it
     var d = '(' + ev.asteroid.number + ') ' + ev.asteroid.name + ' hides a magnitude ' + F.r1(ev.star.v) + ' star on '
           + ev.el.t0.slice(0, 10) + ': the path across India on a map, how close it passes you, a finder chart, and the path as KML.';
     [['link[rel="canonical"]', 'href', url], ['meta[name="description"]', 'content', d],
@@ -1067,6 +1072,7 @@ EVENT_JS = r"""
   }
 
   function fail() {
+    canon.href = base;                                                  // a bogus id is not a page of its own
     el('ev-main').innerHTML = '<h1>Event not found</h1><p class="sub">That occultation is not on the site.</p>'
       + '<p><a href="/#asteroids">All asteroid months →</a></p>';
   }
@@ -1498,7 +1504,7 @@ def event_page(months, audience, geo):
     meta = {"months": {ym: url for ym, url in months.items()}, "monthLabels": {ym: f"{MONTHS[int(ym[5:]) - 1]} {ym[:4]}" for ym in months},
             "bbox": geo["bbox"], "defaultPlace": list(DEFAULT_PLACE), "world": world_url()}
     page = head(f"Asteroid occultation · {SITE_NAME}", desc, "/asteroid",
-                extra=f"<style>{AST_CSS}{CHART_CSS}{EVENT_CSS}</style>", og="ast")
+                extra=f"<style>{AST_CSS}{CHART_CSS}{EVENT_CSS}</style>", og="ast", canonical=False)
     body = EVENT_TEMPLATE
     for k, v in {"__PLACE__": esc(DEFAULT_PLACE[0]), "__CITIES_JS__": cities_url(audience), "__SITE_JS__": site_js_url(),
                  "__META__": json.dumps(meta, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/"),

@@ -67,7 +67,12 @@ def test_sitemap_lists_every_asteroid_event():
     assert listed == want, (sorted(want - listed)[:5], sorted(listed - want)[:5])
     assert "&" not in xml.replace("&amp;", ""), "a bare ampersand would make the sitemap invalid XML"
     page = open(os.path.join(site, "asteroid.html")).read()
-    assert "'?e=' + encodeURIComponent(id)" in page and "rel=\"canonical\"" in page
+    assert "canon.href = base + (id ? '?e=' + encodeURIComponent(id)" in page
+    # and ONLY that one: a static canonical beside it made Google fold half the events into /asteroid
+    assert '<link rel="canonical"' not in page
+    headers = open(os.path.join(site, "_headers")).read()
+    for d in ("/data/*", "/kml/*"):
+        assert "X-Robots-Tag: noindex" in headers.split(d + "\n")[1].split("\n/")[0], d
 
 
 def test_place_never_rides_in_the_query():

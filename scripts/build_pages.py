@@ -716,7 +716,9 @@ def css_url():
     return asset("css/base.css", BASE_CSS.strip() + "\n")
 
 
-def head(title, desc, path, extra="", og="home"):
+def head(title, desc, path, extra="", og="home", canonical=True):
+    """`canonical=False` for a page whose script sets its own: Google reads the HTML's canonical OR the rendered one,
+    depending on whether it ran the JS that crawl, so a page must never carry two different ones."""
     url = f"{SITE}{path}"
     kind = {"occ": "t-occ", "ms": "t-ms", "ast": "t-ast", "jupiter": "t-jup", "saturn": "t-sat"}.get(og)
     return f"""<!DOCTYPE html>
@@ -730,7 +732,7 @@ def head(title, desc, path, extra="", og="home"):
   <script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag('js',new Date());gtag('config','{GA_ID}');</script>
   <title>{esc(title)}</title>
   <meta name="description" content="{esc(desc)}">
-  <link rel="canonical" href="{url}">
+  {f'<link rel="canonical" href="{url}">' if canonical else ''}
   <meta property="og:title" content="{esc(title)}">
   <meta property="og:description" content="{esc(desc)}">
   <meta property="og:type" content="article">
@@ -1889,12 +1891,13 @@ def build_index(seed, built, jup=(), ms=(), ast=()):
         "background_color": "#0c0f17", "theme_color": "#0c0f17", "categories": ["education", "utilities"],
         "icons": icons, "shortcuts": shortcuts}, ensure_ascii=False, indent=1) + "\n")
     write_sw()
-    # Cloudflare Pages: unhashed text stays short-lived; KML/GPX download; css, js and images long-lived (URLs carry ?v= hashes)
-    (OUT / "_headers").write_text("/*\n  Cache-Control: public, max-age=3600\n/data/*\n  Cache-Control: public, max-age=86400\n"
+    # Cloudflare Pages: unhashed text stays short-lived; KML/GPX download; data files and KML/GPX are noindex (Google had
+    # indexed KML downloads and crawled the month JSON as pages); css, js and images long-lived (URLs carry ?v= hashes)
+    (OUT / "_headers").write_text("/*\n  Cache-Control: public, max-age=3600\n/data/*\n  Cache-Control: public, max-age=86400\n  X-Robots-Tag: noindex\n"
                                   "/sw.js\n  Cache-Control: no-cache\n"
                                   "/css/*\n  Cache-Control: public, max-age=2592000\n"
                                   "/js/*\n  Cache-Control: public, max-age=2592000\n"
-                                  "/kml/*\n  Cache-Control: public, max-age=86400\n  Content-Disposition: attachment\n"
+                                  "/kml/*\n  Cache-Control: public, max-age=86400\n  Content-Disposition: attachment\n  X-Robots-Tag: noindex\n"
                                   "/img/*\n  Cache-Control: public, max-age=2592000\n"
                                   "/og/*\n  Cache-Control: public, max-age=2592000\n"
                                   "/icons/*\n  Cache-Control: public, max-age=2592000\n"

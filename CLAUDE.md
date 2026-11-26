@@ -32,6 +32,8 @@ Rules that are easy to break:
   every `?city=` / `?lat=&lon=` as a page of its own ("Alternate page with proper canonical tag"), one event page per
   city. It rides in the fragment (`#city=`, `#lat=&lon=`), which crawlers drop; the pages still read the old query form.
   `tests/test_pages.py` fails if a feed or page script writes it again.
+  `/data/*` and `/kml/*` are `X-Robots-Tag: noindex` (`_headers`): Google had indexed KML/GPX downloads and crawled
+  the month JSON as pages.
 - Every event JSON carries `elements` (~2 KB: degree-6 polynomials of the Moon/target/Sun GCRS
   vectors over the ±3 h window, the ITRS rotation at t0, Earth's velocity). The page's JS solves any
   lat/lon from them — light-time and aberration included — and the generator asserts the element
@@ -275,8 +277,10 @@ Rules that are easy to break:
   northern one. **One event page for all of them**: `site/asteroid.html` (built once) draws whichever event `?e=<id>` names —
   the month comes from the id's first 7 characters, and it fetches that month's data file. Month cards link to it; there
   is deliberately NO page per event — but the sitemap lists every one of them (`ids` off each month page's return, ~950 URLs
-  of 1,070), since a crawler cannot guess an id, and on load the page rewrites `<link rel="canonical">`, the description and
-  `og:url` to `/asteroid?e=<id>` — the id ALONE: strip `.html` and never include the pin, or every spot anyone shared would
+  of 1,070), since a crawler cannot guess an id. The HTML carries NO canonical (`head(..., canonical=False)`): the
+  script adds the only one at once, `/asteroid?e=<id>` (plain `/asteroid` for a bogus id), and sets the description and
+  `og:url` to match. With a static `/asteroid` beside it, Search Console showed Google taking whichever it saw that
+  crawl, so half the events became duplicates of one page. Canonical is `/asteroid?e=<id>` — the id ALONE: strip `.html` and never include the pin, or every spot anyone shared would
   claim to be a page of its own. A bogus id leaves the generic canonical alone. Social scrapers don't run JS, so shared links
   still preview as the generic asteroid card; only renderers (Google) see the per-event head. It is the site's ONLY third-party dependency: Leaflet from cdnjs (SRI-pinned) and
   OpenStreetMap tiles. **Path colours are Occult4's**, asked for by an IOTA observer: green centre line, blue edges of the
