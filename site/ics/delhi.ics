@@ -10,32 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Asia/Kolkata
 BEGIN:VEVENT
-UID:star-d586c2dcffb4-delhi@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261115T150638Z
-DTEND:20261115T150838Z
-SUMMARY:The Moon hides 4 Cap · mag 5.9
-DESCRIPTION:4 Cap (magnitude 5.9) disappears at 20:36:38 at the dark limb I
- ST\, seen from Delhi.\nThe Moon is 18° up in the SW · dark sky. Binocula
- rs show it.\nEvery occultation this month\, for anywhere: https://occult.a
- lokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:star-df77dcdc2351-delhi@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261116T161852Z
-DTEND:20261116T162052Z
-SUMMARY:The Moon hides HR 8083 · mag 6.2
-DESCRIPTION:HR 8083 (magnitude 6.2) disappears at 21:48:52 at the dark limb
-  IST\, seen from Delhi.\nThe Moon is 16° up in the WSW · dark sky. Binoc
- ulars show it.\nEvery occultation this month\, for anywhere: https://occul
- t.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:star-7bfcdb2ac267-delhi@occult.alokm.com
 DTSTAMP:20261101T000000Z
 DTSTART:20261128T202725Z
@@ -919,8 +893,8 @@ SUMMARY:The Moon occults Antares
 DESCRIPTION:Antares disappears at 04:02:29 and reappears at 05:04:14 IST\, 
  seen from Delhi.\nThe Moon is 2° up in the ESE · dark sky.\nTimes agains
  t the real lunar limb.\nMap\, timings and the view at the Moon's edge: htt
- ps://occult.alokm.com/antares-2028-01-22?city=Delhi
-URL:https://occult.alokm.com/antares-2028-01-22?city=Delhi
+ ps://occult.alokm.com/antares-2028-01-22#city=Delhi
+URL:https://occult.alokm.com/antares-2028-01-22#city=Delhi
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -937,8 +911,8 @@ SUMMARY:The Moon occults Alcyone
 DESCRIPTION:Alcyone disappears at 19:38:43 and reappears at 20:39:51 IST\, 
  seen from Delhi.\nThe Moon is 36° up in the W · dark sky.\nTimes against
   the real lunar limb.\nMap\, timings and the view at the Moon's edge: http
- s://occult.alokm.com/alcyone-2028-03-30?city=Delhi
-URL:https://occult.alokm.com/alcyone-2028-03-30?city=Delhi
+ s://occult.alokm.com/alcyone-2028-03-30#city=Delhi
+URL:https://occult.alokm.com/alcyone-2028-03-30#city=Delhi
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -955,8 +929,8 @@ SUMMARY:The Moon occults Antares
 DESCRIPTION:Antares disappears at 04:32:30 and reappears at 05:56:20 IST\, 
  seen from Delhi.\nThe Moon is 33° up in the SSW · dark sky.\nTimes again
  st the real lunar limb.\nMap\, timings and the view at the Moon's edge: ht
- tps://occult.alokm.com/antares-2028-04-12?city=Delhi
-URL:https://occult.alokm.com/antares-2028-04-12?city=Delhi
+ tps://occult.alokm.com/antares-2028-04-12#city=Delhi
+URL:https://occult.alokm.com/antares-2028-04-12#city=Delhi
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -973,8 +947,8 @@ SUMMARY:The Moon occults Mercury
 DESCRIPTION:Mercury disappears at 09:33:43 and reappears at 09:57:41 IST\, 
  seen from Delhi.\nThe Moon is 38° up in the SSE · daylight\, Sun +29°.\
  nTimes against the real lunar limb.\nMap\, timings and the view at the Moo
- n's edge: https://occult.alokm.com/mercury-2029-02-11?city=Delhi
-URL:https://occult.alokm.com/mercury-2029-02-11?city=Delhi
+ n's edge: https://occult.alokm.com/mercury-2029-02-11#city=Delhi
+URL:https://occult.alokm.com/mercury-2029-02-11#city=Delhi
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

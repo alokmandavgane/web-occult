@@ -10,19 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Asia/Makassar
 BEGIN:VEVENT
-UID:star-af61beba6caa-makassar-id@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261106T201629Z
-DTEND:20261106T201829Z
-SUMMARY:The Moon hides ψ Vir · mag 4.7
-DESCRIPTION:ψ Vir (magnitude 4.7) reappears at 04:16:29 at the dark limb W
- ITA\, seen from Makassar\, ID.\nThe Moon is 6° up in the E · dark sky. B
- inoculars show it.\nEvery occultation this month\, for anywhere: https://o
- ccult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:star-3862771b72a0-makassar-id@occult.alokm.com
 DTSTAMP:20261101T000000Z
 DTSTART:20261122T173617Z
@@ -448,9 +435,9 @@ SUMMARY:The Moon occults Antares
 DESCRIPTION:Antares disappears at 07:41:04 and reappears at 09:25:31 WITA\,
   seen from Makassar\, ID.\nThe Moon is 66° up in the SSE · daylight\, Su
  n +22°.\nTimes for the Moon's mean limb\, ±2 s.\nMap\, timings and the v
- iew at the Moon's edge: https://occult.alokm.com/antares-2028-01-22?lat=-5
+ iew at the Moon's edge: https://occult.alokm.com/antares-2028-01-22#lat=-5
  .1486&lon=119.4319
-URL:https://occult.alokm.com/antares-2028-01-22?lat=-5.1486&lon=119.4319
+URL:https://occult.alokm.com/antares-2028-01-22#lat=-5.1486&lon=119.4319
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

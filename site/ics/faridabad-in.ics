@@ -10,32 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Asia/Kolkata
 BEGIN:VEVENT
-UID:star-d586c2dcffb4-faridabad-in@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261115T150600Z
-DTEND:20261115T150800Z
-SUMMARY:The Moon hides 4 Cap · mag 5.9
-DESCRIPTION:4 Cap (magnitude 5.9) disappears at 20:36:00 at the dark limb I
- ST\, seen from Faridabad\, IN.\nThe Moon is 18° up in the SW · dark sky.
-  Binoculars show it.\nEvery occultation this month\, for anywhere: https:/
- /occult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:star-df77dcdc2351-faridabad-in@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261116T161806Z
-DTEND:20261116T162006Z
-SUMMARY:The Moon hides HR 8083 · mag 6.2
-DESCRIPTION:HR 8083 (magnitude 6.2) disappears at 21:48:06 at the dark limb
-  IST\, seen from Faridabad\, IN.\nThe Moon is 16° up in the WSW · dark s
- ky. Binoculars show it.\nEvery occultation this month\, for anywhere: http
- s://occult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:star-7bfcdb2ac267-faridabad-in@occult.alokm.com
 DTSTAMP:20261101T000000Z
 DTSTART:20261128T202740Z
@@ -923,9 +897,9 @@ SUMMARY:The Moon occults Antares
 DESCRIPTION:Antares disappears at 04:02:20 and reappears at 05:04:21 IST\, 
  seen from Faridabad\, IN.\nThe Moon is 2° up in the ESE · dark sky.\nTim
  es for the Moon's mean limb\, ±2 s.\nMap\, timings and the view at the Mo
- on's edge: https://occult.alokm.com/antares-2028-01-22?lat=28.4112&lon=77.
+ on's edge: https://occult.alokm.com/antares-2028-01-22#lat=28.4112&lon=77.
  3132
-URL:https://occult.alokm.com/antares-2028-01-22?lat=28.4112&lon=77.3132
+URL:https://occult.alokm.com/antares-2028-01-22#lat=28.4112&lon=77.3132
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -942,9 +916,9 @@ SUMMARY:The Moon occults Alcyone
 DESCRIPTION:Alcyone disappears at 19:39:19 and reappears at 20:39:56 IST\, 
  seen from Faridabad\, IN.\nThe Moon is 36° up in the W · dark sky.\nTime
  s for the Moon's mean limb\, ±2 s.\nMap\, timings and the view at the Moo
- n's edge: https://occult.alokm.com/alcyone-2028-03-30?lat=28.4112&lon=77.3
+ n's edge: https://occult.alokm.com/alcyone-2028-03-30#lat=28.4112&lon=77.3
  132
-URL:https://occult.alokm.com/alcyone-2028-03-30?lat=28.4112&lon=77.3132
+URL:https://occult.alokm.com/alcyone-2028-03-30#lat=28.4112&lon=77.3132
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -961,9 +935,9 @@ SUMMARY:The Moon occults Antares
 DESCRIPTION:Antares disappears at 04:33:00 and reappears at 05:56:32 IST\, 
  seen from Faridabad\, IN.\nThe Moon is 33° up in the SSW · dark sky.\nTi
  mes for the Moon's mean limb\, ±2 s.\nMap\, timings and the view at the M
- oon's edge: https://occult.alokm.com/antares-2028-04-12?lat=28.4112&lon=77
+ oon's edge: https://occult.alokm.com/antares-2028-04-12#lat=28.4112&lon=77
  .3132
-URL:https://occult.alokm.com/antares-2028-04-12?lat=28.4112&lon=77.3132
+URL:https://occult.alokm.com/antares-2028-04-12#lat=28.4112&lon=77.3132
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -980,9 +954,9 @@ SUMMARY:The Moon occults Mercury
 DESCRIPTION:Mercury disappears at 09:36:20 and reappears at 09:55:16 IST\, 
  seen from Faridabad\, IN.\nThe Moon is 38° up in the SSE · daylight\, Su
  n +30°.\nTimes for the Moon's mean limb\, ±2 s.\nMap\, timings and the v
- iew at the Moon's edge: https://occult.alokm.com/mercury-2029-02-11?lat=28
+ iew at the Moon's edge: https://occult.alokm.com/mercury-2029-02-11#lat=28
  .4112&lon=77.3132
-URL:https://occult.alokm.com/mercury-2029-02-11?lat=28.4112&lon=77.3132
+URL:https://occult.alokm.com/mercury-2029-02-11#lat=28.4112&lon=77.3132
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

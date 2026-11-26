@@ -10,78 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Asia/Kolkata
 BEGIN:VEVENT
-UID:ast-2026-11-12-980-anacostia-515776-imphal@occult.alokm.com
-DTSTAMP:20260916T023050Z
-DTSTART:20261112T143257Z
-DTEND:20261112T144257Z
-SUMMARY:(980) Anacostia hides a mag 11.1 star · 98% chance
-DESCRIPTION:(980) Anacostia hides a magnitude 11.1 star\, seen from Imphal.
- \nYou're inside the path\, 13 km from the centre line. The star vanishes f
- or up to 9.4 s.\nChance of an occultation here: 98%\, allowing for the pat
- h's 1σ of 12 km.\nClosest approach 20:07:57 IST\, give or take 3 s. The s
- tar is 22° up in the ENE · dark sky.\nIt fades 1.2 magnitudes for up to 
- 9.9 s on the centre line\, and the path is 75 km wide\, give or take 12 km
- .\nThe map\, the finder chart and the path as KML: https://occult.alokm.co
- m/asteroid?e=2026-11-12-980-anacostia-515776
-URL:https://occult.alokm.com/asteroid?e=2026-11-12-980-anacostia-515776
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:(980) Anacostia hides a mag 11.1 star · 98% chance
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:ast-2026-11-13-3278-behounek-873664-imphal@occult.alokm.com
-DTSTAMP:20260916T023050Z
-DTSTART:20261113T112255Z
-DTEND:20261113T113255Z
-SUMMARY:(3278) Behounek hides a mag 12.4 star (just outside the path) · 25
- % chance
-DESCRIPTION:(3278) Behounek hides a magnitude 12.4 star\, seen from Imphal.
- \nThe edge is 20 km to the NNW. A miss is likely\, but an edge timing is v
- ery valuable.\nChance of an occultation here: 25%\, allowing for the path'
- s 1σ of 29 km.\nClosest approach 16:57:55 IST\, give or take 1 s. The sta
- r is 21° up in the SW · dusk.\nIt fades 5.2 magnitudes for up to 0.8 s o
- n the centre line\, and the path is 31 km wide\, give or take 29 km.\nThe 
- map\, the finder chart and the path as KML: https://occult.alokm.com/aster
- oid?e=2026-11-13-3278-behounek-873664
-URL:https://occult.alokm.com/asteroid?e=2026-11-13-3278-behounek-873664
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:(3278) Behounek hides a mag 12.4 star (just outside the path) 
- · 25% chance
-TRIGGER:-PT105M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:star-330d88035812-imphal@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261115T145942Z
-DTEND:20261115T150142Z
-SUMMARY:The Moon hides 4 Cap · mag 5.9
-DESCRIPTION:4 Cap (magnitude 5.9) disappears at 20:29:42 at the dark limb I
- ST\, seen from Imphal.\nThe Moon is 8° up in the WSW · dark sky. Binocul
- ars show it.\nEvery occultation this month\, for anywhere: https://occult.
- alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:star-adcdf24b5a38-imphal@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261116T160800Z
-DTEND:20261116T161000Z
-SUMMARY:The Moon hides HR 8083 · mag 6.2
-DESCRIPTION:HR 8083 (magnitude 6.2) disappears at 21:38:00 at the dark limb
-  IST\, seen from Imphal.\nThe Moon is 6° up in the WSW · dark sky. Binoc
- ulars show it.\nEvery occultation this month\, for anywhere: https://occul
- t.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:ast-2026-11-20-1209-pumma-768640-imphal@occult.alokm.com
 DTSTAMP:20260916T023050Z
 DTSTART:20261120T151455Z
@@ -1092,8 +1020,8 @@ SUMMARY:The Moon occults Antares
 DESCRIPTION:Antares disappears at 04:20:04 and reappears at 05:15:05 IST\, 
  seen from Imphal.\nThe Moon is 19° up in the SE · dark sky.\nTimes again
  st the real lunar limb.\nMap\, timings and the view at the Moon's edge: ht
- tps://occult.alokm.com/antares-2028-01-22?city=Imphal
-URL:https://occult.alokm.com/antares-2028-01-22?city=Imphal
+ tps://occult.alokm.com/antares-2028-01-22#city=Imphal
+URL:https://occult.alokm.com/antares-2028-01-22#city=Imphal
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1110,8 +1038,8 @@ SUMMARY:The Moon occults Alcyone
 DESCRIPTION:Alcyone disappears at 19:50:57 and reappears at 20:47:46 IST\, 
  seen from Imphal.\nThe Moon is 18° up in the WNW · dark sky.\nTimes agai
  nst the real lunar limb.\nMap\, timings and the view at the Moon's edge: h
- ttps://occult.alokm.com/alcyone-2028-03-30?city=Imphal
-URL:https://occult.alokm.com/alcyone-2028-03-30?city=Imphal
+ ttps://occult.alokm.com/alcyone-2028-03-30#city=Imphal
+URL:https://occult.alokm.com/alcyone-2028-03-30#city=Imphal
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1128,8 +1056,8 @@ SUMMARY:The Moon occults Antares
 DESCRIPTION:Antares disappears at 05:18:43 and reappears at 06:11:48 IST\, 
  seen from Imphal.\nThe Moon is 23° up in the SW · daylight\, Sun +5°.\n
  Times against the real lunar limb.\nMap\, timings and the view at the Moon
- 's edge: https://occult.alokm.com/antares-2028-04-12?city=Imphal
-URL:https://occult.alokm.com/antares-2028-04-12?city=Imphal
+ 's edge: https://occult.alokm.com/antares-2028-04-12#city=Imphal
+URL:https://occult.alokm.com/antares-2028-04-12#city=Imphal
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

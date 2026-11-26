@@ -10,32 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Asia/Kolkata
 BEGIN:VEVENT
-UID:star-40069a8dc2bd-rasapudipalem-in@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261115T145227Z
-DTEND:20261115T145427Z
-SUMMARY:The Moon hides 4 Cap · mag 5.9
-DESCRIPTION:4 Cap (magnitude 5.9) disappears at 20:22:27 at the dark limb I
- ST\, seen from Rasapūdipalem\, IN.\nThe Moon is 22° up in the WSW · dar
- k sky. Binoculars show it.\nEvery occultation this month\, for anywhere: h
- ttps://occult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:star-f9251c774aec-rasapudipalem-in@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261116T160120Z
-DTEND:20261116T160320Z
-SUMMARY:The Moon hides HR 8083 · mag 6.2
-DESCRIPTION:HR 8083 (magnitude 6.2) disappears at 21:31:20 at the dark limb
-  IST\, seen from Rasapūdipalem\, IN.\nThe Moon is 19° up in the WSW · d
- ark sky. Binoculars show it.\nEvery occultation this month\, for anywhere:
-  https://occult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:ast-2026-11-24-2220-hicks-669568-rasapudipalem-in@occult.alokm.com
 DTSTAMP:20260916T023050Z
 DTSTART:20261124T193233Z
@@ -934,9 +908,9 @@ SUMMARY:The Moon occults Antares
 DESCRIPTION:Antares disappears at 03:59:21 and reappears at 05:11:53 IST\, 
  seen from Rasapūdipalem\, IN.\nThe Moon is 12° up in the ESE · dark sky
  .\nTimes for the Moon's mean limb\, ±2 s.\nMap\, timings and the view at 
- the Moon's edge: https://occult.alokm.com/antares-2028-01-22?lat=17.7331&l
+ the Moon's edge: https://occult.alokm.com/antares-2028-01-22#lat=17.7331&l
  on=83.3162
-URL:https://occult.alokm.com/antares-2028-01-22?lat=17.7331&lon=83.3162
+URL:https://occult.alokm.com/antares-2028-01-22#lat=17.7331&lon=83.3162
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -953,9 +927,9 @@ SUMMARY:The Moon occults Alcyone
 DESCRIPTION:Alcyone disappears at 20:11:31 and reappears at 20:33:54 IST\, 
  seen from Rasapūdipalem\, IN.\nThe Moon is 21° up in the WNW · dark sky
  .\nTimes for the Moon's mean limb\, ±2 s.\nMap\, timings and the view at 
- the Moon's edge: https://occult.alokm.com/alcyone-2028-03-30?lat=17.7331&l
+ the Moon's edge: https://occult.alokm.com/alcyone-2028-03-30#lat=17.7331&l
  on=83.3162
-URL:https://occult.alokm.com/alcyone-2028-03-30?lat=17.7331&lon=83.3162
+URL:https://occult.alokm.com/alcyone-2028-03-30#lat=17.7331&lon=83.3162
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -972,9 +946,9 @@ SUMMARY:The Moon occults Antares
 DESCRIPTION:Antares disappears at 05:08:22 and reappears at 05:57:09 IST\, 
  seen from Rasapūdipalem\, IN.\nThe Moon is 36° up in the SW · dusk.\nTi
  mes for the Moon's mean limb\, ±2 s.\nMap\, timings and the view at the M
- oon's edge: https://occult.alokm.com/antares-2028-04-12?lat=17.7331&lon=83
+ oon's edge: https://occult.alokm.com/antares-2028-04-12#lat=17.7331&lon=83
  .3162
-URL:https://occult.alokm.com/antares-2028-04-12?lat=17.7331&lon=83.3162
+URL:https://occult.alokm.com/antares-2028-04-12#lat=17.7331&lon=83.3162
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

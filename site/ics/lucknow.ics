@@ -10,54 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Asia/Kolkata
 BEGIN:VEVENT
-UID:ast-2026-11-13-16194-roderick-432064-lucknow@occult.alokm.com
-DTSTAMP:20260916T023050Z
-DTSTART:20261113T140105Z
-DTEND:20261113T141105Z
-SUMMARY:(16194) Roderick hides a mag 11.9 star · 40% chance
-DESCRIPTION:(16194) Roderick hides a magnitude 11.9 star\, seen from Luckno
- w.\nYou're inside the path\, 4 km from the centre line. The star vanishes 
- for up to 1.3 s.\nChance of an occultation here: 40%\, allowing for the pa
- th's 1σ of 18 km.\nClosest approach 19:36:05 IST\, give or take 1 s. The 
- star is 29° up in the ESE · dark sky.\nIt fades 6.1 magnitudes for up to
-  1.3 s on the centre line\, and the path is 19 km wide\, give or take 18 k
- m.\nThe map\, the finder chart and the path as KML: https://occult.alokm.c
- om/asteroid?e=2026-11-13-16194-roderick-432064
-URL:https://occult.alokm.com/asteroid?e=2026-11-13-16194-roderick-432064
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:(16194) Roderick hides a mag 11.9 star · 40% chance
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:star-c54d2bc4b626-lucknow@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261115T150106Z
-DTEND:20261115T150306Z
-SUMMARY:The Moon hides 4 Cap · mag 5.9
-DESCRIPTION:4 Cap (magnitude 5.9) disappears at 20:31:06 at the dark limb I
- ST\, seen from Lucknow.\nThe Moon is 17° up in the SW · dark sky. Binocu
- lars show it.\nEvery occultation this month\, for anywhere: https://occult
- .alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:star-70b7640acf5c-lucknow@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261116T161206Z
-DTEND:20261116T161406Z
-SUMMARY:The Moon hides HR 8083 · mag 6.2
-DESCRIPTION:HR 8083 (magnitude 6.2) disappears at 21:42:06 at the dark limb
-  IST\, seen from Lucknow.\nThe Moon is 15° up in the WSW · dark sky. Bin
- oculars show it.\nEvery occultation this month\, for anywhere: https://occ
- ult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:star-04e2fc8b954f-lucknow@occult.alokm.com
 DTSTAMP:20261101T000000Z
 DTSTART:20261127T162839Z
@@ -927,8 +879,8 @@ SUMMARY:The Moon occults Antares
 DESCRIPTION:Antares disappears at 04:03:24 and reappears at 05:06:42 IST\, 
  seen from Lucknow.\nThe Moon is 6° up in the SE · dark sky.\nTimes again
  st the real lunar limb.\nMap\, timings and the view at the Moon's edge: ht
- tps://occult.alokm.com/antares-2028-01-22?city=Lucknow
-URL:https://occult.alokm.com/antares-2028-01-22?city=Lucknow
+ tps://occult.alokm.com/antares-2028-01-22#city=Lucknow
+URL:https://occult.alokm.com/antares-2028-01-22#city=Lucknow
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -945,8 +897,8 @@ SUMMARY:The Moon occults Alcyone
 DESCRIPTION:Alcyone disappears at 19:44:21 and reappears at 20:42:42 IST\, 
  seen from Lucknow.\nThe Moon is 31° up in the WNW · dark sky.\nTimes aga
  inst the real lunar limb.\nMap\, timings and the view at the Moon's edge: 
- https://occult.alokm.com/alcyone-2028-03-30?city=Lucknow
-URL:https://occult.alokm.com/alcyone-2028-03-30?city=Lucknow
+ https://occult.alokm.com/alcyone-2028-03-30#city=Lucknow
+URL:https://occult.alokm.com/alcyone-2028-03-30#city=Lucknow
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -963,8 +915,8 @@ SUMMARY:The Moon occults Antares
 DESCRIPTION:Antares disappears at 04:43:48 and reappears at 06:02:15 IST\, 
  seen from Lucknow.\nThe Moon is 32° up in the SSW · dark sky.\nTimes aga
  inst the real lunar limb.\nMap\, timings and the view at the Moon's edge: 
- https://occult.alokm.com/antares-2028-04-12?city=Lucknow
-URL:https://occult.alokm.com/antares-2028-04-12?city=Lucknow
+ https://occult.alokm.com/antares-2028-04-12#city=Lucknow
+URL:https://occult.alokm.com/antares-2028-04-12#city=Lucknow
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

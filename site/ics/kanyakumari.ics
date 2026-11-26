@@ -10,76 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Asia/Kolkata
 BEGIN:VEVENT
-UID:ast-2026-11-08-21-lutetia-955328-kanyakumari@occult.alokm.com
-DTSTAMP:20260916T023050Z
-DTSTART:20261108T135547Z
-DTEND:20261108T140547Z
-SUMMARY:(21) Lutetia hides a mag 11.9 star · 83% chance
-DESCRIPTION:(21) Lutetia hides a magnitude 11.9 star\, seen from Kanyakumar
- i.\nYou're inside the path\, 34 km from the centre line. The star vanishes
-  for up to 2.0 s.\nChance of an occultation here: 83%\, allowing for the p
- ath's 1σ of 18 km.\nClosest approach 19:30:47 IST\, give or take 0 s. The
-  star is 26° up in the WSW · dark sky.\nIt fades 0.9 magnitudes for up t
- o 2.5 s on the centre line\, and the path is 98 km wide\, give or take 18 
- km.\nThe map\, the finder chart and the path as KML: https://occult.alokm.
- com/asteroid?e=2026-11-08-21-lutetia-955328
-URL:https://occult.alokm.com/asteroid?e=2026-11-08-21-lutetia-955328
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:(21) Lutetia hides a mag 11.9 star · 83% chance
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:ast-2026-11-13-2223-sarpedon-405760-kanyakumari@occult.alokm.com
-DTSTAMP:20260916T023050Z
-DTSTART:20261113T200700Z
-DTEND:20261113T201700Z
-SUMMARY:(2223) Sarpedon hides a mag 12.7 star · 68% chance
-DESCRIPTION:(2223) Sarpedon hides a magnitude 12.7 star\, seen from Kanyaku
- mari.\nYou're inside the path\, 21 km from the centre line. The star vanis
- hes for up to 4.5 s.\nChance of an occultation here: 68%\, allowing for th
- e path's 1σ of 33 km.\nClosest approach 01:42:00 IST\, give or take 3 s. 
- The star is 79° up in the ENE · dark sky.\nIt fades 3.9 magnitudes for u
- p to 5.4 s on the centre line\, and the path is 77 km wide\, give or take 
- 33 km.\nThe map\, the finder chart and the path as KML: https://occult.alo
- km.com/asteroid?e=2026-11-13-2223-sarpedon-405760
-URL:https://occult.alokm.com/asteroid?e=2026-11-13-2223-sarpedon-405760
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:(2223) Sarpedon hides a mag 12.7 star · 68% chance
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:star-068f53b8255f-kanyakumari@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261115T144139Z
-DTEND:20261115T144339Z
-SUMMARY:The Moon hides 4 Cap · mag 5.9
-DESCRIPTION:4 Cap (magnitude 5.9) disappears at 20:11:39 at the dark limb I
- ST\, seen from Kanyakumari.\nThe Moon is 34° up in the WSW · dark sky. B
- inoculars show it.\nEvery occultation this month\, for anywhere: https://o
- ccult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:star-117e9431a73c-kanyakumari@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261116T155102Z
-DTEND:20261116T155302Z
-SUMMARY:The Moon hides HR 8083 · mag 6.2
-DESCRIPTION:HR 8083 (magnitude 6.2) disappears at 21:21:02 at the dark limb
-  IST\, seen from Kanyakumari.\nThe Moon is 31° up in the WSW · dark sky.
-  Binoculars show it.\nEvery occultation this month\, for anywhere: https:/
- /occult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:star-e16152102b28-kanyakumari@occult.alokm.com
 DTSTAMP:20261101T000000Z
 DTSTART:20261127T163536Z
@@ -881,8 +811,8 @@ SUMMARY:The Moon occults Antares
 DESCRIPTION:Antares disappears at 04:06:42 and reappears at 04:58:33 IST\, 
  seen from Kanyakumari.\nThe Moon is 14° up in the ESE · dark sky.\nTimes
   against the real lunar limb.\nMap\, timings and the view at the Moon's ed
- ge: https://occult.alokm.com/antares-2028-01-22?city=Kanyakumari
-URL:https://occult.alokm.com/antares-2028-01-22?city=Kanyakumari
+ ge: https://occult.alokm.com/antares-2028-01-22#city=Kanyakumari
+URL:https://occult.alokm.com/antares-2028-01-22#city=Kanyakumari
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

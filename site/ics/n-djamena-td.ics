@@ -10,19 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Africa/Ndjamena
 BEGIN:VEVENT
-UID:star-b68694f1e09d-n-djamena-td@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261114T182100Z
-DTEND:20261114T182300Z
-SUMMARY:The Moon hides 51 Sgr · mag 5.7
-DESCRIPTION:51 Sgr (magnitude 5.7) disappears at 19:21:00 at the dark limb 
- WAT\, seen from N'Djamena\, TD.\nThe Moon is 29° up in the SW · dark sky
- . Binoculars show it.\nEvery occultation this month\, for anywhere: https:
- //occult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:star-b64e1b9c4586-n-djamena-td@occult.alokm.com
 DTSTAMP:20261201T000000Z
 DTSTART:20261202T042406Z
@@ -345,9 +332,9 @@ SUMMARY:The Moon occults Mars
 DESCRIPTION:Mars disappears at 12:00:28 and reappears at 13:56:37 WAT\, see
  n from N'Djamena\, TD.\nThe Moon is 50° up in the SSE · daylight\, Sun +
  55°.\nTimes against the real lunar limb.\nMap\, timings and the view at t
- he Moon's edge: https://occult.alokm.com/mars-2027-12-29?city=N%27Djamena%
+ he Moon's edge: https://occult.alokm.com/mars-2027-12-29#city=N%27Djamena%
  2C%20TD
-URL:https://occult.alokm.com/mars-2027-12-29?city=N%27Djamena%2C%20TD
+URL:https://occult.alokm.com/mars-2027-12-29#city=N%27Djamena%2C%20TD
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

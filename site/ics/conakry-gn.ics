@@ -10,19 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Africa/Conakry
 BEGIN:VEVENT
-UID:star-7bb22fc8e6de-conakry-gn@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261113T194429Z
-DTEND:20261113T194629Z
-SUMMARY:The Moon hides φ Sgr · mag 3.1
-DESCRIPTION:φ Sgr (magnitude 3.1) reappears at 19:44:29 at the bright limb
-  GMT\, seen from Conakry\, GN.\nThe Moon is 27° up in the SW · dark sky.
-  Binoculars show it.\nEvery occultation this month\, for anywhere: https:/
- /occult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:star-e9f07ac19fb1-conakry-gn@occult.alokm.com
 DTSTAMP:20261201T000000Z
 DTSTART:20261202T033115Z
@@ -319,9 +306,9 @@ SUMMARY:The Moon occults Mars
 DESCRIPTION:Mars disappears at 09:49:15 and reappears at 11:20:36 GMT\, see
  n from Conakry\, GN.\nThe Moon is 18° up in the ESE · daylight\, Sun +34
  °.\nTimes against the real lunar limb.\nMap\, timings and the view at the
-  Moon's edge: https://occult.alokm.com/mars-2027-12-29?city=Conakry%2C%20G
+  Moon's edge: https://occult.alokm.com/mars-2027-12-29#city=Conakry%2C%20G
  N
-URL:https://occult.alokm.com/mars-2027-12-29?city=Conakry%2C%20GN
+URL:https://occult.alokm.com/mars-2027-12-29#city=Conakry%2C%20GN
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -338,9 +325,9 @@ SUMMARY:The Moon occults Alcyone
 DESCRIPTION:Alcyone disappears at 11:01:14 and reappears at 11:58:59 GMT\, 
  seen from Conakry\, GN.\nThe Moon is 16° up in the ENE · daylight\, Sun 
  +60°.\nTimes for the Moon's mean limb\, ±2 s.\nMap\, timings and the vie
- w at the Moon's edge: https://occult.alokm.com/alcyone-2028-03-30?lat=9.53
+ w at the Moon's edge: https://occult.alokm.com/alcyone-2028-03-30#lat=9.53
  80&lon=-13.6773
-URL:https://occult.alokm.com/alcyone-2028-03-30?lat=9.5380&lon=-13.6773
+URL:https://occult.alokm.com/alcyone-2028-03-30#lat=9.5380&lon=-13.6773
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

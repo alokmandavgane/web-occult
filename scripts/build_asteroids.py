@@ -1030,7 +1030,10 @@ EVENT_JS = r"""
   var stnOn = false, stnPts = [];
   var el = function (x) { return document.getElementById(x); };
   // a shared link carries a spot: it sets this page, but never overwrites the reader's own saved place
-  var qlat = parseFloat(params.get('lat')), qlon = parseFloat(params.get('lon'));
+  // the spot rides in the fragment (#lat=&lon=), so the crawler sees one URL per event; older ?lat=&lon= links still work
+  var spot = new URLSearchParams(location.hash.slice(1));
+  if (!spot.get('lat')) spot = params;
+  var qlat = parseFloat(spot.get('lat')), qlon = parseFloat(spot.get('lon'));
   if (isFinite(qlat) && isFinite(qlon)) LOC = { lat: qlat, lon: qlon, label: placeName(qlat, qlon, META.cities) };
   if (!LOC) { try { var sl = JSON.parse(localStorage.getItem('occult-loc')); if (sl && isFinite(sl.lat)) LOC = sl; } catch (e) {} }
   if (!LOC) LOC = { lat: META.defaultPlace[1], lon: META.defaultPlace[2], label: META.defaultPlace[0] };
@@ -1330,7 +1333,7 @@ EVENT_JS = r"""
   }
 
   function syncUrl() {
-    var q = '?e=' + encodeURIComponent(id) + '&lat=' + LOC.lat.toFixed(4) + '&lon=' + LOC.lon.toFixed(4);
+    var q = '?e=' + encodeURIComponent(id) + '#lat=' + LOC.lat.toFixed(4) + '&lon=' + LOC.lon.toFixed(4);
     try { history.replaceState(null, '', q); } catch (e) {}
     el('spot-coords').textContent = LOC.lat.toFixed(4) + ', ' + LOC.lon.toFixed(4);
     el('spot-url').value = location.origin + location.pathname + q;

@@ -10,80 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Asia/Kolkata
 BEGIN:VEVENT
-UID:ast-2026-11-12-980-anacostia-515776-kohima@occult.alokm.com
-DTSTAMP:20260916T023050Z
-DTSTART:20261112T143249Z
-DTEND:20261112T144249Z
-SUMMARY:(980) Anacostia hides a mag 11.1 star (just outside the path) · 40
- % chance
-DESCRIPTION:(980) Anacostia hides a magnitude 11.1 star\, seen from Kohima.
- \nThe edge is 3 km to the SE. A miss is likely\, but an edge timing is ver
- y valuable.\nChance of an occultation here: 40%\, allowing for the path's 
- 1σ of 12 km.\nClosest approach 20:07:49 IST\, give or take 3 s. The star 
- is 23° up in the ENE · dark sky.\nIt fades 1.2 magnitudes for up to 9.9 
- s on the centre line\, and the path is 75 km wide\, give or take 12 km.\nT
- he map\, the finder chart and the path as KML: https://occult.alokm.com/as
- teroid?e=2026-11-12-980-anacostia-515776
-URL:https://occult.alokm.com/asteroid?e=2026-11-12-980-anacostia-515776
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:(980) Anacostia hides a mag 11.1 star (just outside the path) 
- · 40% chance
-TRIGGER:-PT90M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:ast-2026-11-13-3278-behounek-873664-kohima@occult.alokm.com
-DTSTAMP:20260916T023050Z
-DTSTART:20261113T112254Z
-DTEND:20261113T113254Z
-SUMMARY:(3278) Behounek hides a mag 12.4 star (just outside the path) · 27
- % chance
-DESCRIPTION:(3278) Behounek hides a magnitude 12.4 star\, seen from Kohima.
- \nThe edge is 16 km to the SSE. A miss is likely\, but an edge timing is v
- ery valuable.\nChance of an occultation here: 27%\, allowing for the path'
- s 1σ of 29 km.\nClosest approach 16:57:54 IST\, give or take 1 s. The sta
- r is 21° up in the SW · dusk.\nIt fades 5.2 magnitudes for up to 0.8 s o
- n the centre line\, and the path is 31 km wide\, give or take 29 km.\nThe 
- map\, the finder chart and the path as KML: https://occult.alokm.com/aster
- oid?e=2026-11-13-3278-behounek-873664
-URL:https://occult.alokm.com/asteroid?e=2026-11-13-3278-behounek-873664
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:(3278) Behounek hides a mag 12.4 star (just outside the path) 
- · 27% chance
-TRIGGER:-PT105M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:star-2406bac40ee1-kohima@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261115T150003Z
-DTEND:20261115T150203Z
-SUMMARY:The Moon hides 4 Cap · mag 5.9
-DESCRIPTION:4 Cap (magnitude 5.9) disappears at 20:30:03 at the dark limb I
- ST\, seen from Kohima.\nThe Moon is 8° up in the WSW · dark sky. Binocul
- ars show it.\nEvery occultation this month\, for anywhere: https://occult.
- alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:star-adcdf24b5a38-kohima@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261116T160835Z
-DTEND:20261116T161035Z
-SUMMARY:The Moon hides HR 8083 · mag 6.2
-DESCRIPTION:HR 8083 (magnitude 6.2) disappears at 21:38:35 at the dark limb
-  IST\, seen from Kohima.\nThe Moon is 5° up in the WSW · dark sky. Binoc
- ulars show it.\nEvery occultation this month\, for anywhere: https://occul
- t.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:ast-2026-11-20-25842-25842-033024-kohima@occult.alokm.com
 DTSTAMP:20260916T023050Z
 DTSTART:20261120T133039Z
@@ -1002,8 +928,8 @@ SUMMARY:The Moon occults Antares
 DESCRIPTION:Antares disappears at 04:22:30 and reappears at 05:13:23 IST\, 
  seen from Kohima.\nThe Moon is 19° up in the SE · dark sky.\nTimes again
  st the real lunar limb.\nMap\, timings and the view at the Moon's edge: ht
- tps://occult.alokm.com/antares-2028-01-22?city=Kohima
-URL:https://occult.alokm.com/antares-2028-01-22?city=Kohima
+ tps://occult.alokm.com/antares-2028-01-22#city=Kohima
+URL:https://occult.alokm.com/antares-2028-01-22#city=Kohima
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1020,8 +946,8 @@ SUMMARY:The Moon occults Alcyone
 DESCRIPTION:Alcyone disappears at 19:49:51 and reappears at 20:47:27 IST\, 
  seen from Kohima.\nThe Moon is 18° up in the WNW · dark sky.\nTimes agai
  nst the real lunar limb.\nMap\, timings and the view at the Moon's edge: h
- ttps://occult.alokm.com/alcyone-2028-03-30?city=Kohima
-URL:https://occult.alokm.com/alcyone-2028-03-30?city=Kohima
+ ttps://occult.alokm.com/alcyone-2028-03-30#city=Kohima
+URL:https://occult.alokm.com/alcyone-2028-03-30#city=Kohima
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1038,8 +964,8 @@ SUMMARY:The Moon occults Antares
 DESCRIPTION:Antares disappears at 05:17:08 and reappears at 06:12:37 IST\, 
  seen from Kohima.\nThe Moon is 22° up in the SW · daylight\, Sun +5°.\n
  Times against the real lunar limb.\nMap\, timings and the view at the Moon
- 's edge: https://occult.alokm.com/antares-2028-04-12?city=Kohima
-URL:https://occult.alokm.com/antares-2028-04-12?city=Kohima
+ 's edge: https://occult.alokm.com/antares-2028-04-12#city=Kohima
+URL:https://occult.alokm.com/antares-2028-04-12#city=Kohima
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

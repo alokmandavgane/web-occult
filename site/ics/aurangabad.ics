@@ -10,32 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Asia/Kolkata
 BEGIN:VEVENT
-UID:star-0a31d17a4258-aurangabad@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261115T145031Z
-DTEND:20261115T145231Z
-SUMMARY:The Moon hides 4 Cap · mag 5.9
-DESCRIPTION:4 Cap (magnitude 5.9) disappears at 20:20:31 at the dark limb I
- ST\, seen from Aurangabad.\nThe Moon is 27° up in the SW · dark sky. Bin
- oculars show it.\nEvery occultation this month\, for anywhere: https://occ
- ult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:star-f9251c774aec-aurangabad@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261116T160100Z
-DTEND:20261116T160300Z
-SUMMARY:The Moon hides HR 8083 · mag 6.2
-DESCRIPTION:HR 8083 (magnitude 6.2) disappears at 21:31:00 at the dark limb
-  IST\, seen from Aurangabad.\nThe Moon is 25° up in the WSW · dark sky. 
- Binoculars show it.\nEvery occultation this month\, for anywhere: https://
- occult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:star-201773baa04c-aurangabad@occult.alokm.com
 DTSTAMP:20261101T000000Z
 DTSTART:20261127T163206Z
@@ -984,8 +958,8 @@ SUMMARY:The Moon occults Antares
 DESCRIPTION:Antares disappears at 03:56:45 and reappears at 05:03:32 IST\, 
  seen from Aurangabad.\nThe Moon is 4° up in the ESE · dark sky.\nTimes a
  gainst the real lunar limb.\nMap\, timings and the view at the Moon's edge
- : https://occult.alokm.com/antares-2028-01-22?city=Aurangabad
-URL:https://occult.alokm.com/antares-2028-01-22?city=Aurangabad
+ : https://occult.alokm.com/antares-2028-01-22#city=Aurangabad
+URL:https://occult.alokm.com/antares-2028-01-22#city=Aurangabad
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1002,8 +976,8 @@ SUMMARY:The Moon occults Antares
 DESCRIPTION:Antares disappears at 04:38:52 and reappears at 05:51:19 IST\, 
  seen from Aurangabad.\nThe Moon is 41° up in the SSW · dark sky.\nTimes 
  against the real lunar limb.\nMap\, timings and the view at the Moon's edg
- e: https://occult.alokm.com/antares-2028-04-12?city=Aurangabad
-URL:https://occult.alokm.com/antares-2028-04-12?city=Aurangabad
+ e: https://occult.alokm.com/antares-2028-04-12#city=Aurangabad
+URL:https://occult.alokm.com/antares-2028-04-12#city=Aurangabad
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

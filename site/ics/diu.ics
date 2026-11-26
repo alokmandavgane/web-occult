@@ -10,32 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Asia/Kolkata
 BEGIN:VEVENT
-UID:star-ae4dbaa57416-diu@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261115T145111Z
-DTEND:20261115T145311Z
-SUMMARY:The Moon hides 4 Cap · mag 5.9
-DESCRIPTION:4 Cap (magnitude 5.9) disappears at 20:21:11 at the dark limb I
- ST\, seen from Diu.\nThe Moon is 30° up in the SW · dark sky. Binoculars
-  show it.\nEvery occultation this month\, for anywhere: https://occult.alo
- km.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:star-2b489e34c2ac-diu@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261116T160210Z
-DTEND:20261116T160410Z
-SUMMARY:The Moon hides HR 8083 · mag 6.2
-DESCRIPTION:HR 8083 (magnitude 6.2) disappears at 21:32:10 at the dark limb
-  IST\, seen from Diu.\nThe Moon is 28° up in the SW · dark sky. Binocula
- rs show it.\nEvery occultation this month\, for anywhere: https://occult.a
- lokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:ast-2026-11-26-2342-lebedev-909248-diu@occult.alokm.com
 DTSTAMP:20260916T023050Z
 DTSTART:20261126T215419Z
@@ -992,8 +966,8 @@ SUMMARY:The Moon occults Antares
 DESCRIPTION:Antares disappears at 03:56:35 and reappears at 05:00:01 IST\, 
  seen from Diu.\nThe Moon is 0° up in the ESE · dark sky.\nTimes against 
  the real lunar limb.\nMap\, timings and the view at the Moon's edge: https
- ://occult.alokm.com/antares-2028-01-22?city=Diu
-URL:https://occult.alokm.com/antares-2028-01-22?city=Diu
+ ://occult.alokm.com/antares-2028-01-22#city=Diu
+URL:https://occult.alokm.com/antares-2028-01-22#city=Diu
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1010,8 +984,8 @@ SUMMARY:The Moon occults Antares
 DESCRIPTION:Antares disappears at 04:25:01 and reappears at 05:43:52 IST\, 
  seen from Diu.\nThe Moon is 42° up in the S · dark sky.\nTimes against t
  he real lunar limb.\nMap\, timings and the view at the Moon's edge: https:
- //occult.alokm.com/antares-2028-04-12?city=Diu
-URL:https://occult.alokm.com/antares-2028-04-12?city=Diu
+ //occult.alokm.com/antares-2028-04-12#city=Diu
+URL:https://occult.alokm.com/antares-2028-04-12#city=Diu
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

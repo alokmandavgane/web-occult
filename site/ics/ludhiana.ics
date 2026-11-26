@@ -10,74 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Asia/Kolkata
 BEGIN:VEVENT
-UID:ast-2026-11-12-1911-schubart-238336-ludhiana@occult.alokm.com
-DTSTAMP:20260916T023050Z
-DTSTART:20261112T130037Z
-DTEND:20261112T131037Z
-SUMMARY:(1911) Schubart hides a mag 10.7 star · 60% chance
-DESCRIPTION:(1911) Schubart hides a magnitude 10.7 star\, seen from Ludhian
- a.\nYou're inside the path\, 20 km from the centre line. The star vanishes
-  for up to 2.1 s.\nChance of an occultation here: 60%\, allowing for the p
- ath's 1σ of 37 km.\nClosest approach 18:35:37 IST\, give or take 1 s. The
-  star is 27° up in the SW · dark sky.\nIt fades 6.9 magnitudes for up to
-  2.3 s on the centre line\, and the path is 67 km wide\, give or take 37 k
- m.\nThe map\, the finder chart and the path as KML: https://occult.alokm.c
- om/asteroid?e=2026-11-12-1911-schubart-238336
-URL:https://occult.alokm.com/asteroid?e=2026-11-12-1911-schubart-238336
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:(1911) Schubart hides a mag 10.7 star · 60% chance
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:ast-2026-11-13-3179-beruti-311104-ludhiana@occult.alokm.com
-DTSTAMP:20260916T023050Z
-DTSTART:20261113T000020Z
-DTEND:20261113T001020Z
-SUMMARY:(3179) Beruti hides a mag 12.0 star (just outside the path) · 14% 
- chance
-DESCRIPTION:(3179) Beruti hides a magnitude 12.0 star\, seen from Ludhiana.
- \nThe edge is 20 km to the NNE. A miss is likely\, but an edge timing is v
- ery valuable.\nChance of an occultation here: 14%\, allowing for the path'
- s 1σ of 20 km.\nClosest approach 05:35:20 IST\, give or take 1 s. The sta
- r is 55° up in the SE · dark sky.\nIt fades 5.4 magnitudes for up to 0.8
-  s on the centre line\, and the path is 21 km wide\, give or take 20 km.\n
- The map\, the finder chart and the path as KML: https://occult.alokm.com/a
- steroid?e=2026-11-13-3179-beruti-311104
-URL:https://occult.alokm.com/asteroid?e=2026-11-13-3179-beruti-311104
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:(3179) Beruti hides a mag 12.0 star (just outside the path) · 
- 14% chance
-TRIGGER:-PT105M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:ast-2026-11-16-59-elpis-114880-ludhiana@occult.alokm.com
-DTSTAMP:20260916T023050Z
-DTSTART:20261116T190255Z
-DTEND:20261116T191255Z
-SUMMARY:(59) Elpis hides a mag 12.9 star · 95% chance
-DESCRIPTION:(59) Elpis hides a magnitude 12.9 star\, seen from Ludhiana.\nY
- ou're inside the path\, 46 km from the centre line. The star vanishes for 
- up to 24.4 s.\nChance of an occultation here: 95%\, allowing for the path'
- s 1σ of 27 km.\nClosest approach 00:37:55 IST\, give or take 2 s. The sta
- r is 51° up in the ESE · dark sky.\nIt fades 0.4 magnitudes for up to 28
- .6 s on the centre line\, and the path is 165 km wide\, give or take 27 km
- .\nThe map\, the finder chart and the path as KML: https://occult.alokm.co
- m/asteroid?e=2026-11-16-59-elpis-114880
-URL:https://occult.alokm.com/asteroid?e=2026-11-16-59-elpis-114880
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:(59) Elpis hides a mag 12.9 star · 95% chance
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:star-e86efccedf4c-ludhiana@occult.alokm.com
 DTSTAMP:20261101T000000Z
 DTSTART:20261128T202402Z
@@ -949,8 +881,8 @@ SUMMARY:The Moon occults Antares
 DESCRIPTION:Antares disappears at 04:04:32 and reappears at 05:02:58 IST\, 
  seen from Ludhiana.\nThe Moon is 0° up in the ESE · dark sky.\nTimes aga
  inst the real lunar limb.\nMap\, timings and the view at the Moon's edge: 
- https://occult.alokm.com/antares-2028-01-22?city=Ludhiana
-URL:https://occult.alokm.com/antares-2028-01-22?city=Ludhiana
+ https://occult.alokm.com/antares-2028-01-22#city=Ludhiana
+URL:https://occult.alokm.com/antares-2028-01-22#city=Ludhiana
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -967,8 +899,8 @@ SUMMARY:The Moon occults Alcyone
 DESCRIPTION:Alcyone disappears at 19:33:25 and reappears at 20:38:27 IST\, 
  seen from Ludhiana.\nThe Moon is 39° up in the W · dusk.\nTimes against 
  the real lunar limb.\nMap\, timings and the view at the Moon's edge: https
- ://occult.alokm.com/alcyone-2028-03-30?city=Ludhiana
-URL:https://occult.alokm.com/alcyone-2028-03-30?city=Ludhiana
+ ://occult.alokm.com/alcyone-2028-03-30#city=Ludhiana
+URL:https://occult.alokm.com/alcyone-2028-03-30#city=Ludhiana
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -985,8 +917,8 @@ SUMMARY:The Moon occults Antares
 DESCRIPTION:Antares disappears at 04:27:22 and reappears at 05:52:59 IST\, 
  seen from Ludhiana.\nThe Moon is 31° up in the SSW · dark sky.\nTimes ag
  ainst the real lunar limb.\nMap\, timings and the view at the Moon's edge:
-  https://occult.alokm.com/antares-2028-04-12?city=Ludhiana
-URL:https://occult.alokm.com/antares-2028-04-12?city=Ludhiana
+  https://occult.alokm.com/antares-2028-04-12#city=Ludhiana
+URL:https://occult.alokm.com/antares-2028-04-12#city=Ludhiana
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1003,8 +935,8 @@ SUMMARY:The Moon occults Mercury
 DESCRIPTION:Mercury disappears at 09:21:17 and reappears at 10:11:07 IST\, 
  seen from Ludhiana.\nThe Moon is 34° up in the SSE · daylight\, Sun +24
  °.\nTimes against the real lunar limb.\nMap\, timings and the view at the
-  Moon's edge: https://occult.alokm.com/mercury-2029-02-11?city=Ludhiana
-URL:https://occult.alokm.com/mercury-2029-02-11?city=Ludhiana
+  Moon's edge: https://occult.alokm.com/mercury-2029-02-11#city=Ludhiana
+URL:https://occult.alokm.com/mercury-2029-02-11#city=Ludhiana
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

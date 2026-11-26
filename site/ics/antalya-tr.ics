@@ -10,19 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Europe/Istanbul
 BEGIN:VEVENT
-UID:star-5db0fb0e287b-antalya-tr@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261116T193208Z
-DTEND:20261116T193408Z
-SUMMARY:The Moon hides HR 8122 · mag 6.1
-DESCRIPTION:HR 8122 (magnitude 6.1) disappears at 22:32:08 at the dark limb
-  +03\, seen from Antalya\, TR.\nThe Moon is 11° up in the WSW · dark sky
- . Binoculars show it.\nEvery occultation this month\, for anywhere: https:
- //occult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:star-f1e88ddd8732-antalya-tr@occult.alokm.com
 DTSTAMP:20261101T000000Z
 DTSTART:20261130T220651Z
@@ -436,9 +423,9 @@ SUMMARY:The Moon occults Mars
 DESCRIPTION:Mars disappears at 15:19:03 and reappears at 16:39:22 +03\, see
  n from Antalya\, TR.\nThe Moon is 29° up in the SSW · daylight\, Sun +21
  °.\nTimes against the real lunar limb.\nMap\, timings and the view at the
-  Moon's edge: https://occult.alokm.com/mars-2027-12-29?city=Antalya%2C%20T
+  Moon's edge: https://occult.alokm.com/mars-2027-12-29#city=Antalya%2C%20T
  R
-URL:https://occult.alokm.com/mars-2027-12-29?city=Antalya%2C%20TR
+URL:https://occult.alokm.com/mars-2027-12-29#city=Antalya%2C%20TR
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -455,9 +442,9 @@ SUMMARY:The Moon occults Alcyone
 DESCRIPTION:Alcyone disappears at 15:27:11 and reappears at 16:54:07 +03\, 
  seen from Antalya\, TR.\nThe Moon is 74° up in the SE · daylight\, Sun +
  43°.\nTimes for the Moon's mean limb\, ±2 s.\nMap\, timings and the view
-  at the Moon's edge: https://occult.alokm.com/alcyone-2028-03-30?lat=36.90
+  at the Moon's edge: https://occult.alokm.com/alcyone-2028-03-30#lat=36.90
  81&lon=30.6956
-URL:https://occult.alokm.com/alcyone-2028-03-30?lat=36.9081&lon=30.6956
+URL:https://occult.alokm.com/alcyone-2028-03-30#lat=36.9081&lon=30.6956
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -474,9 +461,9 @@ SUMMARY:The Moon occults Antares
 DESCRIPTION:Antares disappears at 00:39:22 and reappears at 01:43:37 +03\, 
  seen from Antalya\, TR.\nThe Moon is 11° up in the SE · dark sky.\nTimes
   for the Moon's mean limb\, ±2 s.\nMap\, timings and the view at the Moon
- 's edge: https://occult.alokm.com/antares-2028-04-12?lat=36.9081&lon=30.69
+ 's edge: https://occult.alokm.com/antares-2028-04-12#lat=36.9081&lon=30.69
  56
-URL:https://occult.alokm.com/antares-2028-04-12?lat=36.9081&lon=30.6956
+URL:https://occult.alokm.com/antares-2028-04-12#lat=36.9081&lon=30.6956
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -494,8 +481,8 @@ DESCRIPTION:Mercury reappears at 06:42:46 +03\, seen from Antalya\, TR.\nTh
  e Moon rises during the occultation: only the reappearance is above the ho
  rizon.\nThe Moon is 2° up in the ESE · dark sky.\nTimes for the Moon's m
  ean limb\, ±2 s.\nMap\, timings and the view at the Moon's edge: https://
- occult.alokm.com/mercury-2029-02-11?lat=36.9081&lon=30.6956
-URL:https://occult.alokm.com/mercury-2029-02-11?lat=36.9081&lon=30.6956
+ occult.alokm.com/mercury-2029-02-11#lat=36.9081&lon=30.6956
+URL:https://occult.alokm.com/mercury-2029-02-11#lat=36.9081&lon=30.6956
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

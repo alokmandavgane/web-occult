@@ -10,32 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Asia/Kolkata
 BEGIN:VEVENT
-UID:star-068f53b8255f-cannanore@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261115T144126Z
-DTEND:20261115T144326Z
-SUMMARY:The Moon hides 4 Cap · mag 5.9
-DESCRIPTION:4 Cap (magnitude 5.9) disappears at 20:11:26 at the dark limb I
- ST\, seen from Cannanore.\nThe Moon is 34° up in the SW · dark sky. Bino
- culars show it.\nEvery occultation this month\, for anywhere: https://occu
- lt.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:star-117e9431a73c-cannanore@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261116T155132Z
-DTEND:20261116T155332Z
-SUMMARY:The Moon hides HR 8083 · mag 6.2
-DESCRIPTION:HR 8083 (magnitude 6.2) disappears at 21:21:32 at the dark limb
-  IST\, seen from Cannanore.\nThe Moon is 31° up in the WSW · dark sky. B
- inoculars show it.\nEvery occultation this month\, for anywhere: https://o
- ccult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:ast-2026-11-23-3565-ojima-690624-cannanore@occult.alokm.com
 DTSTAMP:20260916T023050Z
 DTSTART:20261123T160737Z
@@ -1234,8 +1208,8 @@ SUMMARY:The Moon occults Antares
 DESCRIPTION:Antares disappears at 04:01:43 and reappears at 04:59:04 IST\, 
  seen from Cannanore.\nThe Moon is 9° up in the ESE · dark sky.\nTimes ag
  ainst the real lunar limb.\nMap\, timings and the view at the Moon's edge:
-  https://occult.alokm.com/antares-2028-01-22?city=Cannanore
-URL:https://occult.alokm.com/antares-2028-01-22?city=Cannanore
+  https://occult.alokm.com/antares-2028-01-22#city=Cannanore
+URL:https://occult.alokm.com/antares-2028-01-22#city=Cannanore
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1252,8 +1226,8 @@ SUMMARY:The Moon occults Antares
 DESCRIPTION:Antares disappears at 05:09:17 and reappears at 05:28:51 IST\, 
  seen from Cannanore.\nThe Moon is 45° up in the SSW · dark sky.\nTimes a
  gainst the real lunar limb.\nMap\, timings and the view at the Moon's edge
- : https://occult.alokm.com/antares-2028-04-12?city=Cannanore
-URL:https://occult.alokm.com/antares-2028-04-12?city=Cannanore
+ : https://occult.alokm.com/antares-2028-04-12#city=Cannanore
+URL:https://occult.alokm.com/antares-2028-04-12#city=Cannanore
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

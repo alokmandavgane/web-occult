@@ -10,43 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Asia/Jakarta
 BEGIN:VEVENT
-UID:ast-2026-11-13-3024-hainan-451840-medan-id@occult.alokm.com
-DTSTAMP:20260916T023050Z
-DTSTART:20261113T212635Z
-DTEND:20261113T213635Z
-SUMMARY:(3024) Hainan hides a mag 11.8 star (just outside the path) · 26% 
- chance
-DESCRIPTION:(3024) Hainan hides a magnitude 11.8 star\, seen from Medan\, I
- D.\nThe edge is 12 km to the WSW. A miss is likely\, but an edge timing is
-  very valuable.\nChance of an occultation here: 26%\, allowing for the pat
- h's 1σ of 19 km.\nClosest approach 04:31:35 WIB\, give or take 2 s. The s
- tar is 54° up in the N · dark sky.\nIt fades 4.7 magnitudes for up to 4.
- 6 s on the centre line\, and the path is 37 km wide\, give or take 19 km.\
- nThe map\, the finder chart and the path as KML: https://occult.alokm.com/
- asteroid?e=2026-11-13-3024-hainan-451840
-URL:https://occult.alokm.com/asteroid?e=2026-11-13-3024-hainan-451840
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:(3024) Hainan hides a mag 11.8 star (just outside the path) · 
- 26% chance
-TRIGGER:-PT105M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:star-f732b8b41312-medan-id@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261116T153111Z
-DTEND:20261116T153311Z
-SUMMARY:The Moon hides θ Cap · mag 4.1
-DESCRIPTION:θ Cap (magnitude 4.1) disappears at 22:31:11 at the dark limb 
- WIB\, seen from Medan\, ID.\nThe Moon is 17° up in the WSW · dark sky. B
- inoculars show it.\nEvery occultation this month\, for anywhere: https://o
- ccult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:star-45ce274ab539-medan-id@occult.alokm.com
 DTSTAMP:20261101T000000Z
 DTSTART:20261127T163741Z
@@ -651,8 +614,8 @@ SUMMARY:The Moon occults Antares
 DESCRIPTION:Antares disappears at 05:48:32 and reappears at 07:15:34 WIB\, 
  seen from Medan\, ID.\nThe Moon is 36° up in the SE · dark sky.\nTimes f
  or the Moon's mean limb\, ±2 s.\nMap\, timings and the view at the Moon's
-  edge: https://occult.alokm.com/antares-2028-01-22?lat=3.5833&lon=98.6667
-URL:https://occult.alokm.com/antares-2028-01-22?lat=3.5833&lon=98.6667
+  edge: https://occult.alokm.com/antares-2028-01-22#lat=3.5833&lon=98.6667
+URL:https://occult.alokm.com/antares-2028-01-22#lat=3.5833&lon=98.6667
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

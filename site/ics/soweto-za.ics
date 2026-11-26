@@ -10,19 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Africa/Johannesburg
 BEGIN:VEVENT
-UID:star-d6d8352cc5ac-soweto-za@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261114T203656Z
-DTEND:20261114T203856Z
-SUMMARY:The Moon hides 53 Sgr · mag 6.3
-DESCRIPTION:53 Sgr (magnitude 6.3) disappears at 22:36:56 at the dark limb 
- SAST\, seen from Soweto\, ZA.\nThe Moon is 5° up in the WSW · dark sky. 
- Binoculars show it.\nEvery occultation this month\, for anywhere: https://
- occult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:star-bb0c3d3ff571-soweto-za@occult.alokm.com
 DTSTAMP:20261101T000000Z
 DTSTART:20261125T013814Z
@@ -241,9 +228,9 @@ SUMMARY:The Moon occults Jupiter
 DESCRIPTION:Jupiter disappears at 14:55:15 and reappears at 15:51:55 SAST\,
   seen from Soweto\, ZA.\nThe Moon is 6° up in the ENE · daylight\, Sun +
  36°.\nTimes against the real lunar limb.\nMap\, timings and the view at t
- he Moon's edge: https://occult.alokm.com/jupiter-2027-04-15?city=Soweto%2C
+ he Moon's edge: https://occult.alokm.com/jupiter-2027-04-15#city=Soweto%2C
  %20ZA
-URL:https://occult.alokm.com/jupiter-2027-04-15?city=Soweto%2C%20ZA
+URL:https://occult.alokm.com/jupiter-2027-04-15#city=Soweto%2C%20ZA
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -486,8 +473,8 @@ SUMMARY:The Moon occults Mars
 DESCRIPTION:Mars disappears at 19:03:40 and reappears at 20:04:10 SAST\, se
  en from Soweto\, ZA.\nThe Moon is 42° up in the W · dusk.\nTimes against
   the real lunar limb.\nMap\, timings and the view at the Moon's edge: http
- s://occult.alokm.com/mars-2029-10-11?city=Soweto%2C%20ZA
-URL:https://occult.alokm.com/mars-2029-10-11?city=Soweto%2C%20ZA
+ s://occult.alokm.com/mars-2029-10-11#city=Soweto%2C%20ZA
+URL:https://occult.alokm.com/mars-2029-10-11#city=Soweto%2C%20ZA
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

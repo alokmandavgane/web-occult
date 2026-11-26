@@ -10,76 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Asia/Kolkata
 BEGIN:VEVENT
-UID:star-07172256d3e7-champa@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261115T145522Z
-DTEND:20261115T145722Z
-SUMMARY:The Moon hides 4 Cap · mag 5.9
-DESCRIPTION:4 Cap (magnitude 5.9) disappears at 20:25:22 at the dark limb I
- ST\, seen from Champa.\nThe Moon is 20° up in the SW · dark sky. Binocul
- ars show it.\nEvery occultation this month\, for anywhere: https://occult.
- alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:star-4c7f73715eb5-champa@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261116T160501Z
-DTEND:20261116T160701Z
-SUMMARY:The Moon hides HR 8083 · mag 6.2
-DESCRIPTION:HR 8083 (magnitude 6.2) disappears at 21:35:01 at the dark limb
-  IST\, seen from Champa.\nThe Moon is 17° up in the WSW · dark sky. Bino
- culars show it.\nEvery occultation this month\, for anywhere: https://occu
- lt.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:ast-2026-11-18-799-gudula-360000-champa@occult.alokm.com
-DTSTAMP:20260916T023050Z
-DTSTART:20261118T152419Z
-DTEND:20261118T153419Z
-SUMMARY:(799) Gudula hides a mag 8.2 star · 61% chance
-DESCRIPTION:(799) Gudula hides a magnitude 8.2 star\, seen from Champa.\nYo
- u're inside the path\, 21 km from the centre line. The star vanishes for u
- p to 4.0 s.\nChance of an occultation here: 61%\, allowing for the path's 
- 1σ of 14 km.\nClosest approach 20:59:19 IST\, give or take 2 s. The star 
- is 53° up in the SW · dark sky.\nIt fades 6.6 magnitudes for up to 6.8 s
-  on the centre line\, and the path is 47 km wide\, give or take 14 km.\nTh
- e map\, the finder chart and the path as KML: https://occult.alokm.com/ast
- eroid?e=2026-11-18-799-gudula-360000
-URL:https://occult.alokm.com/asteroid?e=2026-11-18-799-gudula-360000
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:(799) Gudula hides a mag 8.2 star · 61% chance
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:ast-2026-11-19-1294-antwerpia-310400-champa@occult.alokm.com
-DTSTAMP:20260916T023050Z
-DTSTART:20261119T000450Z
-DTEND:20261119T001450Z
-SUMMARY:(1294) Antwerpia hides a mag 8.8 star · 44% chance
-DESCRIPTION:(1294) Antwerpia hides a magnitude 8.8 star\, seen from Champa.
- \nYou're inside the path\, 18 km from the centre line. The star vanishes f
- or up to 1.2 s.\nChance of an occultation here: 44%\, allowing for the pat
- h's 1σ of 24 km.\nClosest approach 05:39:50 IST\, give or take 2 s. The s
- tar is 81° up in the W · dusk.\nIt fades 6.2 magnitudes for up to 4.2 s 
- on the centre line\, and the path is 37 km wide\, give or take 24 km.\nThe
-  map\, the finder chart and the path as KML: https://occult.alokm.com/aste
- roid?e=2026-11-19-1294-antwerpia-310400
-URL:https://occult.alokm.com/asteroid?e=2026-11-19-1294-antwerpia-310400
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:(1294) Antwerpia hides a mag 8.8 star · 44% chance
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:star-45ce274ab539-champa@occult.alokm.com
 DTSTAMP:20261101T000000Z
 DTSTART:20261127T163748Z
@@ -872,8 +802,8 @@ SUMMARY:The Moon occults Antares
 DESCRIPTION:Antares disappears at 04:00:27 and reappears at 05:10:01 IST\, 
  seen from Champa.\nThe Moon is 9° up in the ESE · dark sky.\nTimes again
  st the real lunar limb.\nMap\, timings and the view at the Moon's edge: ht
- tps://occult.alokm.com/antares-2028-01-22?city=Champa
-URL:https://occult.alokm.com/antares-2028-01-22?city=Champa
+ tps://occult.alokm.com/antares-2028-01-22#city=Champa
+URL:https://occult.alokm.com/antares-2028-01-22#city=Champa
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -890,8 +820,8 @@ SUMMARY:The Moon occults Alcyone
 DESCRIPTION:Alcyone disappears at 19:55:52 and reappears at 20:41:50 IST\, 
  seen from Champa.\nThe Moon is 26° up in the WNW · dark sky.\nTimes agai
  nst the real lunar limb.\nMap\, timings and the view at the Moon's edge: h
- ttps://occult.alokm.com/alcyone-2028-03-30?city=Champa
-URL:https://occult.alokm.com/alcyone-2028-03-30?city=Champa
+ ttps://occult.alokm.com/alcyone-2028-03-30#city=Champa
+URL:https://occult.alokm.com/alcyone-2028-03-30#city=Champa
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -908,8 +838,8 @@ SUMMARY:The Moon occults Antares
 DESCRIPTION:Antares disappears at 04:55:37 and reappears at 06:02:48 IST\, 
  seen from Champa.\nThe Moon is 34° up in the SSW · dusk.\nTimes against 
  the real lunar limb.\nMap\, timings and the view at the Moon's edge: https
- ://occult.alokm.com/antares-2028-04-12?city=Champa
-URL:https://occult.alokm.com/antares-2028-04-12?city=Champa
+ ://occult.alokm.com/antares-2028-04-12#city=Champa
+URL:https://occult.alokm.com/antares-2028-04-12#city=Champa
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

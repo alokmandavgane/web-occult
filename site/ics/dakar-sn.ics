@@ -10,19 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Africa/Dakar
 BEGIN:VEVENT
-UID:star-9920df2fcab0-dakar-sn@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261113T194604Z
-DTEND:20261113T194804Z
-SUMMARY:The Moon hides φ Sgr · mag 3.1
-DESCRIPTION:φ Sgr (magnitude 3.1) reappears at 19:46:04 at the bright limb
-  GMT\, seen from Dakar\, SN.\nThe Moon is 26° up in the SW · dark sky. B
- inoculars show it.\nEvery occultation this month\, for anywhere: https://o
- ccult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:star-2102b0e20acf-dakar-sn@occult.alokm.com
 DTSTAMP:20261201T000000Z
 DTSTART:20261202T033016Z
@@ -293,8 +280,8 @@ SUMMARY:The Moon occults Mars
 DESCRIPTION:Mars disappears at 09:50:54 and reappears at 11:15:33 GMT\, see
  n from Dakar\, SN.\nThe Moon is 12° up in the ESE · daylight\, Sun +28°
  .\nTimes against the real lunar limb.\nMap\, timings and the view at the M
- oon's edge: https://occult.alokm.com/mars-2027-12-29?city=Dakar%2C%20SN
-URL:https://occult.alokm.com/mars-2027-12-29?city=Dakar%2C%20SN
+ oon's edge: https://occult.alokm.com/mars-2027-12-29#city=Dakar%2C%20SN
+URL:https://occult.alokm.com/mars-2027-12-29#city=Dakar%2C%20SN
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -311,9 +298,9 @@ SUMMARY:The Moon occults Alcyone
 DESCRIPTION:Alcyone disappears at 11:03:35 and reappears at 12:05:51 GMT\, 
  seen from Dakar\, SN.\nThe Moon is 15° up in the ENE · daylight\, Sun +5
  6°.\nTimes for the Moon's mean limb\, ±2 s.\nMap\, timings and the view 
- at the Moon's edge: https://occult.alokm.com/alcyone-2028-03-30?lat=14.693
+ at the Moon's edge: https://occult.alokm.com/alcyone-2028-03-30#lat=14.693
  7&lon=-17.4441
-URL:https://occult.alokm.com/alcyone-2028-03-30?lat=14.6937&lon=-17.4441
+URL:https://occult.alokm.com/alcyone-2028-03-30#lat=14.6937&lon=-17.4441
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

@@ -10,19 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Africa/Lagos
 BEGIN:VEVENT
-UID:star-84004faf0191-abuja-ng@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261114T180547Z
-DTEND:20261114T180747Z
-SUMMARY:The Moon hides 51 Sgr · mag 5.7
-DESCRIPTION:51 Sgr (magnitude 5.7) disappears at 19:05:47 at the dark limb 
- WAT\, seen from Abuja\, NG.\nThe Moon is 39° up in the SW · dark sky. Bi
- noculars show it.\nEvery occultation this month\, for anywhere: https://oc
- cult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:star-7bb85992cc55-abuja-ng@occult.alokm.com
 DTSTAMP:20261101T000000Z
 DTSTART:20261128T010840Z
@@ -347,8 +334,8 @@ SUMMARY:The Moon occults Mars
 DESCRIPTION:Mars disappears at 11:32:05 and reappears at 13:28:17 WAT\, see
  n from Abuja\, NG.\nThe Moon is 44° up in the SE · daylight\, Sun +55°.
  \nTimes against the real lunar limb.\nMap\, timings and the view at the Mo
- on's edge: https://occult.alokm.com/mars-2027-12-29?city=Abuja%2C%20NG
-URL:https://occult.alokm.com/mars-2027-12-29?city=Abuja%2C%20NG
+ on's edge: https://occult.alokm.com/mars-2027-12-29#city=Abuja%2C%20NG
+URL:https://occult.alokm.com/mars-2027-12-29#city=Abuja%2C%20NG
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

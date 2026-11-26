@@ -10,32 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Asia/Kolkata
 BEGIN:VEVENT
-UID:star-f3b7e3b87253-kurnool@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261115T144723Z
-DTEND:20261115T144923Z
-SUMMARY:The Moon hides 4 Cap · mag 5.9
-DESCRIPTION:4 Cap (magnitude 5.9) disappears at 20:17:23 at the dark limb I
- ST\, seen from Kurnool.\nThe Moon is 28° up in the SW · dark sky. Binocu
- lars show it.\nEvery occultation this month\, for anywhere: https://occult
- .alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:star-e8381dc0a73c-kurnool@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261116T155708Z
-DTEND:20261116T155908Z
-SUMMARY:The Moon hides HR 8083 · mag 6.2
-DESCRIPTION:HR 8083 (magnitude 6.2) disappears at 21:27:08 at the dark limb
-  IST\, seen from Kurnool.\nThe Moon is 26° up in the WSW · dark sky. Bin
- oculars show it.\nEvery occultation this month\, for anywhere: https://occ
- ult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:star-d0fbd8debe71-kurnool@occult.alokm.com
 DTSTAMP:20261101T000000Z
 DTSTART:20261127T163621Z
@@ -1057,8 +1031,8 @@ SUMMARY:The Moon occults Antares
 DESCRIPTION:Antares disappears at 03:58:00 and reappears at 05:05:17 IST\, 
  seen from Kurnool.\nThe Moon is 9° up in the ESE · dark sky.\nTimes agai
  nst the real lunar limb.\nMap\, timings and the view at the Moon's edge: h
- ttps://occult.alokm.com/antares-2028-01-22?city=Kurnool
-URL:https://occult.alokm.com/antares-2028-01-22?city=Kurnool
+ ttps://occult.alokm.com/antares-2028-01-22#city=Kurnool
+URL:https://occult.alokm.com/antares-2028-01-22#city=Kurnool
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1075,8 +1049,8 @@ SUMMARY:The Moon occults Antares
 DESCRIPTION:Antares disappears at 04:57:24 and reappears at 05:48:27 IST\, 
  seen from Kurnool.\nThe Moon is 42° up in the SSW · dark sky.\nTimes aga
  inst the real lunar limb.\nMap\, timings and the view at the Moon's edge: 
- https://occult.alokm.com/antares-2028-04-12?city=Kurnool
-URL:https://occult.alokm.com/antares-2028-04-12?city=Kurnool
+ https://occult.alokm.com/antares-2028-04-12#city=Kurnool
+URL:https://occult.alokm.com/antares-2028-04-12#city=Kurnool
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

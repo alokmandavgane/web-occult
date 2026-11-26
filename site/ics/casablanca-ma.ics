@@ -10,33 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Africa/Casablanca
 BEGIN:VEVENT
-UID:star-9b3c488be513-casablanca-ma@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261113T184358Z
-DTEND:20261113T194507Z
-SUMMARY:The Moon hides φ Sgr · mag 3.1
-DESCRIPTION:φ Sgr (magnitude 3.1) disappears at 18:43:58 at the dark limb 
- and reappears at 19:45:07 at the bright limb +00\, seen from Casablanca\, 
- MA.\nThe Moon is 16° up in the SW · dark sky. Binoculars show it.\nEvery
-  occultation this month\, for anywhere: https://occult.alokm.com/moon-star
- s-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:star-fb6f3b7f1052-casablanca-ma@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261114T180108Z
-DTEND:20261114T180308Z
-SUMMARY:The Moon hides 52 Sgr · mag 4.6
-DESCRIPTION:52 Sgr (magnitude 4.6) disappears at 18:01:08 at the dark limb 
- +00\, seen from Casablanca\, MA.\nThe Moon is 28° up in the SSW · dusk. 
- Binoculars show it.\nEvery occultation this month\, for anywhere: https://
- occult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:star-db4eeb72c950-casablanca-ma@occult.alokm.com
 DTSTAMP:20261201T000000Z
 DTSTART:20261202T031914Z
@@ -334,9 +307,9 @@ SUMMARY:The Moon occults Alcyone
 DESCRIPTION:Alcyone disappears at 11:36:06 and reappears at 12:36:18 +00\, 
  seen from Casablanca\, MA.\nThe Moon is 35° up in the E · daylight\, Sun
   +57°.\nTimes for the Moon's mean limb\, ±2 s.\nMap\, timings and the vi
- ew at the Moon's edge: https://occult.alokm.com/alcyone-2028-03-30?lat=33.
+ ew at the Moon's edge: https://occult.alokm.com/alcyone-2028-03-30#lat=33.
  5883&lon=-7.6114
-URL:https://occult.alokm.com/alcyone-2028-03-30?lat=33.5883&lon=-7.6114
+URL:https://occult.alokm.com/alcyone-2028-03-30#lat=33.5883&lon=-7.6114
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

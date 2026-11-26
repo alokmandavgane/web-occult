@@ -10,65 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Asia/Kolkata
 BEGIN:VEVENT
-UID:ast-2026-11-10-4980-magomaev-499904-ambala@occult.alokm.com
-DTSTAMP:20260916T023050Z
-DTSTART:20261110T144216Z
-DTEND:20261110T145216Z
-SUMMARY:(4980) Magomaev hides a mag 11.8 star (just outside the path) · 16
- % chance
-DESCRIPTION:(4980) Magomaev hides a magnitude 11.8 star\, seen from Ambala.
- \nThe edge is 14 km to the SSE. A miss is likely\, but an edge timing is v
- ery valuable.\nChance of an occultation here: 16%\, allowing for the path'
- s 1σ of 13 km.\nClosest approach 20:17:16 IST\, give or take 2 s. The sta
- r is 37° up in the E · dark sky.\nIt fades 4.4 magnitudes for up to 1.6 
- s on the centre line\, and the path is 17 km wide\, give or take 13 km.\nT
- he map\, the finder chart and the path as KML: https://occult.alokm.com/as
- teroid?e=2026-11-10-4980-magomaev-499904
-URL:https://occult.alokm.com/asteroid?e=2026-11-10-4980-magomaev-499904
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:(4980) Magomaev hides a mag 11.8 star (just outside the path) 
- · 16% chance
-TRIGGER:-PT105M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:star-cb35dceb8f8c-ambala@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261115T151316Z
-DTEND:20261115T151516Z
-SUMMARY:The Moon hides 4 Cap · mag 5.9
-DESCRIPTION:4 Cap (magnitude 5.9) disappears at 20:43:16 at the dark limb I
- ST\, seen from Ambala.\nThe Moon is 16° up in the SW · dark sky. Binocul
- ars show it.\nEvery occultation this month\, for anywhere: https://occult.
- alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:ast-2026-11-16-59-elpis-114880-ambala@occult.alokm.com
-DTSTAMP:20260916T023050Z
-DTSTART:20261116T190252Z
-DTEND:20261116T191252Z
-SUMMARY:(59) Elpis hides a mag 12.9 star · 93% chance
-DESCRIPTION:(59) Elpis hides a magnitude 12.9 star\, seen from Ambala.\nYou
- 're inside the path\, 53 km from the centre line. The star vanishes for up
-  to 23.2 s.\nChance of an occultation here: 93%\, allowing for the path's 
- 1σ of 27 km.\nClosest approach 00:37:52 IST\, give or take 2 s. The star 
- is 52° up in the ESE · dark sky.\nIt fades 0.4 magnitudes for up to 28.6
-  s on the centre line\, and the path is 165 km wide\, give or take 27 km.\
- nThe map\, the finder chart and the path as KML: https://occult.alokm.com/
- asteroid?e=2026-11-16-59-elpis-114880
-URL:https://occult.alokm.com/asteroid?e=2026-11-16-59-elpis-114880
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:(59) Elpis hides a mag 12.9 star · 93% chance
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:star-d2d74b87ff9a-ambala@occult.alokm.com
 DTSTAMP:20261101T000000Z
 DTSTART:20261128T202553Z
@@ -904,8 +845,8 @@ SUMMARY:The Moon occults Antares
 DESCRIPTION:Antares disappears at 04:04:30 and reappears at 05:03:24 IST\, 
  seen from Ambala.\nThe Moon is 1° up in the ESE · dark sky.\nTimes again
  st the real lunar limb.\nMap\, timings and the view at the Moon's edge: ht
- tps://occult.alokm.com/antares-2028-01-22?city=Ambala
-URL:https://occult.alokm.com/antares-2028-01-22?city=Ambala
+ tps://occult.alokm.com/antares-2028-01-22#city=Ambala
+URL:https://occult.alokm.com/antares-2028-01-22#city=Ambala
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -922,8 +863,8 @@ SUMMARY:The Moon occults Alcyone
 DESCRIPTION:Alcyone disappears at 19:35:07 and reappears at 20:39:17 IST\, 
  seen from Ambala.\nThe Moon is 37° up in the W · dark sky.\nTimes agains
  t the real lunar limb.\nMap\, timings and the view at the Moon's edge: htt
- ps://occult.alokm.com/alcyone-2028-03-30?city=Ambala
-URL:https://occult.alokm.com/alcyone-2028-03-30?city=Ambala
+ ps://occult.alokm.com/alcyone-2028-03-30#city=Ambala
+URL:https://occult.alokm.com/alcyone-2028-03-30#city=Ambala
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -940,8 +881,8 @@ SUMMARY:The Moon occults Antares
 DESCRIPTION:Antares disappears at 04:30:00 and reappears at 05:54:51 IST\, 
  seen from Ambala.\nThe Moon is 31° up in the SSW · dark sky.\nTimes agai
  nst the real lunar limb.\nMap\, timings and the view at the Moon's edge: h
- ttps://occult.alokm.com/antares-2028-04-12?city=Ambala
-URL:https://occult.alokm.com/antares-2028-04-12?city=Ambala
+ ttps://occult.alokm.com/antares-2028-04-12#city=Ambala
+URL:https://occult.alokm.com/antares-2028-04-12#city=Ambala
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -958,8 +899,8 @@ SUMMARY:The Moon occults Mercury
 DESCRIPTION:Mercury disappears at 09:25:50 and reappears at 10:08:52 IST\, 
  seen from Ambala.\nThe Moon is 35° up in the SSE · daylight\, Sun +26°.
  \nTimes against the real lunar limb.\nMap\, timings and the view at the Mo
- on's edge: https://occult.alokm.com/mercury-2029-02-11?city=Ambala
-URL:https://occult.alokm.com/mercury-2029-02-11?city=Ambala
+ on's edge: https://occult.alokm.com/mercury-2029-02-11#city=Ambala
+URL:https://occult.alokm.com/mercury-2029-02-11#city=Ambala
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

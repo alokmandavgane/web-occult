@@ -10,54 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Asia/Kolkata
 BEGIN:VEVENT
-UID:ast-2026-11-06-2330-ontake-223872-indore@occult.alokm.com
-DTSTAMP:20260916T023050Z
-DTSTART:20261106T215108Z
-DTEND:20261106T220108Z
-SUMMARY:(2330) Ontake hides a mag 12.4 star · 43% chance
-DESCRIPTION:(2330) Ontake hides a magnitude 12.4 star\, seen from Indore.\n
- You're inside the path\, 13 km from the centre line. The star vanishes for
-  up to 2.5 s.\nChance of an occultation here: 43%\, allowing for the path'
- s 1σ of 26 km.\nClosest approach 03:26:08 IST\, give or take 2 s. The sta
- r is 78° up in the SW · dark sky.\nIt fades 4.6 magnitudes for up to 4.1
-  s on the centre line\, and the path is 33 km wide\, give or take 26 km.\n
- The map\, the finder chart and the path as KML: https://occult.alokm.com/a
- steroid?e=2026-11-06-2330-ontake-223872
-URL:https://occult.alokm.com/asteroid?e=2026-11-06-2330-ontake-223872
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:(2330) Ontake hides a mag 12.4 star · 43% chance
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:star-0b65be0d6e6e-indore@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261115T145457Z
-DTEND:20261115T145657Z
-SUMMARY:The Moon hides 4 Cap · mag 5.9
-DESCRIPTION:4 Cap (magnitude 5.9) disappears at 20:24:57 at the dark limb I
- ST\, seen from Indore.\nThe Moon is 24° up in the SW · dark sky. Binocul
- ars show it.\nEvery occultation this month\, for anywhere: https://occult.
- alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:star-4c7f73715eb5-indore@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261116T160540Z
-DTEND:20261116T160740Z
-SUMMARY:The Moon hides HR 8083 · mag 6.2
-DESCRIPTION:HR 8083 (magnitude 6.2) disappears at 21:35:40 at the dark limb
-  IST\, seen from Indore.\nThe Moon is 22° up in the WSW · dark sky. Bino
- culars show it.\nEvery occultation this month\, for anywhere: https://occu
- lt.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:ast-2026-11-21-1409-isko-322560-indore@occult.alokm.com
 DTSTAMP:20260916T023050Z
 DTSTART:20261121T133650Z
@@ -781,8 +733,8 @@ SUMMARY:The Moon occults Antares
 DESCRIPTION:Antares disappears at 03:57:17 and reappears at 05:04:23 IST\, 
  seen from Indore.\nThe Moon is 3° up in the ESE · dark sky.\nTimes again
  st the real lunar limb.\nMap\, timings and the view at the Moon's edge: ht
- tps://occult.alokm.com/antares-2028-01-22?city=Indore
-URL:https://occult.alokm.com/antares-2028-01-22?city=Indore
+ tps://occult.alokm.com/antares-2028-01-22#city=Indore
+URL:https://occult.alokm.com/antares-2028-01-22#city=Indore
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -799,8 +751,8 @@ SUMMARY:The Moon occults Alcyone
 DESCRIPTION:Alcyone disappears at 19:54:34 and reappears at 20:33:41 IST\, 
  seen from Indore.\nThe Moon is 32° up in the WNW · dark sky.\nTimes agai
  nst the real lunar limb.\nMap\, timings and the view at the Moon's edge: h
- ttps://occult.alokm.com/alcyone-2028-03-30?city=Indore
-URL:https://occult.alokm.com/alcyone-2028-03-30?city=Indore
+ ttps://occult.alokm.com/alcyone-2028-03-30#city=Indore
+URL:https://occult.alokm.com/alcyone-2028-03-30#city=Indore
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -817,8 +769,8 @@ SUMMARY:The Moon occults Antares
 DESCRIPTION:Antares disappears at 04:35:42 and reappears at 05:53:58 IST\, 
  seen from Indore.\nThe Moon is 38° up in the SSW · dark sky.\nTimes agai
  nst the real lunar limb.\nMap\, timings and the view at the Moon's edge: h
- ttps://occult.alokm.com/antares-2028-04-12?city=Indore
-URL:https://occult.alokm.com/antares-2028-04-12?city=Indore
+ ttps://occult.alokm.com/antares-2028-04-12#city=Indore
+URL:https://occult.alokm.com/antares-2028-04-12#city=Indore
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

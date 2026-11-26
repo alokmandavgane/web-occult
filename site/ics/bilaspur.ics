@@ -10,98 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Asia/Kolkata
 BEGIN:VEVENT
-UID:ast-2026-11-10-4980-magomaev-478976-bilaspur@occult.alokm.com
-DTSTAMP:20260916T023050Z
-DTSTART:20261110T144051Z
-DTEND:20261110T145051Z
-SUMMARY:(4980) Magomaev hides a mag 11.4 star · 42% chance
-DESCRIPTION:(4980) Magomaev hides a magnitude 11.4 star\, seen from Bilaspu
- r.\nYou're inside the path\, 8 km from the centre line. The star vanishes 
- for up to 0.6 s.\nChance of an occultation here: 42%\, allowing for the pa
- th's 1σ of 13 km.\nClosest approach 20:15:51 IST\, give or take 2 s. The 
- star is 42° up in the E · dark sky.\nIt fades 4.8 magnitudes for up to 1
- .6 s on the centre line\, and the path is 17 km wide\, give or take 13 km.
- \nThe map\, the finder chart and the path as KML: https://occult.alokm.com
- /asteroid?e=2026-11-10-4980-magomaev-478976
-URL:https://occult.alokm.com/asteroid?e=2026-11-10-4980-magomaev-478976
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:(4980) Magomaev hides a mag 11.4 star · 42% chance
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:star-07172256d3e7-bilaspur@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261115T145515Z
-DTEND:20261115T145715Z
-SUMMARY:The Moon hides 4 Cap · mag 5.9
-DESCRIPTION:4 Cap (magnitude 5.9) disappears at 20:25:15 at the dark limb I
- ST\, seen from Bilaspur.\nThe Moon is 20° up in the SW · dark sky. Binoc
- ulars show it.\nEvery occultation this month\, for anywhere: https://occul
- t.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:star-4c7f73715eb5-bilaspur@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261116T160500Z
-DTEND:20261116T160700Z
-SUMMARY:The Moon hides HR 8083 · mag 6.2
-DESCRIPTION:HR 8083 (magnitude 6.2) disappears at 21:35:00 at the dark limb
-  IST\, seen from Bilaspur.\nThe Moon is 18° up in the WSW · dark sky. Bi
- noculars show it.\nEvery occultation this month\, for anywhere: https://oc
- cult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:ast-2026-11-18-799-gudula-360000-bilaspur@occult.alokm.com
-DTSTAMP:20260916T023050Z
-DTSTART:20261118T152412Z
-DTEND:20261118T153412Z
-SUMMARY:(799) Gudula hides a mag 8.2 star · 89% chance
-DESCRIPTION:(799) Gudula hides a magnitude 8.2 star\, seen from Bilaspur.\n
- You're inside the path\, 4 km from the centre line. The star vanishes for 
- up to 7.1 s.\nChance of an occultation here: 89%\, allowing for the path's
-  1σ of 14 km.\nClosest approach 20:59:12 IST\, give or take 2 s. The star
-  is 53° up in the SW · dark sky.\nIt fades 6.6 magnitudes for up to 6.8 
- s on the centre line\, and the path is 47 km wide\, give or take 14 km.\nT
- he map\, the finder chart and the path as KML: https://occult.alokm.com/as
- teroid?e=2026-11-18-799-gudula-360000
-URL:https://occult.alokm.com/asteroid?e=2026-11-18-799-gudula-360000
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:(799) Gudula hides a mag 8.2 star · 89% chance
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:ast-2026-11-19-1294-antwerpia-310400-bilaspur@occult.alokm.com
-DTSTAMP:20260916T023050Z
-DTSTART:20261119T000444Z
-DTEND:20261119T001444Z
-SUMMARY:(1294) Antwerpia hides a mag 8.8 star · 55% chance
-DESCRIPTION:(1294) Antwerpia hides a magnitude 8.8 star\, seen from Bilaspu
- r.\nYou're inside the path\, 3 km from the centre line. The star vanishes 
- for up to 4.4 s.\nChance of an occultation here: 55%\, allowing for the pa
- th's 1σ of 24 km.\nClosest approach 05:39:44 IST\, give or take 2 s. The 
- star is 82° up in the W · dusk.\nIt fades 6.2 magnitudes for up to 4.2 s
-  on the centre line\, and the path is 37 km wide\, give or take 24 km.\nTh
- e map\, the finder chart and the path as KML: https://occult.alokm.com/ast
- eroid?e=2026-11-19-1294-antwerpia-310400
-URL:https://occult.alokm.com/asteroid?e=2026-11-19-1294-antwerpia-310400
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:(1294) Antwerpia hides a mag 8.8 star · 55% chance
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:ast-2026-11-23-586-thekla-085184-bilaspur@occult.alokm.com
 DTSTAMP:20260916T023050Z
 DTSTART:20261123T182312Z
@@ -929,8 +837,8 @@ SUMMARY:The Moon occults Antares
 DESCRIPTION:Antares disappears at 04:00:06 and reappears at 05:09:34 IST\, 
  seen from Bilaspur.\nThe Moon is 9° up in the ESE · dark sky.\nTimes aga
  inst the real lunar limb.\nMap\, timings and the view at the Moon's edge: 
- https://occult.alokm.com/antares-2028-01-22?city=Bilaspur
-URL:https://occult.alokm.com/antares-2028-01-22?city=Bilaspur
+ https://occult.alokm.com/antares-2028-01-22#city=Bilaspur
+URL:https://occult.alokm.com/antares-2028-01-22#city=Bilaspur
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -947,8 +855,8 @@ SUMMARY:The Moon occults Alcyone
 DESCRIPTION:Alcyone disappears at 19:55:47 and reappears at 20:41:20 IST\, 
  seen from Bilaspur.\nThe Moon is 26° up in the WNW · dark sky.\nTimes ag
  ainst the real lunar limb.\nMap\, timings and the view at the Moon's edge:
-  https://occult.alokm.com/alcyone-2028-03-30?city=Bilaspur
-URL:https://occult.alokm.com/alcyone-2028-03-30?city=Bilaspur
+  https://occult.alokm.com/alcyone-2028-03-30#city=Bilaspur
+URL:https://occult.alokm.com/alcyone-2028-03-30#city=Bilaspur
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -965,8 +873,8 @@ SUMMARY:The Moon occults Antares
 DESCRIPTION:Antares disappears at 04:54:07 and reappears at 06:02:19 IST\, 
  seen from Bilaspur.\nThe Moon is 35° up in the SSW · dusk.\nTimes agains
  t the real lunar limb.\nMap\, timings and the view at the Moon's edge: htt
- ps://occult.alokm.com/antares-2028-04-12?city=Bilaspur
-URL:https://occult.alokm.com/antares-2028-04-12?city=Bilaspur
+ ps://occult.alokm.com/antares-2028-04-12#city=Bilaspur
+URL:https://occult.alokm.com/antares-2028-04-12#city=Bilaspur
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

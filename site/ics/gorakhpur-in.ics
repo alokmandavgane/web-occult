@@ -10,54 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Asia/Kolkata
 BEGIN:VEVENT
-UID:star-a2d7fc9e5483-gorakhpur-in@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261115T151122Z
-DTEND:20261115T151322Z
-SUMMARY:The Moon hides 4 Cap · mag 5.9
-DESCRIPTION:4 Cap (magnitude 5.9) disappears at 20:41:22 at the dark limb I
- ST\, seen from Gorakhpur\, IN.\nThe Moon is 17° up in the SW · dark sky.
-  Binoculars show it.\nEvery occultation this month\, for anywhere: https:/
- /occult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:star-ab6e9b08fb44-gorakhpur-in@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261116T162450Z
-DTEND:20261116T162650Z
-SUMMARY:The Moon hides HR 8083 · mag 6.2
-DESCRIPTION:HR 8083 (magnitude 6.2) disappears at 21:54:50 at the dark limb
-  IST\, seen from Gorakhpur\, IN.\nThe Moon is 15° up in the WSW · dark s
- ky. Binoculars show it.\nEvery occultation this month\, for anywhere: http
- s://occult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:ast-2026-11-16-59-elpis-114880-gorakhpur-in@occult.alokm.com
-DTSTAMP:20260916T023050Z
-DTSTART:20261116T190316Z
-DTEND:20261116T191316Z
-SUMMARY:(59) Elpis hides a mag 12.9 star · 77% chance
-DESCRIPTION:(59) Elpis hides a magnitude 12.9 star\, seen from Gorakhpur\, 
- IN.\nYou're inside the path\, 76 km from the centre line. The star vanishe
- s for up to 17.8 s.\nChance of an occultation here: 77%\, allowing for the
-  path's 1σ of 27 km.\nClosest approach 00:38:16 IST\, give or take 2 s. T
- he star is 51° up in the ESE · dark sky.\nIt fades 0.4 magnitudes for up
-  to 28.6 s on the centre line\, and the path is 165 km wide\, give or take
-  27 km.\nThe map\, the finder chart and the path as KML: https://occult.al
- okm.com/asteroid?e=2026-11-16-59-elpis-114880
-URL:https://occult.alokm.com/asteroid?e=2026-11-16-59-elpis-114880
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:(59) Elpis hides a mag 12.9 star · 77% chance
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:star-e86efccedf4c-gorakhpur-in@occult.alokm.com
 DTSTAMP:20261101T000000Z
 DTSTART:20261128T202424Z
@@ -825,9 +777,9 @@ SUMMARY:The Moon occults Antares
 DESCRIPTION:Antares disappears at 04:02:27 and reappears at 05:03:25 IST\, 
  seen from Gorakhpur\, IN.\nThe Moon is 1° up in the ESE · dark sky.\nTim
  es for the Moon's mean limb\, ±2 s.\nMap\, timings and the view at the Mo
- on's edge: https://occult.alokm.com/antares-2028-01-22?lat=29.4477&lon=75.
+ on's edge: https://occult.alokm.com/antares-2028-01-22#lat=29.4477&lon=75.
  6721
-URL:https://occult.alokm.com/antares-2028-01-22?lat=29.4477&lon=75.6721
+URL:https://occult.alokm.com/antares-2028-01-22#lat=29.4477&lon=75.6721
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -844,8 +796,8 @@ SUMMARY:The Moon occults Alcyone
 DESCRIPTION:Alcyone disappears at 19:36:03 and reappears at 20:38:31 IST\, 
  seen from Gorakhpur\, IN.\nThe Moon is 38° up in the W · dusk.\nTimes fo
  r the Moon's mean limb\, ±2 s.\nMap\, timings and the view at the Moon's 
- edge: https://occult.alokm.com/alcyone-2028-03-30?lat=29.4477&lon=75.6721
-URL:https://occult.alokm.com/alcyone-2028-03-30?lat=29.4477&lon=75.6721
+ edge: https://occult.alokm.com/alcyone-2028-03-30#lat=29.4477&lon=75.6721
+URL:https://occult.alokm.com/alcyone-2028-03-30#lat=29.4477&lon=75.6721
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -862,9 +814,9 @@ SUMMARY:The Moon occults Antares
 DESCRIPTION:Antares disappears at 04:28:00 and reappears at 05:53:21 IST\, 
  seen from Gorakhpur\, IN.\nThe Moon is 32° up in the SSW · dark sky.\nTi
  mes for the Moon's mean limb\, ±2 s.\nMap\, timings and the view at the M
- oon's edge: https://occult.alokm.com/antares-2028-04-12?lat=29.4477&lon=75
+ oon's edge: https://occult.alokm.com/antares-2028-04-12#lat=29.4477&lon=75
  .6721
-URL:https://occult.alokm.com/antares-2028-04-12?lat=29.4477&lon=75.6721
+URL:https://occult.alokm.com/antares-2028-04-12#lat=29.4477&lon=75.6721
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -881,9 +833,9 @@ SUMMARY:The Moon occults Mercury
 DESCRIPTION:Mercury disappears at 09:23:26 and reappears at 10:03:51 IST\, 
  seen from Gorakhpur\, IN.\nThe Moon is 35° up in the SSE · daylight\, Su
  n +25°.\nTimes for the Moon's mean limb\, ±2 s.\nMap\, timings and the v
- iew at the Moon's edge: https://occult.alokm.com/mercury-2029-02-11?lat=29
+ iew at the Moon's edge: https://occult.alokm.com/mercury-2029-02-11#lat=29
  .4477&lon=75.6721
-URL:https://occult.alokm.com/mercury-2029-02-11?lat=29.4477&lon=75.6721
+URL:https://occult.alokm.com/mercury-2029-02-11#lat=29.4477&lon=75.6721
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

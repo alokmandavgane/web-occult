@@ -10,32 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Asia/Dhaka
 BEGIN:VEVENT
-UID:star-6608e30408fc-khulna-bd@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261115T145756Z
-DTEND:20261115T145956Z
-SUMMARY:The Moon hides 4 Cap · mag 5.9
-DESCRIPTION:4 Cap (magnitude 5.9) disappears at 20:57:56 at the dark limb +
- 06\, seen from Khulna\, BD.\nThe Moon is 13° up in the WSW · dark sky. B
- inoculars show it.\nEvery occultation this month\, for anywhere: https://o
- ccult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:star-453554d04d86-khulna-bd@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261116T160631Z
-DTEND:20261116T160831Z
-SUMMARY:The Moon hides HR 8083 · mag 6.2
-DESCRIPTION:HR 8083 (magnitude 6.2) disappears at 22:06:31 at the dark limb
-  +06\, seen from Khulna\, BD.\nThe Moon is 11° up in the WSW · dark sky.
-  Binoculars show it.\nEvery occultation this month\, for anywhere: https:/
- /occult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:ast-2026-11-25-23129-23129-448768-khulna-bd@occult.alokm.com
 DTSTAMP:20260916T023050Z
 DTSTART:20261125T221607Z
@@ -987,9 +961,9 @@ SUMMARY:The Moon occults Antares
 DESCRIPTION:Antares disappears at 04:38:37 and reappears at 05:45:19 +06\, 
  seen from Khulna\, BD.\nThe Moon is 16° up in the SE · dark sky.\nTimes 
  for the Moon's mean limb\, ±2 s.\nMap\, timings and the view at the Moon'
- s edge: https://occult.alokm.com/antares-2028-01-22?lat=22.8098&lon=89.564
+ s edge: https://occult.alokm.com/antares-2028-01-22#lat=22.8098&lon=89.564
  4
-URL:https://occult.alokm.com/antares-2028-01-22?lat=22.8098&lon=89.5644
+URL:https://occult.alokm.com/antares-2028-01-22#lat=22.8098&lon=89.5644
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1006,9 +980,9 @@ SUMMARY:The Moon occults Alcyone
 DESCRIPTION:Alcyone disappears at 20:23:57 and reappears at 21:16:58 +06\, 
  seen from Khulna\, BD.\nThe Moon is 20° up in the WNW · dark sky.\nTimes
   for the Moon's mean limb\, ±2 s.\nMap\, timings and the view at the Moon
- 's edge: https://occult.alokm.com/alcyone-2028-03-30?lat=22.8098&lon=89.56
+ 's edge: https://occult.alokm.com/alcyone-2028-03-30#lat=22.8098&lon=89.56
  44
-URL:https://occult.alokm.com/alcyone-2028-03-30?lat=22.8098&lon=89.5644
+URL:https://occult.alokm.com/alcyone-2028-03-30#lat=22.8098&lon=89.5644
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1025,9 +999,9 @@ SUMMARY:The Moon occults Antares
 DESCRIPTION:Antares disappears at 05:42:37 and reappears at 06:38:27 +06\, 
  seen from Khulna\, BD.\nThe Moon is 28° up in the SW · twilight.\nTimes 
  for the Moon's mean limb\, ±2 s.\nMap\, timings and the view at the Moon'
- s edge: https://occult.alokm.com/antares-2028-04-12?lat=22.8098&lon=89.564
+ s edge: https://occult.alokm.com/antares-2028-04-12#lat=22.8098&lon=89.564
  4
-URL:https://occult.alokm.com/antares-2028-04-12?lat=22.8098&lon=89.5644
+URL:https://occult.alokm.com/antares-2028-04-12#lat=22.8098&lon=89.5644
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

@@ -28,6 +28,10 @@ Rules that are easy to break:
   order and timing are unchanged. A page's own data stays inline. `tests/test_pages.py` fails on a stale or missing
   hash, a `<use>` pointing at no id, or an outline, stylesheet or dropdown inlined again. Single-page scripts (`INDEX_JS`,
   `CAL_JS`, the asteroid `EVENT_JS`) stay inline.
+- **A place never goes in the query string** — not in the feeds, the pages' addresses or a share link. Google counted
+  every `?city=` / `?lat=&lon=` as a page of its own ("Alternate page with proper canonical tag"), one event page per
+  city. It rides in the fragment (`#city=`, `#lat=&lon=`), which crawlers drop; the pages still read the old query form.
+  `tests/test_pages.py` fails if a feed or page script writes it again.
 - Every event JSON carries `elements` (~2 KB: degree-6 polynomials of the Moon/target/Sun GCRS
   vectors over the ±3 h window, the ITRS rotation at t0, Earth's velocity). The page's JS solves any
   lat/lon from them — light-time and aberration included — and the generator asserts the element
@@ -176,7 +180,7 @@ Rules that are easy to break:
   <city>" within 60 km, else coordinates — no more "Pinned spot". `askPlace()` shows a first visit which place the page is
   using, with Use my location / Choose / Keep; `occult-asked` or a saved `occult-loc` silences it, and a page's own starting
   place is never written to `occult-loc` (only the reader's choices are). Occultation event pages now start from the saved
-  place too (after `?city=` / `?lat&lon`), save only choices made in the sheet — a tap on the map or a city dot explores
+  place too (after `#city=` / `#lat=&lon=`; old `?city=` links are read, then the address is rewritten to the fragment), save only choices made in the sheet — a tap on the map or a city dot explores
   without replacing it — and offer Add to calendar (.ics), Google Calendar and Share (`Cal` in site.js); the asteroid page has
   Directions (Google Maps), the calendar buttons, and directions to each suggested station. On Android Google Calendar comes
   first and the calendar page hides its webcal Subscribe (Chrome ignores webcal:). Touch screens get 44 px targets
@@ -190,7 +194,7 @@ Rules that are easy to break:
   links too. Pages are network-first / cache-fallback (an online reader always gets the current build); same-origin files
   are cache-first and refreshed behind; the SRI-pinned Leaflet files and OSM tiles are cache-first, tiles in their own
   `occult-tiles` cache capped at 600. Navigations are cached under origin + pathname
-  with the query stripped — otherwise every `?e=<id>&lat=&lon=` would be its own copy of the same HTML. Precache is
+  with the query stripped — otherwise every `?e=<id>&lat=&lon=` would be its own copy of the same HTML (the pin now rides in the fragment, `?e=<id>#lat=&lon=`). Precache is
   `/`, `/asteroid`, the stylesheet, `asteroid.js`, the audience's city list and the world outline, added ONE BY ONE with failures tolerated (a single bad `?v=`
   must not leave a reader with no offline site; locally `/asteroid` fails, since only Cloudflare serves it extensionless).
   Analytics is never intercepted. Everything else is kept in ONE cache with a fixed name, `occult-site`, capped at 500
@@ -289,7 +293,7 @@ Rules that are easy to break:
   to 10 min steps, so the month files' stored `ticks` are now spare); "▶ Play the shadow", nine seconds for the whole
   crossing, sweeping the bar of places whose mid-event is happening then (`groundAt` at +R, 0, −R) — it advances by
   elapsed time clamped to 100 ms a frame, so a hidden tab (rAF stops) resumes instead of jumping to the end, and a frame
-  queued when Stop is pressed returns on `if (!play)`; and a **draggable pin**: tap or drag to put your spot anywhere, and `?e=<id>&lat=&lon=` follows it
+  queued when Stop is pressed returns on `if (!play)`; and a **draggable pin**: tap or drag to put your spot anywhere, and `?e=<id>#lat=&lon=` follows it
   (`history.replaceState`) so "Copy link to this spot" / Share hands a group a link to one station — a link's pin sets the
   page but NEVER overwrites the reader's own saved `occult-loc`; only their own tap does. "Suggest stations" places five
   spots across the path at the nearest point of it (`STATION_F` = ±0.8, ±0.4, 0 of the half width), each listed with its

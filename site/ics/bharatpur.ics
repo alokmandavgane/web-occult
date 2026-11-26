@@ -10,56 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Asia/Kolkata
 BEGIN:VEVENT
-UID:ast-2026-11-15-1323-tugela-968448-bharatpur@occult.alokm.com
-DTSTAMP:20260916T023050Z
-DTSTART:20261115T123433Z
-DTEND:20261115T124433Z
-SUMMARY:(1323) Tugela hides a mag 12.6 star (just outside the path) · 33% 
- chance
-DESCRIPTION:(1323) Tugela hides a magnitude 12.6 star\, seen from Bharatpur
- .\nThe edge is 17 km to the NW. A miss is likely\, but an edge timing is v
- ery valuable.\nChance of an occultation here: 33%\, allowing for the path'
- s 1σ of 28 km.\nClosest approach 18:09:33 IST\, give or take 1 s. The sta
- r is 10° up in the SW · dusk.\nIt fades 3.5 magnitudes for up to 1.9 s o
- n the centre line\, and the path is 78 km wide\, give or take 28 km.\nThe 
- map\, the finder chart and the path as KML: https://occult.alokm.com/aster
- oid?e=2026-11-15-1323-tugela-968448
-URL:https://occult.alokm.com/asteroid?e=2026-11-15-1323-tugela-968448
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:(1323) Tugela hides a mag 12.6 star (just outside the path) · 
- 33% chance
-TRIGGER:-PT105M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:star-fb5f360ffc27-bharatpur@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261115T150301Z
-DTEND:20261115T150501Z
-SUMMARY:The Moon hides 4 Cap · mag 5.9
-DESCRIPTION:4 Cap (magnitude 5.9) disappears at 20:33:01 at the dark limb I
- ST\, seen from Bharatpur.\nThe Moon is 19° up in the SW · dark sky. Bino
- culars show it.\nEvery occultation this month\, for anywhere: https://occu
- lt.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:star-1b83b7b45a91-bharatpur@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261116T161433Z
-DTEND:20261116T161633Z
-SUMMARY:The Moon hides HR 8083 · mag 6.2
-DESCRIPTION:HR 8083 (magnitude 6.2) disappears at 21:44:33 at the dark limb
-  IST\, seen from Bharatpur.\nThe Moon is 17° up in the WSW · dark sky. B
- inoculars show it.\nEvery occultation this month\, for anywhere: https://o
- ccult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:ast-2026-11-25-23129-23129-448768-bharatpur@occult.alokm.com
 DTSTAMP:20260916T023050Z
 DTSTART:20261125T221654Z
@@ -736,8 +686,8 @@ SUMMARY:The Moon occults Antares
 DESCRIPTION:Antares disappears at 04:01:08 and reappears at 05:04:52 IST\, 
  seen from Bharatpur.\nThe Moon is 3° up in the ESE · dark sky.\nTimes ag
  ainst the real lunar limb.\nMap\, timings and the view at the Moon's edge:
-  https://occult.alokm.com/antares-2028-01-22?city=Bharatpur
-URL:https://occult.alokm.com/antares-2028-01-22?city=Bharatpur
+  https://occult.alokm.com/antares-2028-01-22#city=Bharatpur
+URL:https://occult.alokm.com/antares-2028-01-22#city=Bharatpur
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -754,8 +704,8 @@ SUMMARY:The Moon occults Alcyone
 DESCRIPTION:Alcyone disappears at 19:41:57 and reappears at 20:39:59 IST\, 
  seen from Bharatpur.\nThe Moon is 35° up in the WNW · dark sky.\nTimes a
  gainst the real lunar limb.\nMap\, timings and the view at the Moon's edge
- : https://occult.alokm.com/alcyone-2028-03-30?city=Bharatpur
-URL:https://occult.alokm.com/alcyone-2028-03-30?city=Bharatpur
+ : https://occult.alokm.com/alcyone-2028-03-30#city=Bharatpur
+URL:https://occult.alokm.com/alcyone-2028-03-30#city=Bharatpur
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -772,8 +722,8 @@ SUMMARY:The Moon occults Antares
 DESCRIPTION:Antares disappears at 04:34:35 and reappears at 05:57:09 IST\, 
  seen from Bharatpur.\nThe Moon is 34° up in the SSW · dark sky.\nTimes a
  gainst the real lunar limb.\nMap\, timings and the view at the Moon's edge
- : https://occult.alokm.com/antares-2028-04-12?city=Bharatpur
-URL:https://occult.alokm.com/antares-2028-04-12?city=Bharatpur
+ : https://occult.alokm.com/antares-2028-04-12#city=Bharatpur
+URL:https://occult.alokm.com/antares-2028-04-12#city=Bharatpur
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

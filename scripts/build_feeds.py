@@ -303,7 +303,8 @@ def _city_events(args):
             if row["verdict"] != "visible" or not row.get("contacts"):
                 continue
             con, exact = {k: parse(v) for k, v in row["contacts"].items()}, True
-            url = f"{SITE}/{e['slug']}?city={quote(hit)}"
+            # the place in the fragment, not the query: these links are public, and every ?city= was crawled as a page
+            url = f"{SITE}/{e['slug']}#city={quote(hit)}"
         else:
             if not _near_region(e["rings"], lat, lon):
                 continue
@@ -311,7 +312,7 @@ def _city_events(args):
             if not r["contacts"]:
                 continue
             con, exact = {k: parse(v) for k, v in r["contacts"].items()}, False
-            url = f"{SITE}/{e['slug']}?lat={lat:.4f}&lon={lon:.4f}"
+            url = f"{SITE}/{e['slug']}#lat={lat:.4f}&lon={lon:.4f}"
         # the Moon at each contact: it can rise or set mid-event, leaving one half below the horizon (as on the page)
         geom = element_geometry(e["elements"], lat, lon)
         at = {k: geom((t - e["t0"]).total_seconds() / 60.0) for k, t in con.items()}

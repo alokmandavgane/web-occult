@@ -10,32 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Europe/Madrid
 BEGIN:VEVENT
-UID:star-0136c6f32b15-barcelona-es@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261114T181458Z
-DTEND:20261114T181658Z
-SUMMARY:The Moon hides 52 Sgr · mag 4.6
-DESCRIPTION:52 Sgr (magnitude 4.6) disappears at 19:14:58 at the dark limb 
- CET\, seen from Barcelona\, ES.\nThe Moon is 16° up in the SSW · dark sk
- y. Binoculars show it.\nEvery occultation this month\, for anywhere: https
- ://occult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:star-a5c70a756ad8-barcelona-es@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261116T183701Z
-DTEND:20261116T183901Z
-SUMMARY:The Moon hides HR 8122 · mag 6.1
-DESCRIPTION:HR 8122 (magnitude 6.1) disappears at 19:37:01 at the dark limb
-  CET\, seen from Barcelona\, ES.\nThe Moon is 29° up in the SSW · dark s
- ky. Binoculars show it.\nEvery occultation this month\, for anywhere: http
- s://occult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:star-2d1e13aef8c1-barcelona-es@occult.alokm.com
 DTSTAMP:20261201T000000Z
 DTSTART:20261205T041651Z
@@ -450,9 +424,9 @@ SUMMARY:The Moon occults Alcyone
 DESCRIPTION:Alcyone disappears at 13:57:54 and reappears at 14:58:29 CEST\,
   seen from Barcelona\, ES.\nThe Moon is 47° up in the E · daylight\, Sun
   +53°.\nTimes for the Moon's mean limb\, ±2 s.\nMap\, timings and the vi
- ew at the Moon's edge: https://occult.alokm.com/alcyone-2028-03-30?lat=41.
+ ew at the Moon's edge: https://occult.alokm.com/alcyone-2028-03-30#lat=41.
  3888&lon=2.1590
-URL:https://occult.alokm.com/alcyone-2028-03-30?lat=41.3888&lon=2.1590
+URL:https://occult.alokm.com/alcyone-2028-03-30#lat=41.3888&lon=2.1590
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

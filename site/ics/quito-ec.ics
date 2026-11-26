@@ -10,19 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:America/Guayaquil
 BEGIN:VEVENT
-UID:star-c9b7356b57e0-quito-ec@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261114T002419Z
-DTEND:20261114T002619Z
-SUMMARY:The Moon hides Nunki (σ Sgr) · mag 2.0
-DESCRIPTION:Nunki (σ Sgr) (magnitude 2.0) reappears at 19:24:19 at the bri
- ght limb -05\, seen from Quito\, EC.\nThe Moon is 30° up in the WSW · da
- rk sky. Binoculars show it.\nEvery occultation this month\, for anywhere: 
- https://occult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:star-3ea63cd9bcb4-quito-ec@occult.alokm.com
 DTSTAMP:20261201T000000Z
 DTSTART:20261206T101005Z
@@ -475,8 +462,8 @@ DESCRIPTION:Mars reappears at 09:58:24 -05\, seen from Quito\, EC.\nThe Moo
  n rises during the occultation: only the reappearance is above the horizon
  .\nThe Moon is 5° up in the ESE · daylight\, Sun +59°.\nTimes against t
  he real lunar limb.\nMap\, timings and the view at the Moon's edge: https:
- //occult.alokm.com/mars-2029-10-11?city=Quito%2C%20EC
-URL:https://occult.alokm.com/mars-2029-10-11?city=Quito%2C%20EC
+ //occult.alokm.com/mars-2029-10-11#city=Quito%2C%20EC
+URL:https://occult.alokm.com/mars-2029-10-11#city=Quito%2C%20EC
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

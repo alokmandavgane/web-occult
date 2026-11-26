@@ -10,54 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Asia/Kolkata
 BEGIN:VEVENT
-UID:ast-2026-11-12-13936-13936-657792-tirupati@occult.alokm.com
-DTSTAMP:20260916T023050Z
-DTSTART:20261112T133304Z
-DTEND:20261112T134304Z
-SUMMARY:(13936) 13936 hides a mag 11.6 star · 42% chance
-DESCRIPTION:(13936) 13936 hides a magnitude 11.6 star\, seen from Tirupati.
- \nYou're inside the path\, 7 km from the centre line. The star vanishes fo
- r up to 0.9 s.\nChance of an occultation here: 42%\, allowing for the path
- 's 1σ of 16 km.\nClosest approach 19:08:04 IST\, give or take 2 s. The st
- ar is 13° up in the E · dark sky.\nIt fades 5.4 magnitudes for up to 1.3
-  s on the centre line\, and the path is 20 km wide\, give or take 16 km.\n
- The map\, the finder chart and the path as KML: https://occult.alokm.com/a
- steroid?e=2026-11-12-13936-13936-657792
-URL:https://occult.alokm.com/asteroid?e=2026-11-12-13936-13936-657792
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:(13936) 13936 hides a mag 11.6 star · 42% chance
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:star-ceefc0755991-tirupati@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261115T144653Z
-DTEND:20261115T144853Z
-SUMMARY:The Moon hides 4 Cap · mag 5.9
-DESCRIPTION:4 Cap (magnitude 5.9) disappears at 20:16:53 at the dark limb I
- ST\, seen from Tirupati.\nThe Moon is 29° up in the SW · dark sky. Binoc
- ulars show it.\nEvery occultation this month\, for anywhere: https://occul
- t.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:star-33eb39b9f9fa-tirupati@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261116T155610Z
-DTEND:20261116T155810Z
-SUMMARY:The Moon hides HR 8083 · mag 6.2
-DESCRIPTION:HR 8083 (magnitude 6.2) disappears at 21:26:10 at the dark limb
-  IST\, seen from Tirupati.\nThe Moon is 26° up in the WSW · dark sky. Bi
- noculars show it.\nEvery occultation this month\, for anywhere: https://oc
- cult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:ast-2026-11-19-6-hebe-055232-tirupati@occult.alokm.com
 DTSTAMP:20260916T023050Z
 DTSTART:20261119T211534Z
@@ -1146,8 +1098,8 @@ SUMMARY:The Moon occults Antares
 DESCRIPTION:Antares disappears at 03:59:22 and reappears at 05:06:20 IST\, 
  seen from Tirupati.\nThe Moon is 11° up in the ESE · dark sky.\nTimes ag
  ainst the real lunar limb.\nMap\, timings and the view at the Moon's edge:
-  https://occult.alokm.com/antares-2028-01-22?city=Tirupati
-URL:https://occult.alokm.com/antares-2028-01-22?city=Tirupati
+  https://occult.alokm.com/antares-2028-01-22#city=Tirupati
+URL:https://occult.alokm.com/antares-2028-01-22#city=Tirupati
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1164,8 +1116,8 @@ SUMMARY:The Moon occults Antares
 DESCRIPTION:Antares disappears at 05:12:28 and reappears at 05:41:01 IST\, 
  seen from Tirupati.\nThe Moon is 41° up in the SW · dark sky.\nTimes aga
  inst the real lunar limb.\nMap\, timings and the view at the Moon's edge: 
- https://occult.alokm.com/antares-2028-04-12?city=Tirupati
-URL:https://occult.alokm.com/antares-2028-04-12?city=Tirupati
+ https://occult.alokm.com/antares-2028-04-12#city=Tirupati
+URL:https://occult.alokm.com/antares-2028-04-12#city=Tirupati
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

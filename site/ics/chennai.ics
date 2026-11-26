@@ -10,54 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Asia/Kolkata
 BEGIN:VEVENT
-UID:ast-2026-11-08-307-nike-525952-chennai@occult.alokm.com
-DTSTAMP:20260916T023050Z
-DTSTART:20261108T124035Z
-DTEND:20261108T125035Z
-SUMMARY:(307) Nike hides a mag 12.3 star · 50% chance
-DESCRIPTION:(307) Nike hides a magnitude 12.3 star\, seen from Chennai.\nYo
- u're inside the path\, 33 km from the centre line. The star vanishes for u
- p to 0.5 s.\nChance of an occultation here: 50%\, allowing for the path's 
- 1σ of 30 km.\nClosest approach 18:15:35 IST\, give or take 1 s. The star 
- is 14° up in the WSW · dusk.\nIt fades 4.0 magnitudes for up to 1.4 s on
-  the centre line\, and the path is 61 km wide\, give or take 30 km.\nThe m
- ap\, the finder chart and the path as KML: https://occult.alokm.com/astero
- id?e=2026-11-08-307-nike-525952
-URL:https://occult.alokm.com/asteroid?e=2026-11-08-307-nike-525952
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:(307) Nike hides a mag 12.3 star · 50% chance
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:star-f3b7e3b87253-chennai@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261115T144724Z
-DTEND:20261115T144924Z
-SUMMARY:The Moon hides 4 Cap · mag 5.9
-DESCRIPTION:4 Cap (magnitude 5.9) disappears at 20:17:24 at the dark limb I
- ST\, seen from Chennai.\nThe Moon is 28° up in the SW · dark sky. Binocu
- lars show it.\nEvery occultation this month\, for anywhere: https://occult
- .alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:star-33eb39b9f9fa-chennai@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261116T155626Z
-DTEND:20261116T155826Z
-SUMMARY:The Moon hides HR 8083 · mag 6.2
-DESCRIPTION:HR 8083 (magnitude 6.2) disappears at 21:26:26 at the dark limb
-  IST\, seen from Chennai.\nThe Moon is 25° up in the WSW · dark sky. Bin
- oculars show it.\nEvery occultation this month\, for anywhere: https://occ
- ult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:ast-2026-11-19-6-hebe-055232-chennai@occult.alokm.com
 DTSTAMP:20260916T023050Z
 DTSTART:20261119T211537Z
@@ -1089,8 +1041,8 @@ SUMMARY:The Moon occults Antares
 DESCRIPTION:Antares disappears at 03:59:48 and reappears at 05:07:22 IST\, 
  seen from Chennai.\nThe Moon is 12° up in the ESE · dark sky.\nTimes aga
  inst the real lunar limb.\nMap\, timings and the view at the Moon's edge: 
- https://occult.alokm.com/antares-2028-01-22?city=Chennai
-URL:https://occult.alokm.com/antares-2028-01-22?city=Chennai
+ https://occult.alokm.com/antares-2028-01-22#city=Chennai
+URL:https://occult.alokm.com/antares-2028-01-22#city=Chennai
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1107,8 +1059,8 @@ SUMMARY:The Moon occults Antares
 DESCRIPTION:Antares disappears at 05:22:24 and reappears at 05:35:18 IST\, 
  seen from Chennai.\nThe Moon is 40° up in the SW · dusk.\nTimes against 
  the real lunar limb.\nMap\, timings and the view at the Moon's edge: https
- ://occult.alokm.com/antares-2028-04-12?city=Chennai
-URL:https://occult.alokm.com/antares-2028-04-12?city=Chennai
+ ://occult.alokm.com/antares-2028-04-12#city=Chennai
+URL:https://occult.alokm.com/antares-2028-04-12#city=Chennai
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

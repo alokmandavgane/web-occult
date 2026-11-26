@@ -10,32 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Europe/Berlin
 BEGIN:VEVENT
-UID:star-f9ef01f80d55-munich-de@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261114T182031Z
-DTEND:20261114T182231Z
-SUMMARY:The Moon hides 52 Sgr · mag 4.6
-DESCRIPTION:52 Sgr (magnitude 4.6) disappears at 19:20:31 at the dark limb 
- CET\, seen from Munich\, DE.\nThe Moon is 6° up in the SW · dark sky. Bi
- noculars show it.\nEvery occultation this month\, for anywhere: https://oc
- cult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:star-7c4587b62dba-munich-de@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261116T184912Z
-DTEND:20261116T185112Z
-SUMMARY:The Moon hides HR 8122 · mag 6.1
-DESCRIPTION:HR 8122 (magnitude 6.1) disappears at 19:49:12 at the dark limb
-  CET\, seen from Munich\, DE.\nThe Moon is 19° up in the SSW · dark sky.
-  Binoculars show it.\nEvery occultation this month\, for anywhere: https:/
- /occult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:star-66fc9a9b6ec3-munich-de@occult.alokm.com
 DTSTAMP:20261201T000000Z
 DTSTART:20261205T042328Z
@@ -489,9 +463,9 @@ SUMMARY:The Moon occults Alcyone
 DESCRIPTION:Alcyone disappears at 14:21:36 and reappears at 15:17:09 CEST\,
   seen from Munich\, DE.\nThe Moon is 55° up in the ESE · daylight\, Sun 
  +44°.\nTimes for the Moon's mean limb\, ±2 s.\nMap\, timings and the vie
- w at the Moon's edge: https://occult.alokm.com/alcyone-2028-03-30?lat=48.1
+ w at the Moon's edge: https://occult.alokm.com/alcyone-2028-03-30#lat=48.1
  374&lon=11.5755
-URL:https://occult.alokm.com/alcyone-2028-03-30?lat=48.1374&lon=11.5755
+URL:https://occult.alokm.com/alcyone-2028-03-30#lat=48.1374&lon=11.5755
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

@@ -10,32 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Asia/Kolkata
 BEGIN:VEVENT
-UID:star-6608e30408fc-kharagpur@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261115T145700Z
-DTEND:20261115T145900Z
-SUMMARY:The Moon hides 4 Cap · mag 5.9
-DESCRIPTION:4 Cap (magnitude 5.9) disappears at 20:27:00 at the dark limb I
- ST\, seen from Kharagpur.\nThe Moon is 16° up in the WSW · dark sky. Bin
- oculars show it.\nEvery occultation this month\, for anywhere: https://occ
- ult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:star-4c7f73715eb5-kharagpur@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261116T160555Z
-DTEND:20261116T160755Z
-SUMMARY:The Moon hides HR 8083 · mag 6.2
-DESCRIPTION:HR 8083 (magnitude 6.2) disappears at 21:35:55 at the dark limb
-  IST\, seen from Kharagpur.\nThe Moon is 13° up in the WSW · dark sky. B
- inoculars show it.\nEvery occultation this month\, for anywhere: https://o
- ccult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:ast-2026-11-25-2690-ristiina-099968-kharagpur@occult.alokm.com
 DTSTAMP:20260916T023050Z
 DTSTART:20261125T195544Z
@@ -1078,8 +1052,8 @@ SUMMARY:The Moon occults Antares
 DESCRIPTION:Antares disappears at 04:05:00 and reappears at 05:13:49 IST\, 
  seen from Kharagpur.\nThe Moon is 14° up in the SE · dark sky.\nTimes ag
  ainst the real lunar limb.\nMap\, timings and the view at the Moon's edge:
-  https://occult.alokm.com/antares-2028-01-22?city=Kharagpur
-URL:https://occult.alokm.com/antares-2028-01-22?city=Kharagpur
+  https://occult.alokm.com/antares-2028-01-22#city=Kharagpur
+URL:https://occult.alokm.com/antares-2028-01-22#city=Kharagpur
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1096,8 +1070,8 @@ SUMMARY:The Moon occults Alcyone
 DESCRIPTION:Alcyone disappears at 19:54:52 and reappears at 20:45:40 IST\, 
  seen from Kharagpur.\nThe Moon is 22° up in the WNW · dark sky.\nTimes a
  gainst the real lunar limb.\nMap\, timings and the view at the Moon's edge
- : https://occult.alokm.com/alcyone-2028-03-30?city=Kharagpur
-URL:https://occult.alokm.com/alcyone-2028-03-30?city=Kharagpur
+ : https://occult.alokm.com/alcyone-2028-03-30#city=Kharagpur
+URL:https://occult.alokm.com/alcyone-2028-03-30#city=Kharagpur
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1114,8 +1088,8 @@ SUMMARY:The Moon occults Antares
 DESCRIPTION:Antares disappears at 05:07:25 and reappears at 06:06:49 IST\, 
  seen from Kharagpur.\nThe Moon is 30° up in the SW · twilight.\nTimes ag
  ainst the real lunar limb.\nMap\, timings and the view at the Moon's edge:
-  https://occult.alokm.com/antares-2028-04-12?city=Kharagpur
-URL:https://occult.alokm.com/antares-2028-04-12?city=Kharagpur
+  https://occult.alokm.com/antares-2028-04-12#city=Kharagpur
+URL:https://occult.alokm.com/antares-2028-04-12#city=Kharagpur
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

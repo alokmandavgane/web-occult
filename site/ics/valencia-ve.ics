@@ -10,20 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:America/Caracas
 BEGIN:VEVENT
-UID:star-f6d510c62248-valencia-ve@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261113T233539Z
-DTEND:20261114T003325Z
-SUMMARY:The Moon hides Nunki (σ Sgr) · mag 2.0
-DESCRIPTION:Nunki (σ Sgr) (magnitude 2.0) disappears at 19:35:39 at the da
- rk limb and reappears at 20:33:25 at the bright limb -04\, seen from Valen
- cia\, VE.\nThe Moon is 25° up in the SW · dark sky. Binoculars show it.\
- nEvery occultation this month\, for anywhere: https://occult.alokm.com/moo
- n-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:star-c481befe4ec7-valencia-ve@occult.alokm.com
 DTSTAMP:20261201T000000Z
 DTSTART:20261225T035539Z
@@ -451,9 +437,9 @@ SUMMARY:The Moon occults Mars
 DESCRIPTION:Mars disappears at 10:14:14 and reappears at 10:40:41 -04\, see
  n from Valencia\, VE.\nThe Moon is 0° up in the ESE · daylight\, Sun +54
  °.\nTimes against the real lunar limb.\nMap\, timings and the view at the
-  Moon's edge: https://occult.alokm.com/mars-2029-10-11?city=Valencia%2C%20
+  Moon's edge: https://occult.alokm.com/mars-2029-10-11#city=Valencia%2C%20
  VE
-URL:https://occult.alokm.com/mars-2029-10-11?city=Valencia%2C%20VE
+URL:https://occult.alokm.com/mars-2029-10-11#city=Valencia%2C%20VE
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

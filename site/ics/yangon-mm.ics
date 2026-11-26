@@ -10,102 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Asia/Yangon
 BEGIN:VEVENT
-UID:ast-2026-11-13-2223-sarpedon-405760-yangon-mm@occult.alokm.com
-DTSTAMP:20260916T023050Z
-DTSTART:20261113T200428Z
-DTEND:20261113T201428Z
-SUMMARY:(2223) Sarpedon hides a mag 12.7 star · 63% chance
-DESCRIPTION:(2223) Sarpedon hides a magnitude 12.7 star\, seen from Yangon\
- , MM.\nYou're inside the path\, 26 km from the centre line. The star vanis
- hes for up to 4.0 s.\nChance of an occultation here: 63%\, allowing for th
- e path's 1σ of 33 km.\nClosest approach 02:39:28 +0630\, give or take 3 s
- . The star is 81° up in the SW · dark sky.\nIt fades 3.9 magnitudes for 
- up to 5.4 s on the centre line\, and the path is 77 km wide\, give or take
-  33 km.\nThe map\, the finder chart and the path as KML: https://occult.al
- okm.com/asteroid?e=2026-11-13-2223-sarpedon-405760
-URL:https://occult.alokm.com/asteroid?e=2026-11-13-2223-sarpedon-405760
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:(2223) Sarpedon hides a mag 12.7 star · 63% chance
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:star-2406bac40ee1-yangon-mm@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261115T150022Z
-DTEND:20261115T150222Z
-SUMMARY:The Moon hides 4 Cap · mag 5.9
-DESCRIPTION:4 Cap (magnitude 5.9) disappears at 21:30:22 at the dark limb +
- 0630\, seen from Yangon\, MM.\nThe Moon is 10° up in the WSW · dark sky.
-  Binoculars show it.\nEvery occultation this month\, for anywhere: https:/
- /occult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:star-4c7f73715eb5-yangon-mm@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261116T160552Z
-DTEND:20261116T160752Z
-SUMMARY:The Moon hides HR 8083 · mag 6.2
-DESCRIPTION:HR 8083 (magnitude 6.2) disappears at 22:35:52 at the dark limb
-  +0630\, seen from Yangon\, MM.\nThe Moon is 7° up in the WSW · dark sky
- . Binoculars show it.\nEvery occultation this month\, for anywhere: https:
- //occult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:ast-2026-11-16-5116-korsor-752896-yangon-mm@occult.alokm.com
-DTSTAMP:20260916T023050Z
-DTSTART:20261116T162317Z
-DTEND:20261116T163317Z
-SUMMARY:(5116) Korsor hides a mag 12.6 star (just outside the path) · 15% 
- chance
-DESCRIPTION:(5116) Korsor hides a magnitude 12.6 star\, seen from Yangon\, 
- MM.\nThe edge is 38 km to the WSW. A miss is likely\, but an edge timing i
- s very valuable.\nChance of an occultation here: 15%\, allowing for the pa
- th's 1σ of 15 km.\nClosest approach 22:58:17 +0630\, give or take 5 s. Th
- e star is 23° up in the ENE · dark sky.\nIt fades 4.2 magnitudes for up 
- to 6.6 s on the centre line\, and the path is 19 km wide\, give or take 15
-  km.\nThe map\, the finder chart and the path as KML: https://occult.alokm
- .com/asteroid?e=2026-11-16-5116-korsor-752896
-URL:https://occult.alokm.com/asteroid?e=2026-11-16-5116-korsor-752896
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:(5116) Korsor hides a mag 12.6 star (just outside the path) · 
- 15% chance
-TRIGGER:-PT135M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:ast-2026-11-18-872-holda-362816-yangon-mm@occult.alokm.com
-DTSTAMP:20260916T023050Z
-DTSTART:20261118T144541Z
-DTEND:20261118T145541Z
-SUMMARY:(872) Holda hides a mag 11.2 star (just outside the path) · 36% ch
- ance
-DESCRIPTION:(872) Holda hides a magnitude 11.2 star\, seen from Yangon\, MM
- .\nThe edge is 7 km to the SSE. A miss is likely\, but an edge timing is v
- ery valuable.\nChance of an occultation here: 36%\, allowing for the path'
- s 1σ of 21 km.\nClosest approach 21:20:41 +0630\, give or take 1 s. The s
- tar is 20° up in the WSW · dark sky.\nIt fades 4.5 magnitudes for up to 
- 1.4 s on the centre line\, and the path is 34 km wide\, give or take 21 km
- .\nThe map\, the finder chart and the path as KML: https://occult.alokm.co
- m/asteroid?e=2026-11-18-872-holda-362816
-URL:https://occult.alokm.com/asteroid?e=2026-11-18-872-holda-362816
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:(872) Holda hides a mag 11.2 star (just outside the path) · 36
- % chance
-TRIGGER:-PT90M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:ast-2026-11-21-59-elpis-158080-yangon-mm@occult.alokm.com
 DTSTAMP:20260916T023050Z
 DTSTART:20261121T200912Z
@@ -1028,9 +932,9 @@ SUMMARY:The Moon occults Antares
 DESCRIPTION:Antares disappears at 05:13:06 and reappears at 06:29:35 +0630\
  , seen from Yangon\, MM.\nThe Moon is 25° up in the SE · dark sky.\nTime
  s for the Moon's mean limb\, ±2 s.\nMap\, timings and the view at the Moo
- n's edge: https://occult.alokm.com/antares-2028-01-22?lat=16.8053&lon=96.1
+ n's edge: https://occult.alokm.com/antares-2028-01-22#lat=16.8053&lon=96.1
  561
-URL:https://occult.alokm.com/antares-2028-01-22?lat=16.8053&lon=96.1561
+URL:https://occult.alokm.com/antares-2028-01-22#lat=16.8053&lon=96.1561
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1047,9 +951,9 @@ SUMMARY:The Moon occults Alcyone
 DESCRIPTION:Alcyone disappears at 21:03:49 and reappears at 21:46:40 +0630\
  , seen from Yangon\, MM.\nThe Moon is 10° up in the WNW · dark sky.\nTim
  es for the Moon's mean limb\, ±2 s.\nMap\, timings and the view at the Mo
- on's edge: https://occult.alokm.com/alcyone-2028-03-30?lat=16.8053&lon=96.
+ on's edge: https://occult.alokm.com/alcyone-2028-03-30#lat=16.8053&lon=96.
  1561
-URL:https://occult.alokm.com/alcyone-2028-03-30?lat=16.8053&lon=96.1561
+URL:https://occult.alokm.com/alcyone-2028-03-30#lat=16.8053&lon=96.1561
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

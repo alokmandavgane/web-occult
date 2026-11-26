@@ -10,54 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Asia/Kolkata
 BEGIN:VEVENT
-UID:ast-2026-11-13-1994-shane-113408-gopalpur@occult.alokm.com
-DTSTAMP:20260916T023050Z
-DTSTART:20261113T121050Z
-DTEND:20261113T122050Z
-SUMMARY:(1994) Shane hides a mag 12.5 star · 45% chance
-DESCRIPTION:(1994) Shane hides a magnitude 12.5 star\, seen from Gopalpur.\
- nYou're inside the path\, 7 km from the centre line. The star vanishes for
-  up to 0.5 s.\nChance of an occultation here: 45%\, allowing for the path'
- s 1σ of 20 km.\nClosest approach 17:45:50 IST\, give or take 0 s. The sta
- r is 32° up in the SW · dusk.\nIt fades 4.7 magnitudes for up to 0.6 s o
- n the centre line\, and the path is 25 km wide\, give or take 20 km.\nThe 
- map\, the finder chart and the path as KML: https://occult.alokm.com/aster
- oid?e=2026-11-13-1994-shane-113408
-URL:https://occult.alokm.com/asteroid?e=2026-11-13-1994-shane-113408
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:(1994) Shane hides a mag 12.5 star · 45% chance
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:star-0b65be0d6e6e-gopalpur@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261115T145414Z
-DTEND:20261115T145614Z
-SUMMARY:The Moon hides 4 Cap · mag 5.9
-DESCRIPTION:4 Cap (magnitude 5.9) disappears at 20:24:14 at the dark limb I
- ST\, seen from Gopalpur.\nThe Moon is 20° up in the WSW · dark sky. Bino
- culars show it.\nEvery occultation this month\, for anywhere: https://occu
- lt.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:star-769a80f90ec7-gopalpur@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261116T160301Z
-DTEND:20261116T160501Z
-SUMMARY:The Moon hides HR 8083 · mag 6.2
-DESCRIPTION:HR 8083 (magnitude 6.2) disappears at 21:33:01 at the dark limb
-  IST\, seen from Gopalpur.\nThe Moon is 17° up in the WSW · dark sky. Bi
- noculars show it.\nEvery occultation this month\, for anywhere: https://oc
- cult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:ast-2026-11-26-2342-lebedev-909248-gopalpur@occult.alokm.com
 DTSTAMP:20260916T023050Z
 DTSTART:20261126T215258Z
@@ -1072,8 +1024,8 @@ SUMMARY:The Moon occults Antares
 DESCRIPTION:Antares disappears at 04:00:43 and reappears at 05:13:18 IST\, 
  seen from Gopalpur.\nThe Moon is 13° up in the SE · dark sky.\nTimes aga
  inst the real lunar limb.\nMap\, timings and the view at the Moon's edge: 
- https://occult.alokm.com/antares-2028-01-22?city=Gopalpur
-URL:https://occult.alokm.com/antares-2028-01-22?city=Gopalpur
+ https://occult.alokm.com/antares-2028-01-22#city=Gopalpur
+URL:https://occult.alokm.com/antares-2028-01-22#city=Gopalpur
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1090,8 +1042,8 @@ SUMMARY:The Moon occults Alcyone
 DESCRIPTION:Alcyone disappears at 20:03:34 and reappears at 20:40:38 IST\, 
  seen from Gopalpur.\nThe Moon is 21° up in the WNW · dark sky.\nTimes ag
  ainst the real lunar limb.\nMap\, timings and the view at the Moon's edge:
-  https://occult.alokm.com/alcyone-2028-03-30?city=Gopalpur
-URL:https://occult.alokm.com/alcyone-2028-03-30?city=Gopalpur
+  https://occult.alokm.com/alcyone-2028-03-30#city=Gopalpur
+URL:https://occult.alokm.com/alcyone-2028-03-30#city=Gopalpur
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1108,8 +1060,8 @@ SUMMARY:The Moon occults Antares
 DESCRIPTION:Antares disappears at 05:08:37 and reappears at 06:01:09 IST\, 
  seen from Gopalpur.\nThe Moon is 34° up in the SW · dusk.\nTimes against
   the real lunar limb.\nMap\, timings and the view at the Moon's edge: http
- s://occult.alokm.com/antares-2028-04-12?city=Gopalpur
-URL:https://occult.alokm.com/antares-2028-04-12?city=Gopalpur
+ s://occult.alokm.com/antares-2028-04-12#city=Gopalpur
+URL:https://occult.alokm.com/antares-2028-04-12#city=Gopalpur
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

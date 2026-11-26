@@ -10,32 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Asia/Dhaka
 BEGIN:VEVENT
-UID:star-a6f081bd4d31-dhaka-bd@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261115T145835Z
-DTEND:20261115T150035Z
-SUMMARY:The Moon hides 4 Cap · mag 5.9
-DESCRIPTION:4 Cap (magnitude 5.9) disappears at 20:58:35 at the dark limb +
- 06\, seen from Dhaka\, BD.\nThe Moon is 12° up in the WSW · dark sky. Bi
- noculars show it.\nEvery occultation this month\, for anywhere: https://oc
- cult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:star-4895ca35b59a-dhaka-bd@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261116T160714Z
-DTEND:20261116T160914Z
-SUMMARY:The Moon hides HR 8083 · mag 6.2
-DESCRIPTION:HR 8083 (magnitude 6.2) disappears at 22:07:14 at the dark limb
-  +06\, seen from Dhaka\, BD.\nThe Moon is 10° up in the WSW · dark sky. 
- Binoculars show it.\nEvery occultation this month\, for anywhere: https://
- occult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:ast-2026-11-20-1209-pumma-768640-dhaka-bd@occult.alokm.com
 DTSTAMP:20260916T023050Z
 DTSTART:20261120T151511Z
@@ -933,8 +907,8 @@ SUMMARY:The Moon occults Antares
 DESCRIPTION:Antares disappears at 04:41:08 and reappears at 05:44:55 +06\, 
  seen from Dhaka\, BD.\nThe Moon is 16° up in the SE · dark sky.\nTimes f
  or the Moon's mean limb\, ±2 s.\nMap\, timings and the view at the Moon's
-  edge: https://occult.alokm.com/antares-2028-01-22?lat=23.7104&lon=90.4074
-URL:https://occult.alokm.com/antares-2028-01-22?lat=23.7104&lon=90.4074
+  edge: https://occult.alokm.com/antares-2028-01-22#lat=23.7104&lon=90.4074
+URL:https://occult.alokm.com/antares-2028-01-22#lat=23.7104&lon=90.4074
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -951,9 +925,9 @@ SUMMARY:The Moon occults Alcyone
 DESCRIPTION:Alcyone disappears at 20:22:24 and reappears at 21:17:21 +06\, 
  seen from Dhaka\, BD.\nThe Moon is 20° up in the WNW · dark sky.\nTimes 
  for the Moon's mean limb\, ±2 s.\nMap\, timings and the view at the Moon'
- s edge: https://occult.alokm.com/alcyone-2028-03-30?lat=23.7104&lon=90.407
+ s edge: https://occult.alokm.com/alcyone-2028-03-30#lat=23.7104&lon=90.407
  4
-URL:https://occult.alokm.com/alcyone-2028-03-30?lat=23.7104&lon=90.4074
+URL:https://occult.alokm.com/alcyone-2028-03-30#lat=23.7104&lon=90.4074
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -970,9 +944,9 @@ SUMMARY:The Moon occults Antares
 DESCRIPTION:Antares disappears at 05:42:42 and reappears at 06:39:44 +06\, 
  seen from Dhaka\, BD.\nThe Moon is 27° up in the SW · daylight\, Sun +0
  °.\nTimes for the Moon's mean limb\, ±2 s.\nMap\, timings and the view a
- t the Moon's edge: https://occult.alokm.com/antares-2028-04-12?lat=23.7104
+ t the Moon's edge: https://occult.alokm.com/antares-2028-04-12#lat=23.7104
  &lon=90.4074
-URL:https://occult.alokm.com/antares-2028-04-12?lat=23.7104&lon=90.4074
+URL:https://occult.alokm.com/antares-2028-04-12#lat=23.7104&lon=90.4074
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

@@ -10,41 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Asia/Kolkata
 BEGIN:VEVENT
-UID:ast-2026-11-12-833-monica-991808-dibrugarh@occult.alokm.com
-DTSTAMP:20260916T023050Z
-DTSTART:20261112T205854Z
-DTEND:20261112T210854Z
-SUMMARY:(833) Monica hides a mag 12.2 star · 61% chance
-DESCRIPTION:(833) Monica hides a magnitude 12.2 star\, seen from Dibrugarh.
- \nYou're inside the path\, 3 km from the centre line. The star vanishes fo
- r up to 2.1 s.\nChance of an occultation here: 61%\, allowing for the path
- 's 1σ of 12 km.\nClosest approach 02:33:54 IST\, give or take 1 s. The st
- ar is 25° up in the WNW · dark sky.\nIt fades 3.0 magnitudes for up to 2
- .2 s on the centre line\, and the path is 22 km wide\, give or take 12 km.
- \nThe map\, the finder chart and the path as KML: https://occult.alokm.com
- /asteroid?e=2026-11-12-833-monica-991808
-URL:https://occult.alokm.com/asteroid?e=2026-11-12-833-monica-991808
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:(833) Monica hides a mag 12.2 star · 61% chance
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:star-2406bac40ee1-dibrugarh@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261115T150054Z
-DTEND:20261115T150254Z
-SUMMARY:The Moon hides 4 Cap · mag 5.9
-DESCRIPTION:4 Cap (magnitude 5.9) disappears at 20:30:54 at the dark limb I
- ST\, seen from Dibrugarh.\nThe Moon is 6° up in the WSW · dark sky. Bino
- culars show it.\nEvery occultation this month\, for anywhere: https://occu
- lt.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:ast-2026-11-25-11395-iphinous-207616-dibrugarh@occult.alokm.com
 DTSTAMP:20260916T023050Z
 DTSTART:20261125T215834Z
@@ -934,8 +899,8 @@ SUMMARY:The Moon occults Antares
 DESCRIPTION:Antares disappears at 04:30:07 and reappears at 05:08:37 IST\, 
  seen from Dibrugarh.\nThe Moon is 20° up in the SE · dark sky.\nTimes ag
  ainst the real lunar limb.\nMap\, timings and the view at the Moon's edge:
-  https://occult.alokm.com/antares-2028-01-22?city=Dibrugarh
-URL:https://occult.alokm.com/antares-2028-01-22?city=Dibrugarh
+  https://occult.alokm.com/antares-2028-01-22#city=Dibrugarh
+URL:https://occult.alokm.com/antares-2028-01-22#city=Dibrugarh
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -952,8 +917,8 @@ SUMMARY:The Moon occults Alcyone
 DESCRIPTION:Alcyone disappears at 19:47:53 and reappears at 20:46:33 IST\, 
  seen from Dibrugarh.\nThe Moon is 19° up in the WNW · dark sky.\nTimes a
  gainst the real lunar limb.\nMap\, timings and the view at the Moon's edge
- : https://occult.alokm.com/alcyone-2028-03-30?city=Dibrugarh
-URL:https://occult.alokm.com/alcyone-2028-03-30?city=Dibrugarh
+ : https://occult.alokm.com/alcyone-2028-03-30#city=Dibrugarh
+URL:https://occult.alokm.com/alcyone-2028-03-30#city=Dibrugarh
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -970,8 +935,8 @@ SUMMARY:The Moon occults Antares
 DESCRIPTION:Antares disappears at 05:15:11 and reappears at 06:13:56 IST\, 
  seen from Dibrugarh.\nThe Moon is 21° up in the SW · daylight\, Sun +5°
  .\nTimes against the real lunar limb.\nMap\, timings and the view at the M
- oon's edge: https://occult.alokm.com/antares-2028-04-12?city=Dibrugarh
-URL:https://occult.alokm.com/antares-2028-04-12?city=Dibrugarh
+ oon's edge: https://occult.alokm.com/antares-2028-04-12#city=Dibrugarh
+URL:https://occult.alokm.com/antares-2028-04-12#city=Dibrugarh
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

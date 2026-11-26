@@ -10,98 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Asia/Kolkata
 BEGIN:VEVENT
-UID:ast-2026-11-11-6057-robbia-998656-amritsar@occult.alokm.com
-DTSTAMP:20260916T023050Z
-DTSTART:20261111T233751Z
-DTEND:20261111T234751Z
-SUMMARY:(6057) Robbia hides a mag 9.8 star · 57% chance
-DESCRIPTION:(6057) Robbia hides a magnitude 9.8 star\, seen from Amritsar.\
- nYou're inside the path\, 9 km from the centre line. The star vanishes for
-  up to 1.9 s.\nChance of an occultation here: 57%\, allowing for the path'
- s 1σ of 16 km.\nClosest approach 05:12:51 IST\, give or take 1 s. The sta
- r is 32° up in the WSW · dark sky.\nIt fades 7.1 magnitudes for up to 2.
- 4 s on the centre line\, and the path is 29 km wide\, give or take 16 km.\
- nThe map\, the finder chart and the path as KML: https://occult.alokm.com/
- asteroid?e=2026-11-11-6057-robbia-998656
-URL:https://occult.alokm.com/asteroid?e=2026-11-11-6057-robbia-998656
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:(6057) Robbia hides a mag 9.8 star · 57% chance
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:ast-2026-11-12-1911-schubart-238336-amritsar@occult.alokm.com
-DTSTAMP:20260916T023050Z
-DTSTART:20261112T130034Z
-DTEND:20261112T131034Z
-SUMMARY:(1911) Schubart hides a mag 10.7 star (just outside the path) · 16
- % chance
-DESCRIPTION:(1911) Schubart hides a magnitude 10.7 star\, seen from Amritsa
- r.\nThe edge is 49 km to the SSE. A miss is likely\, but an edge timing is
-  very valuable.\nChance of an occultation here: 16%\, allowing for the pat
- h's 1σ of 37 km.\nClosest approach 18:35:34 IST\, give or take 1 s. The s
- tar is 27° up in the SW · dark sky.\nIt fades 6.9 magnitudes for up to 2
- .3 s on the centre line\, and the path is 67 km wide\, give or take 37 km.
- \nThe map\, the finder chart and the path as KML: https://occult.alokm.com
- /asteroid?e=2026-11-12-1911-schubart-238336
-URL:https://occult.alokm.com/asteroid?e=2026-11-12-1911-schubart-238336
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:(1911) Schubart hides a mag 10.7 star (just outside the path) 
- · 16% chance
-TRIGGER:-PT150M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:ast-2026-11-12-833-monica-991808-amritsar@occult.alokm.com
-DTSTAMP:20260916T023050Z
-DTSTART:20261112T210042Z
-DTEND:20261112T211042Z
-SUMMARY:(833) Monica hides a mag 12.2 star · 55% chance
-DESCRIPTION:(833) Monica hides a magnitude 12.2 star\, seen from Amritsar.\
- nYou're inside the path\, 7 km from the centre line. The star vanishes for
-  up to 1.7 s.\nChance of an occultation here: 55%\, allowing for the path'
- s 1σ of 12 km.\nClosest approach 02:35:42 IST\, give or take 1 s. The sta
- r is 43° up in the W · dark sky.\nIt fades 3.0 magnitudes for up to 2.2 
- s on the centre line\, and the path is 22 km wide\, give or take 12 km.\nT
- he map\, the finder chart and the path as KML: https://occult.alokm.com/as
- teroid?e=2026-11-12-833-monica-991808
-URL:https://occult.alokm.com/asteroid?e=2026-11-12-833-monica-991808
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:(833) Monica hides a mag 12.2 star · 55% chance
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:ast-2026-11-13-3179-beruti-311104-amritsar@occult.alokm.com
-DTSTAMP:20260916T023050Z
-DTSTART:20261113T000017Z
-DTEND:20261113T001017Z
-SUMMARY:(3179) Beruti hides a mag 12.0 star (just outside the path) · 23% 
- chance
-DESCRIPTION:(3179) Beruti hides a magnitude 12.0 star\, seen from Amritsar.
- \nThe edge is 11 km to the SSW. A miss is likely\, but an edge timing is v
- ery valuable.\nChance of an occultation here: 23%\, allowing for the path'
- s 1σ of 20 km.\nClosest approach 05:35:17 IST\, give or take 1 s. The sta
- r is 54° up in the SE · dark sky.\nIt fades 5.4 magnitudes for up to 0.8
-  s on the centre line\, and the path is 21 km wide\, give or take 20 km.\n
- The map\, the finder chart and the path as KML: https://occult.alokm.com/a
- steroid?e=2026-11-13-3179-beruti-311104
-URL:https://occult.alokm.com/asteroid?e=2026-11-13-3179-beruti-311104
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:(3179) Beruti hides a mag 12.0 star (just outside the path) · 
- 23% chance
-TRIGGER:-PT105M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:star-1291c89c2b30-amritsar@occult.alokm.com
 DTSTAMP:20261101T000000Z
 DTSTART:20261128T202157Z
@@ -1037,8 +945,8 @@ DESCRIPTION:Antares reappears at 05:02:26 IST\, seen from Amritsar.\nThe Mo
  on rises during the occultation: only the reappearance is above the horizo
  n.\nThe Moon is 9° up in the SE · dark sky.\nTimes against the real luna
  r limb.\nMap\, timings and the view at the Moon's edge: https://occult.alo
- km.com/antares-2028-01-22?city=Amritsar
-URL:https://occult.alokm.com/antares-2028-01-22?city=Amritsar
+ km.com/antares-2028-01-22#city=Amritsar
+URL:https://occult.alokm.com/antares-2028-01-22#city=Amritsar
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1055,8 +963,8 @@ SUMMARY:The Moon occults Alcyone
 DESCRIPTION:Alcyone disappears at 19:31:14 and reappears at 20:37:24 IST\, 
  seen from Amritsar.\nThe Moon is 40° up in the W · dusk.\nTimes against 
  the real lunar limb.\nMap\, timings and the view at the Moon's edge: https
- ://occult.alokm.com/alcyone-2028-03-30?city=Amritsar
-URL:https://occult.alokm.com/alcyone-2028-03-30?city=Amritsar
+ ://occult.alokm.com/alcyone-2028-03-30#city=Amritsar
+URL:https://occult.alokm.com/alcyone-2028-03-30#city=Amritsar
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1073,8 +981,8 @@ SUMMARY:The Moon occults Antares
 DESCRIPTION:Antares disappears at 04:24:32 and reappears at 05:50:51 IST\, 
  seen from Amritsar.\nThe Moon is 31° up in the SSW · dark sky.\nTimes ag
  ainst the real lunar limb.\nMap\, timings and the view at the Moon's edge:
-  https://occult.alokm.com/antares-2028-04-12?city=Amritsar
-URL:https://occult.alokm.com/antares-2028-04-12?city=Amritsar
+  https://occult.alokm.com/antares-2028-04-12#city=Amritsar
+URL:https://occult.alokm.com/antares-2028-04-12#city=Amritsar
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1091,8 +999,8 @@ SUMMARY:The Moon occults Mercury
 DESCRIPTION:Mercury disappears at 09:17:02 and reappears at 10:12:54 IST\, 
  seen from Amritsar.\nThe Moon is 32° up in the SSE · daylight\, Sun +23
  °.\nTimes against the real lunar limb.\nMap\, timings and the view at the
-  Moon's edge: https://occult.alokm.com/mercury-2029-02-11?city=Amritsar
-URL:https://occult.alokm.com/mercury-2029-02-11?city=Amritsar
+  Moon's edge: https://occult.alokm.com/mercury-2029-02-11#city=Amritsar
+URL:https://occult.alokm.com/mercury-2029-02-11#city=Amritsar
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

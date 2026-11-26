@@ -10,38 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:America/Argentina/Cordoba
 BEGIN:VEVENT
-UID:occ-venus-2026-11-07-cordoba-ar@occult.alokm.com
-DTSTAMP:20260914T034855Z
-DTSTART:20261107T093535Z
-DTEND:20261107T095236Z
-SUMMARY:The Moon occults Venus
-DESCRIPTION:Venus disappears at 06:35:35 and reappears at 06:52:36 -03\, se
- en from Córdoba\, AR.\nThe Moon is 20° up in the E · daylight\, Sun +3
- °.\nTimes against the real lunar limb.\nMap\, timings and the view at the
-  Moon's edge: https://occult.alokm.com/venus-2026-11-07?city=C%C3%B3rdoba%
- 2C%20AR
-URL:https://occult.alokm.com/venus-2026-11-07?city=C%C3%B3rdoba%2C%20AR
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:The Moon occults Venus
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:star-6abfbb1f8dc6-cordoba-ar@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261118T041112Z
-DTEND:20261118T041312Z
-SUMMARY:The Moon hides HR 8500 · mag 5.8
-DESCRIPTION:HR 8500 (magnitude 5.8) disappears at 01:11:12 at the dark limb
-  -03\, seen from Córdoba\, AR.\nThe Moon is 12° up in the W · dark sky.
-  Binoculars show it.\nEvery occultation this month\, for anywhere: https:/
- /occult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:star-6c8817581921-cordoba-ar@occult.alokm.com
 DTSTAMP:20261101T000000Z
 DTSTART:20261122T054821Z

@@ -10,19 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Africa/Nairobi
 BEGIN:VEVENT
-UID:star-a712288b07ad-kakamega-ke@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261112T165339Z
-DTEND:20261112T165539Z
-SUMMARY:The Moon hides 3 Sgr · mag 4.6
-DESCRIPTION:3 Sgr (magnitude 4.6) disappears at 19:53:39 at the dark limb E
- AT\, seen from Kakamega\, KE.\nThe Moon is 15° up in the WSW · dark sky.
-  Binoculars show it.\nEvery occultation this month\, for anywhere: https:/
- /occult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:star-6fe54f80dcf6-kakamega-ke@occult.alokm.com
 DTSTAMP:20270101T000000Z
 DTSTART:20270106T025828Z
@@ -345,8 +332,8 @@ SUMMARY:The Moon occults Mars
 DESCRIPTION:Mars disappears at 20:38:58 and reappears at 21:17:40 EAT\, see
  n from Kakamega\, KE.\nThe Moon is 19° up in the WSW · dark sky.\nTimes 
  against the real lunar limb.\nMap\, timings and the view at the Moon's edg
- e: https://occult.alokm.com/mars-2029-10-11?city=Kakamega%2C%20KE
-URL:https://occult.alokm.com/mars-2029-10-11?city=Kakamega%2C%20KE
+ e: https://occult.alokm.com/mars-2029-10-11#city=Kakamega%2C%20KE
+URL:https://occult.alokm.com/mars-2029-10-11#city=Kakamega%2C%20KE
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

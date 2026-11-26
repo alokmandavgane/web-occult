@@ -10,32 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Asia/Kolkata
 BEGIN:VEVENT
-UID:star-113782606109-navi-mumbai-in@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261115T144829Z
-DTEND:20261115T145029Z
-SUMMARY:The Moon hides 4 Cap · mag 5.9
-DESCRIPTION:4 Cap (magnitude 5.9) disappears at 20:18:29 at the dark limb I
- ST\, seen from Navi Mumbai\, IN.\nThe Moon is 30° up in the SW · dark sk
- y. Binoculars show it.\nEvery occultation this month\, for anywhere: https
- ://occult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:star-98614486764d-navi-mumbai-in@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261116T155913Z
-DTEND:20261116T160113Z
-SUMMARY:The Moon hides HR 8083 · mag 6.2
-DESCRIPTION:HR 8083 (magnitude 6.2) disappears at 21:29:13 at the dark limb
-  IST\, seen from Navi Mumbai\, IN.\nThe Moon is 28° up in the WSW · dark
-  sky. Binoculars show it.\nEvery occultation this month\, for anywhere: ht
- tps://occult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:star-2fbf307edce4-navi-mumbai-in@occult.alokm.com
 DTSTAMP:20261101T000000Z
 DTSTART:20261127T163047Z
@@ -1047,9 +1021,9 @@ SUMMARY:The Moon occults Antares
 DESCRIPTION:Antares disappears at 03:56:50 and reappears at 05:01:01 IST\, 
  seen from Navi Mumbai\, IN.\nThe Moon is 3° up in the ESE · dark sky.\nT
  imes for the Moon's mean limb\, ±2 s.\nMap\, timings and the view at the 
- Moon's edge: https://occult.alokm.com/antares-2028-01-22?lat=19.0368&lon=7
+ Moon's edge: https://occult.alokm.com/antares-2028-01-22#lat=19.0368&lon=7
  3.0158
-URL:https://occult.alokm.com/antares-2028-01-22?lat=19.0368&lon=73.0158
+URL:https://occult.alokm.com/antares-2028-01-22#lat=19.0368&lon=73.0158
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1066,9 +1040,9 @@ SUMMARY:The Moon occults Antares
 DESCRIPTION:Antares disappears at 04:33:50 and reappears at 05:46:24 IST\, 
  seen from Navi Mumbai\, IN.\nThe Moon is 43° up in the SSW · dark sky.\n
  Times for the Moon's mean limb\, ±2 s.\nMap\, timings and the view at the
-  Moon's edge: https://occult.alokm.com/antares-2028-04-12?lat=19.0368&lon=
+  Moon's edge: https://occult.alokm.com/antares-2028-04-12#lat=19.0368&lon=
  73.0158
-URL:https://occult.alokm.com/antares-2028-04-12?lat=19.0368&lon=73.0158
+URL:https://occult.alokm.com/antares-2028-04-12#lat=19.0368&lon=73.0158
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

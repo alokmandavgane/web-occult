@@ -10,72 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Asia/Kolkata
 BEGIN:VEVENT
-UID:ast-2026-11-12-1911-schubart-238336-jalandhar@occult.alokm.com
-DTSTAMP:20260916T023050Z
-DTSTART:20261112T130036Z
-DTEND:20261112T131036Z
-SUMMARY:(1911) Schubart hides a mag 10.7 star · 53% chance
-DESCRIPTION:(1911) Schubart hides a magnitude 10.7 star\, seen from Jalandh
- ar.\nYou're inside the path\, 34 km from the centre line. The star vanishe
- s for up to 1.5 s.\nChance of an occultation here: 53%\, allowing for the 
- path's 1σ of 37 km.\nClosest approach 18:35:36 IST\, give or take 1 s. Th
- e star is 27° up in the SW · dark sky.\nIt fades 6.9 magnitudes for up t
- o 2.3 s on the centre line\, and the path is 67 km wide\, give or take 37 
- km.\nThe map\, the finder chart and the path as KML: https://occult.alokm.
- com/asteroid?e=2026-11-12-1911-schubart-238336
-URL:https://occult.alokm.com/asteroid?e=2026-11-12-1911-schubart-238336
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:(1911) Schubart hides a mag 10.7 star · 53% chance
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:ast-2026-11-13-3179-beruti-311104-jalandhar@occult.alokm.com
-DTSTAMP:20260916T023050Z
-DTSTART:20261113T000019Z
-DTEND:20261113T001019Z
-SUMMARY:(3179) Beruti hides a mag 12.0 star · 38% chance
-DESCRIPTION:(3179) Beruti hides a magnitude 12.0 star\, seen from Jalandhar
- .\nYou're inside the path\, 7 km from the centre line. The star vanishes f
- or up to 0.6 s.\nChance of an occultation here: 38%\, allowing for the pat
- h's 1σ of 20 km.\nClosest approach 05:35:19 IST\, give or take 1 s. The s
- tar is 54° up in the SE · dark sky.\nIt fades 5.4 magnitudes for up to 0
- .8 s on the centre line\, and the path is 21 km wide\, give or take 20 km.
- \nThe map\, the finder chart and the path as KML: https://occult.alokm.com
- /asteroid?e=2026-11-13-3179-beruti-311104
-URL:https://occult.alokm.com/asteroid?e=2026-11-13-3179-beruti-311104
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:(3179) Beruti hides a mag 12.0 star · 38% chance
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:ast-2026-11-16-59-elpis-114880-jalandhar@occult.alokm.com
-DTSTAMP:20260916T023050Z
-DTSTART:20261116T190253Z
-DTEND:20261116T191253Z
-SUMMARY:(59) Elpis hides a mag 12.9 star · 52% chance
-DESCRIPTION:(59) Elpis hides a magnitude 12.9 star\, seen from Jalandhar.\n
- You're inside the path\, 100 km from the centre line. The star vanishes fo
- r up to 4.9 s.\nChance of an occultation here: 52%\, allowing for the path
- 's 1σ of 27 km.\nClosest approach 00:37:53 IST\, give or take 2 s. The st
- ar is 50° up in the ESE · dark sky.\nIt fades 0.4 magnitudes for up to 2
- 8.6 s on the centre line\, and the path is 165 km wide\, give or take 27 k
- m.\nThe map\, the finder chart and the path as KML: https://occult.alokm.c
- om/asteroid?e=2026-11-16-59-elpis-114880
-URL:https://occult.alokm.com/asteroid?e=2026-11-16-59-elpis-114880
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:(59) Elpis hides a mag 12.9 star · 52% chance
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:ast-2026-11-21-65866-wynneozrics-673536-jalandhar@occult.alokm.com
 DTSTAMP:20260916T023050Z
 DTSTART:20261121T153812Z
@@ -1074,8 +1008,8 @@ DESCRIPTION:Antares reappears at 05:02:42 IST\, seen from Jalandhar.\nThe M
  oon rises during the occultation: only the reappearance is above the horiz
  on.\nThe Moon is 10° up in the SE · dark sky.\nTimes against the real lu
  nar limb.\nMap\, timings and the view at the Moon's edge: https://occult.a
- lokm.com/antares-2028-01-22?city=Jalandhar
-URL:https://occult.alokm.com/antares-2028-01-22?city=Jalandhar
+ lokm.com/antares-2028-01-22#city=Jalandhar
+URL:https://occult.alokm.com/antares-2028-01-22#city=Jalandhar
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1092,8 +1026,8 @@ SUMMARY:The Moon occults Alcyone
 DESCRIPTION:Alcyone disappears at 19:32:25 and reappears at 20:38:03 IST\, 
  seen from Jalandhar.\nThe Moon is 39° up in the W · dusk.\nTimes against
   the real lunar limb.\nMap\, timings and the view at the Moon's edge: http
- s://occult.alokm.com/alcyone-2028-03-30?city=Jalandhar
-URL:https://occult.alokm.com/alcyone-2028-03-30?city=Jalandhar
+ s://occult.alokm.com/alcyone-2028-03-30#city=Jalandhar
+URL:https://occult.alokm.com/alcyone-2028-03-30#city=Jalandhar
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1110,8 +1044,8 @@ SUMMARY:The Moon occults Antares
 DESCRIPTION:Antares disappears at 04:26:25 and reappears at 05:52:16 IST\, 
  seen from Jalandhar.\nThe Moon is 31° up in the SSW · dark sky.\nTimes a
  gainst the real lunar limb.\nMap\, timings and the view at the Moon's edge
- : https://occult.alokm.com/antares-2028-04-12?city=Jalandhar
-URL:https://occult.alokm.com/antares-2028-04-12?city=Jalandhar
+ : https://occult.alokm.com/antares-2028-04-12#city=Jalandhar
+URL:https://occult.alokm.com/antares-2028-04-12#city=Jalandhar
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1128,8 +1062,8 @@ SUMMARY:The Moon occults Mercury
 DESCRIPTION:Mercury disappears at 09:19:42 and reappears at 10:12:29 IST\, 
  seen from Jalandhar.\nThe Moon is 33° up in the SSE · daylight\, Sun +24
  °.\nTimes against the real lunar limb.\nMap\, timings and the view at the
-  Moon's edge: https://occult.alokm.com/mercury-2029-02-11?city=Jalandhar
-URL:https://occult.alokm.com/mercury-2029-02-11?city=Jalandhar
+  Moon's edge: https://occult.alokm.com/mercury-2029-02-11#city=Jalandhar
+URL:https://occult.alokm.com/mercury-2029-02-11#city=Jalandhar
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

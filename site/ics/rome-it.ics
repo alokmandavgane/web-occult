@@ -10,32 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Europe/Rome
 BEGIN:VEVENT
-UID:star-f09600dfd466-rome-it@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261114T182246Z
-DTEND:20261114T182446Z
-SUMMARY:The Moon hides 52 Sgr · mag 4.6
-DESCRIPTION:52 Sgr (magnitude 4.6) disappears at 19:22:46 at the dark limb 
- CET\, seen from Rome\, IT.\nThe Moon is 10° up in the SW · dark sky. Bin
- oculars show it.\nEvery occultation this month\, for anywhere: https://occ
- ult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:star-a8be70e79ea1-rome-it@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261116T185126Z
-DTEND:20261116T185326Z
-SUMMARY:The Moon hides HR 8122 · mag 6.1
-DESCRIPTION:HR 8122 (magnitude 6.1) disappears at 19:51:26 at the dark limb
-  CET\, seen from Rome\, IT.\nThe Moon is 24° up in the SW · dark sky. Bi
- noculars show it.\nEvery occultation this month\, for anywhere: https://oc
- cult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:star-2c454abd560e-rome-it@occult.alokm.com
 DTSTAMP:20261201T000000Z
 DTSTART:20261205T042255Z
@@ -424,9 +398,9 @@ SUMMARY:The Moon occults Alcyone
 DESCRIPTION:Alcyone disappears at 14:05:26 and reappears at 15:19:45 CEST\,
   seen from Rome\, IT.\nThe Moon is 56° up in the ESE · daylight\, Sun +5
  1°.\nTimes for the Moon's mean limb\, ±2 s.\nMap\, timings and the view 
- at the Moon's edge: https://occult.alokm.com/alcyone-2028-03-30?lat=41.891
+ at the Moon's edge: https://occult.alokm.com/alcyone-2028-03-30#lat=41.891
  9&lon=12.5113
-URL:https://occult.alokm.com/alcyone-2028-03-30?lat=41.8919&lon=12.5113
+URL:https://occult.alokm.com/alcyone-2028-03-30#lat=41.8919&lon=12.5113
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -444,8 +418,8 @@ DESCRIPTION:Antares reappears at 00:21:16 CEST\, seen from Rome\, IT.\nThe
  Moon rises during the occultation: only the reappearance is above the hori
  zon.\nThe Moon is 3° up in the SE · dark sky.\nTimes for the Moon's mean
   limb\, ±2 s.\nMap\, timings and the view at the Moon's edge: https://occ
- ult.alokm.com/antares-2028-04-12?lat=41.8919&lon=12.5113
-URL:https://occult.alokm.com/antares-2028-04-12?lat=41.8919&lon=12.5113
+ ult.alokm.com/antares-2028-04-12#lat=41.8919&lon=12.5113
+URL:https://occult.alokm.com/antares-2028-04-12#lat=41.8919&lon=12.5113
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

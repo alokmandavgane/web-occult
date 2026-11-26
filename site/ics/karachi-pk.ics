@@ -10,50 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Asia/Karachi
 BEGIN:VEVENT
-UID:ast-2026-11-15-1434-margot-637504-karachi-pk@occult.alokm.com
-DTSTAMP:20260916T023050Z
-DTSTART:20261115T141505Z
-DTEND:20261115T142505Z
-SUMMARY:(1434) Margot hides a mag 11.8 star · 42% chance
-DESCRIPTION:(1434) Margot hides a magnitude 11.8 star\, seen from Karachi\,
-  PK.\nYou're inside the path\, 4 km from the centre line. The star vanishe
- s for up to 0.7 s.\nChance of an occultation here: 42%\, allowing for the 
- path's 1σ of 24 km.\nClosest approach 19:20:05 PKT\, give or take 1 s. Th
- e star is 24° up in the SW · dark sky.\nIt fades 4.3 magnitudes for up t
- o 0.7 s on the centre line\, and the path is 27 km wide\, give or take 24 
- km.\nThe map\, the finder chart and the path as KML: https://occult.alokm.
- com/asteroid?e=2026-11-15-1434-margot-637504
-URL:https://occult.alokm.com/asteroid?e=2026-11-15-1434-margot-637504
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:(1434) Margot hides a mag 11.8 star · 42% chance
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:ast-2026-11-16-59-elpis-114880-karachi-pk@occult.alokm.com
-DTSTAMP:20260916T023050Z
-DTSTART:20261116T190542Z
-DTEND:20261116T191542Z
-SUMMARY:(59) Elpis hides a mag 12.9 star · 99% chance
-DESCRIPTION:(59) Elpis hides a magnitude 12.9 star\, seen from Karachi\, PK
- .\nYou're inside the path\, 17 km from the centre line. The star vanishes 
- for up to 27.1 s.\nChance of an occultation here: 99%\, allowing for the p
- ath's 1σ of 27 km.\nClosest approach 00:10:42 PKT\, give or take 2 s. The
-  star is 45° up in the E · dark sky.\nIt fades 0.4 magnitudes for up to 
- 28.6 s on the centre line\, and the path is 165 km wide\, give or take 27 
- km.\nThe map\, the finder chart and the path as KML: https://occult.alokm.
- com/asteroid?e=2026-11-16-59-elpis-114880
-URL:https://occult.alokm.com/asteroid?e=2026-11-16-59-elpis-114880
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:(59) Elpis hides a mag 12.9 star · 99% chance
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:star-516ae21d2071-karachi-pk@occult.alokm.com
 DTSTAMP:20261101T000000Z
 DTSTART:20261128T201017Z
@@ -884,8 +840,8 @@ DESCRIPTION:Antares reappears at 04:29:14 PKT\, seen from Karachi\, PK.\nTh
  e Moon rises during the occultation: only the reappearance is above the ho
  rizon.\nThe Moon is 7° up in the ESE · dark sky.\nTimes for the Moon's m
  ean limb\, ±2 s.\nMap\, timings and the view at the Moon's edge: https://
- occult.alokm.com/antares-2028-01-22?lat=24.8608&lon=67.0104
-URL:https://occult.alokm.com/antares-2028-01-22?lat=24.8608&lon=67.0104
+ occult.alokm.com/antares-2028-01-22#lat=24.8608&lon=67.0104
+URL:https://occult.alokm.com/antares-2028-01-22#lat=24.8608&lon=67.0104
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -902,8 +858,8 @@ SUMMARY:The Moon occults Alcyone
 DESCRIPTION:Alcyone disappears at 19:14:56 and reappears at 19:50:42 PKT\, 
  seen from Karachi\, PK.\nThe Moon is 43° up in the W · dusk.\nTimes for 
  the Moon's mean limb\, ±2 s.\nMap\, timings and the view at the Moon's ed
- ge: https://occult.alokm.com/alcyone-2028-03-30?lat=24.8608&lon=67.0104
-URL:https://occult.alokm.com/alcyone-2028-03-30?lat=24.8608&lon=67.0104
+ ge: https://occult.alokm.com/alcyone-2028-03-30#lat=24.8608&lon=67.0104
+URL:https://occult.alokm.com/alcyone-2028-03-30#lat=24.8608&lon=67.0104
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -920,9 +876,9 @@ SUMMARY:The Moon occults Antares
 DESCRIPTION:Antares disappears at 03:39:18 and reappears at 05:06:32 PKT\, 
  seen from Karachi\, PK.\nThe Moon is 39° up in the S · dark sky.\nTimes 
  for the Moon's mean limb\, ±2 s.\nMap\, timings and the view at the Moon'
- s edge: https://occult.alokm.com/antares-2028-04-12?lat=24.8608&lon=67.010
+ s edge: https://occult.alokm.com/antares-2028-04-12#lat=24.8608&lon=67.010
  4
-URL:https://occult.alokm.com/antares-2028-04-12?lat=24.8608&lon=67.0104
+URL:https://occult.alokm.com/antares-2028-04-12#lat=24.8608&lon=67.0104
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -939,9 +895,9 @@ SUMMARY:The Moon occults Mercury
 DESCRIPTION:Mercury disappears at 08:38:25 and reappears at 08:57:24 PKT\, 
  seen from Karachi\, PK.\nThe Moon is 33° up in the SE · daylight\, Sun +
  18°.\nTimes for the Moon's mean limb\, ±2 s.\nMap\, timings and the view
-  at the Moon's edge: https://occult.alokm.com/mercury-2029-02-11?lat=24.86
+  at the Moon's edge: https://occult.alokm.com/mercury-2029-02-11#lat=24.86
  08&lon=67.0104
-URL:https://occult.alokm.com/mercury-2029-02-11?lat=24.8608&lon=67.0104
+URL:https://occult.alokm.com/mercury-2029-02-11#lat=24.8608&lon=67.0104
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

@@ -10,32 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Asia/Kolkata
 BEGIN:VEVENT
-UID:star-ceefc0755991-cuddalore@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261115T144611Z
-DTEND:20261115T144811Z
-SUMMARY:The Moon hides 4 Cap · mag 5.9
-DESCRIPTION:4 Cap (magnitude 5.9) disappears at 20:16:11 at the dark limb I
- ST\, seen from Cuddalore.\nThe Moon is 29° up in the WSW · dark sky. Bin
- oculars show it.\nEvery occultation this month\, for anywhere: https://occ
- ult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:star-a8cf178f71fe-cuddalore@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261116T155514Z
-DTEND:20261116T155714Z
-SUMMARY:The Moon hides HR 8083 · mag 6.2
-DESCRIPTION:HR 8083 (magnitude 6.2) disappears at 21:25:14 at the dark limb
-  IST\, seen from Cuddalore.\nThe Moon is 26° up in the WSW · dark sky. B
- inoculars show it.\nEvery occultation this month\, for anywhere: https://o
- ccult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:ast-2026-11-21-59-elpis-158080-cuddalore@occult.alokm.com
 DTSTAMP:20260916T023050Z
 DTSTART:20261121T201319Z
@@ -922,8 +896,8 @@ SUMMARY:The Moon occults Antares
 DESCRIPTION:Antares disappears at 04:00:57 and reappears at 05:05:57 IST\, 
  seen from Cuddalore.\nThe Moon is 13° up in the ESE · dark sky.\nTimes a
  gainst the real lunar limb.\nMap\, timings and the view at the Moon's edge
- : https://occult.alokm.com/antares-2028-01-22?city=Cuddalore
-URL:https://occult.alokm.com/antares-2028-01-22?city=Cuddalore
+ : https://occult.alokm.com/antares-2028-01-22#city=Cuddalore
+URL:https://occult.alokm.com/antares-2028-01-22#city=Cuddalore
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

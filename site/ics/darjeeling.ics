@@ -10,54 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Asia/Kolkata
 BEGIN:VEVENT
-UID:star-2406bac40ee1-darjeeling@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261115T150038Z
-DTEND:20261115T150238Z
-SUMMARY:The Moon hides 4 Cap · mag 5.9
-DESCRIPTION:4 Cap (magnitude 5.9) disappears at 20:30:38 at the dark limb I
- ST\, seen from Darjeeling.\nThe Moon is 12° up in the WSW · dark sky. Bi
- noculars show it.\nEvery occultation this month\, for anywhere: https://oc
- cult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:star-8e8e22c580c0-darjeeling@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261116T161036Z
-DTEND:20261116T161236Z
-SUMMARY:The Moon hides HR 8083 · mag 6.2
-DESCRIPTION:HR 8083 (magnitude 6.2) disappears at 21:40:36 at the dark limb
-  IST\, seen from Darjeeling.\nThe Moon is 9° up in the WSW · dark sky. B
- inoculars show it.\nEvery occultation this month\, for anywhere: https://o
- ccult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:ast-2026-11-16-5116-korsor-752896-darjeeling@occult.alokm.com
-DTSTAMP:20260916T023050Z
-DTSTART:20261116T163051Z
-DTEND:20261116T164051Z
-SUMMARY:(5116) Korsor hides a mag 12.6 star · 46% chance
-DESCRIPTION:(5116) Korsor hides a magnitude 12.6 star\, seen from Darjeelin
- g.\nYou're inside the path\, 4 km from the centre line. The star vanishes 
- for up to 6.1 s.\nChance of an occultation here: 46%\, allowing for the pa
- th's 1σ of 15 km.\nClosest approach 22:05:51 IST\, give or take 5 s. The 
- star is 22° up in the ENE · dark sky.\nIt fades 4.2 magnitudes for up to
-  6.6 s on the centre line\, and the path is 19 km wide\, give or take 15 k
- m.\nThe map\, the finder chart and the path as KML: https://occult.alokm.c
- om/asteroid?e=2026-11-16-5116-korsor-752896
-URL:https://occult.alokm.com/asteroid?e=2026-11-16-5116-korsor-752896
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:(5116) Korsor hides a mag 12.6 star · 46% chance
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:ast-2026-11-21-1409-isko-322560-darjeeling@occult.alokm.com
 DTSTAMP:20260916T023050Z
 DTSTART:20261121T133705Z
@@ -1026,8 +978,8 @@ SUMMARY:The Moon occults Antares
 DESCRIPTION:Antares disappears at 04:13:07 and reappears at 05:09:34 IST\, 
  seen from Darjeeling.\nThe Moon is 13° up in the SE · dark sky.\nTimes a
  gainst the real lunar limb.\nMap\, timings and the view at the Moon's edge
- : https://occult.alokm.com/antares-2028-01-22?city=Darjeeling
-URL:https://occult.alokm.com/antares-2028-01-22?city=Darjeeling
+ : https://occult.alokm.com/antares-2028-01-22#city=Darjeeling
+URL:https://occult.alokm.com/antares-2028-01-22#city=Darjeeling
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1044,8 +996,8 @@ SUMMARY:The Moon occults Alcyone
 DESCRIPTION:Alcyone disappears at 19:46:43 and reappears at 20:46:05 IST\, 
  seen from Darjeeling.\nThe Moon is 24° up in the WNW · dark sky.\nTimes 
  against the real lunar limb.\nMap\, timings and the view at the Moon's edg
- e: https://occult.alokm.com/alcyone-2028-03-30?city=Darjeeling
-URL:https://occult.alokm.com/alcyone-2028-03-30?city=Darjeeling
+ e: https://occult.alokm.com/alcyone-2028-03-30#city=Darjeeling
+URL:https://occult.alokm.com/alcyone-2028-03-30#city=Darjeeling
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1062,8 +1014,8 @@ SUMMARY:The Moon occults Antares
 DESCRIPTION:Antares disappears at 05:01:11 and reappears at 06:10:09 IST\, 
  seen from Darjeeling.\nThe Moon is 27° up in the SW · twilight.\nTimes a
  gainst the real lunar limb.\nMap\, timings and the view at the Moon's edge
- : https://occult.alokm.com/antares-2028-04-12?city=Darjeeling
-URL:https://occult.alokm.com/antares-2028-04-12?city=Darjeeling
+ : https://occult.alokm.com/antares-2028-04-12#city=Darjeeling
+URL:https://occult.alokm.com/antares-2028-04-12#city=Darjeeling
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

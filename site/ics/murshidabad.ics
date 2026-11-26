@@ -10,54 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Asia/Kolkata
 BEGIN:VEVENT
-UID:star-a6f081bd4d31-murshidabad@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261115T145825Z
-DTEND:20261115T150025Z
-SUMMARY:The Moon hides 4 Cap · mag 5.9
-DESCRIPTION:4 Cap (magnitude 5.9) disappears at 20:28:25 at the dark limb I
- ST\, seen from Murshidabad.\nThe Moon is 13° up in the WSW · dark sky. B
- inoculars show it.\nEvery occultation this month\, for anywhere: https://o
- ccult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:star-4895ca35b59a-murshidabad@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261116T160734Z
-DTEND:20261116T160934Z
-SUMMARY:The Moon hides HR 8083 · mag 6.2
-DESCRIPTION:HR 8083 (magnitude 6.2) disappears at 21:37:34 at the dark limb
-  IST\, seen from Murshidabad.\nThe Moon is 11° up in the WSW · dark sky.
-  Binoculars show it.\nEvery occultation this month\, for anywhere: https:/
- /occult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:ast-2026-11-18-799-gudula-360000-murshidabad@occult.alokm.com
-DTSTAMP:20260916T023050Z
-DTSTART:20261118T152536Z
-DTEND:20261118T153536Z
-SUMMARY:(799) Gudula hides a mag 8.2 star · 70% chance
-DESCRIPTION:(799) Gudula hides a magnitude 8.2 star\, seen from Murshidabad
- .\nYou're inside the path\, 17 km from the centre line. The star vanishes 
- for up to 5.3 s.\nChance of an occultation here: 70%\, allowing for the pa
- th's 1σ of 14 km.\nClosest approach 21:00:36 IST\, give or take 2 s. The 
- star is 48° up in the SW · dark sky.\nIt fades 6.6 magnitudes for up to 
- 6.8 s on the centre line\, and the path is 47 km wide\, give or take 14 km
- .\nThe map\, the finder chart and the path as KML: https://occult.alokm.co
- m/asteroid?e=2026-11-18-799-gudula-360000
-URL:https://occult.alokm.com/asteroid?e=2026-11-18-799-gudula-360000
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:(799) Gudula hides a mag 8.2 star · 70% chance
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:ast-2026-11-23-586-thekla-085184-murshidabad@occult.alokm.com
 DTSTAMP:20260916T023050Z
 DTSTART:20261123T182220Z
@@ -890,8 +842,8 @@ SUMMARY:The Moon occults Antares
 DESCRIPTION:Antares disappears at 04:08:31 and reappears at 05:12:58 IST\, 
  seen from Murshidabad.\nThe Moon is 14° up in the SE · dark sky.\nTimes 
  against the real lunar limb.\nMap\, timings and the view at the Moon's edg
- e: https://occult.alokm.com/antares-2028-01-22?city=Murshidabad
-URL:https://occult.alokm.com/antares-2028-01-22?city=Murshidabad
+ e: https://occult.alokm.com/antares-2028-01-22#city=Murshidabad
+URL:https://occult.alokm.com/antares-2028-01-22#city=Murshidabad
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -908,8 +860,8 @@ SUMMARY:The Moon occults Alcyone
 DESCRIPTION:Alcyone disappears at 19:51:21 and reappears at 20:46:36 IST\, 
  seen from Murshidabad.\nThe Moon is 23° up in the WNW · dark sky.\nTimes
   against the real lunar limb.\nMap\, timings and the view at the Moon's ed
- ge: https://occult.alokm.com/alcyone-2028-03-30?city=Murshidabad
-URL:https://occult.alokm.com/alcyone-2028-03-30?city=Murshidabad
+ ge: https://occult.alokm.com/alcyone-2028-03-30#city=Murshidabad
+URL:https://occult.alokm.com/alcyone-2028-03-30#city=Murshidabad
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -926,8 +878,8 @@ SUMMARY:The Moon occults Antares
 DESCRIPTION:Antares disappears at 05:06:15 and reappears at 06:09:01 IST\, 
  seen from Murshidabad.\nThe Moon is 28° up in the SW · twilight.\nTimes 
  against the real lunar limb.\nMap\, timings and the view at the Moon's edg
- e: https://occult.alokm.com/antares-2028-04-12?city=Murshidabad
-URL:https://occult.alokm.com/antares-2028-04-12?city=Murshidabad
+ e: https://occult.alokm.com/antares-2028-04-12#city=Murshidabad
+URL:https://occult.alokm.com/antares-2028-04-12#city=Murshidabad
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

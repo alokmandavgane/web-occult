@@ -10,32 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Asia/Kolkata
 BEGIN:VEVENT
-UID:star-746666882199-balasore@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261115T145623Z
-DTEND:20261115T145823Z
-SUMMARY:The Moon hides 4 Cap · mag 5.9
-DESCRIPTION:4 Cap (magnitude 5.9) disappears at 20:26:23 at the dark limb I
- ST\, seen from Balasore.\nThe Moon is 16° up in the WSW · dark sky. Bino
- culars show it.\nEvery occultation this month\, for anywhere: https://occu
- lt.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:star-4c7f73715eb5-balasore@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261116T160511Z
-DTEND:20261116T160711Z
-SUMMARY:The Moon hides HR 8083 · mag 6.2
-DESCRIPTION:HR 8083 (magnitude 6.2) disappears at 21:35:11 at the dark limb
-  IST\, seen from Balasore.\nThe Moon is 14° up in the WSW · dark sky. Bi
- noculars show it.\nEvery occultation this month\, for anywhere: https://oc
- cult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:star-770a22bfc92f-balasore@occult.alokm.com
 DTSTAMP:20261101T000000Z
 DTSTART:20261127T164256Z
@@ -940,8 +914,8 @@ SUMMARY:The Moon occults Antares
 DESCRIPTION:Antares disappears at 04:03:55 and reappears at 05:14:11 IST\, 
  seen from Balasore.\nThe Moon is 14° up in the SE · dark sky.\nTimes aga
  inst the real lunar limb.\nMap\, timings and the view at the Moon's edge: 
- https://occult.alokm.com/antares-2028-01-22?city=Balasore
-URL:https://occult.alokm.com/antares-2028-01-22?city=Balasore
+ https://occult.alokm.com/antares-2028-01-22#city=Balasore
+URL:https://occult.alokm.com/antares-2028-01-22#city=Balasore
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -958,8 +932,8 @@ SUMMARY:The Moon occults Alcyone
 DESCRIPTION:Alcyone disappears at 19:56:47 and reappears at 20:45:02 IST\, 
  seen from Balasore.\nThe Moon is 22° up in the WNW · dark sky.\nTimes ag
  ainst the real lunar limb.\nMap\, timings and the view at the Moon's edge:
-  https://occult.alokm.com/alcyone-2028-03-30?city=Balasore
-URL:https://occult.alokm.com/alcyone-2028-03-30?city=Balasore
+  https://occult.alokm.com/alcyone-2028-03-30#city=Balasore
+URL:https://occult.alokm.com/alcyone-2028-03-30#city=Balasore
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -976,8 +950,8 @@ SUMMARY:The Moon occults Antares
 DESCRIPTION:Antares disappears at 05:08:31 and reappears at 06:05:39 IST\, 
  seen from Balasore.\nThe Moon is 31° up in the SW · twilight.\nTimes aga
  inst the real lunar limb.\nMap\, timings and the view at the Moon's edge: 
- https://occult.alokm.com/antares-2028-04-12?city=Balasore
-URL:https://occult.alokm.com/antares-2028-04-12?city=Balasore
+ https://occult.alokm.com/antares-2028-04-12#city=Balasore
+URL:https://occult.alokm.com/antares-2028-04-12#city=Balasore
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

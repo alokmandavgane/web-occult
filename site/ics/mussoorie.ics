@@ -10,104 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Asia/Kolkata
 BEGIN:VEVENT
-UID:ast-2026-11-10-4980-magomaev-499904-mussoorie@occult.alokm.com
-DTSTAMP:20260916T023050Z
-DTSTART:20261110T144210Z
-DTEND:20261110T145210Z
-SUMMARY:(4980) Magomaev hides a mag 11.8 star (just outside the path) · 27
- % chance
-DESCRIPTION:(4980) Magomaev hides a magnitude 11.8 star\, seen from Mussoor
- ie.\nThe edge is 8 km to the NNW. A miss is likely\, but an edge timing is
-  very valuable.\nChance of an occultation here: 27%\, allowing for the pat
- h's 1σ of 13 km.\nClosest approach 20:17:10 IST\, give or take 2 s. The s
- tar is 38° up in the E · dark sky.\nIt fades 4.4 magnitudes for up to 1.
- 6 s on the centre line\, and the path is 17 km wide\, give or take 13 km.\
- nThe map\, the finder chart and the path as KML: https://occult.alokm.com/
- asteroid?e=2026-11-10-4980-magomaev-499904
-URL:https://occult.alokm.com/asteroid?e=2026-11-10-4980-magomaev-499904
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:(4980) Magomaev hides a mag 11.8 star (just outside the path) 
- · 27% chance
-TRIGGER:-PT90M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:ast-2026-11-13-3179-beruti-311104-mussoorie@occult.alokm.com
-DTSTAMP:20260916T023050Z
-DTSTART:20261113T000027Z
-DTEND:20261113T001027Z
-SUMMARY:(3179) Beruti hides a mag 12.0 star (just outside the path) · 27% 
- chance
-DESCRIPTION:(3179) Beruti hides a magnitude 12.0 star\, seen from Mussoorie
- .\nThe edge is 8 km to the NNE. A miss is likely\, but an edge timing is v
- ery valuable.\nChance of an occultation here: 27%\, allowing for the path'
- s 1σ of 20 km.\nClosest approach 05:35:27 IST\, give or take 1 s. The sta
- r is 57° up in the SE · dark sky.\nIt fades 5.4 magnitudes for up to 0.8
-  s on the centre line\, and the path is 21 km wide\, give or take 20 km.\n
- The map\, the finder chart and the path as KML: https://occult.alokm.com/a
- steroid?e=2026-11-13-3179-beruti-311104
-URL:https://occult.alokm.com/asteroid?e=2026-11-13-3179-beruti-311104
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:(3179) Beruti hides a mag 12.0 star (just outside the path) · 
- 27% chance
-TRIGGER:-PT90M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:star-a2d7fc9e5483-mussoorie@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261115T151123Z
-DTEND:20261115T151323Z
-SUMMARY:The Moon hides 4 Cap · mag 5.9
-DESCRIPTION:4 Cap (magnitude 5.9) disappears at 20:41:23 at the dark limb I
- ST\, seen from Mussoorie.\nThe Moon is 15° up in the SW · dark sky. Bino
- culars show it.\nEvery occultation this month\, for anywhere: https://occu
- lt.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:star-8621c9df8a31-mussoorie@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261116T162520Z
-DTEND:20261116T162720Z
-SUMMARY:The Moon hides HR 8083 · mag 6.2
-DESCRIPTION:HR 8083 (magnitude 6.2) disappears at 21:55:20 at the dark limb
-  IST\, seen from Mussoorie.\nThe Moon is 13° up in the WSW · dark sky. B
- inoculars show it.\nEvery occultation this month\, for anywhere: https://o
- ccult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:ast-2026-11-16-59-elpis-114880-mussoorie@occult.alokm.com
-DTSTAMP:20260916T023050Z
-DTSTART:20261116T190237Z
-DTEND:20261116T191237Z
-SUMMARY:(59) Elpis hides a mag 12.9 star (just outside the path) · 30% cha
- nce
-DESCRIPTION:(59) Elpis hides a magnitude 12.9 star\, seen from Mussoorie.\n
- The edge is 17 km to the NW. A miss is likely\, but an edge timing is very
-  valuable.\nChance of an occultation here: 30%\, allowing for the path's 1
- σ of 27 km.\nClosest approach 00:37:37 IST\, give or take 2 s. The star i
- s 52° up in the ESE · dark sky.\nIt fades 0.4 magnitudes for up to 28.6 
- s on the centre line\, and the path is 165 km wide\, give or take 27 km.\n
- The map\, the finder chart and the path as KML: https://occult.alokm.com/a
- steroid?e=2026-11-16-59-elpis-114880
-URL:https://occult.alokm.com/asteroid?e=2026-11-16-59-elpis-114880
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:(59) Elpis hides a mag 12.9 star (just outside the path) · 30%
-  chance
-TRIGGER:-PT105M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:ast-2026-11-22-529-preziosa-127424-mussoorie@occult.alokm.com
 DTSTAMP:20260916T023050Z
 DTSTART:20261122T134311Z
@@ -1158,8 +1060,8 @@ SUMMARY:The Moon occults Antares
 DESCRIPTION:Antares disappears at 04:05:43 and reappears at 05:03:37 IST\, 
  seen from Mussoorie.\nThe Moon is 2° up in the ESE · dark sky.\nTimes ag
  ainst the real lunar limb.\nMap\, timings and the view at the Moon's edge:
-  https://occult.alokm.com/antares-2028-01-22?city=Mussoorie
-URL:https://occult.alokm.com/antares-2028-01-22?city=Mussoorie
+  https://occult.alokm.com/antares-2028-01-22#city=Mussoorie
+URL:https://occult.alokm.com/antares-2028-01-22#city=Mussoorie
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1176,8 +1078,8 @@ SUMMARY:The Moon occults Alcyone
 DESCRIPTION:Alcyone disappears at 19:35:57 and reappears at 20:40:09 IST\, 
  seen from Mussoorie.\nThe Moon is 36° up in the W · dark sky.\nTimes aga
  inst the real lunar limb.\nMap\, timings and the view at the Moon's edge: 
- https://occult.alokm.com/alcyone-2028-03-30?city=Mussoorie
-URL:https://occult.alokm.com/alcyone-2028-03-30?city=Mussoorie
+ https://occult.alokm.com/alcyone-2028-03-30#city=Mussoorie
+URL:https://occult.alokm.com/alcyone-2028-03-30#city=Mussoorie
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1194,8 +1096,8 @@ SUMMARY:The Moon occults Antares
 DESCRIPTION:Antares disappears at 04:33:04 and reappears at 05:56:57 IST\, 
  seen from Mussoorie.\nThe Moon is 31° up in the SSW · dark sky.\nTimes a
  gainst the real lunar limb.\nMap\, timings and the view at the Moon's edge
- : https://occult.alokm.com/antares-2028-04-12?city=Mussoorie
-URL:https://occult.alokm.com/antares-2028-04-12?city=Mussoorie
+ : https://occult.alokm.com/antares-2028-04-12#city=Mussoorie
+URL:https://occult.alokm.com/antares-2028-04-12#city=Mussoorie
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1212,8 +1114,8 @@ SUMMARY:The Moon occults Mercury
 DESCRIPTION:Mercury disappears at 09:31:17 and reappears at 10:09:21 IST\, 
  seen from Mussoorie.\nThe Moon is 36° up in the SSE · daylight\, Sun +28
  °.\nTimes against the real lunar limb.\nMap\, timings and the view at the
-  Moon's edge: https://occult.alokm.com/mercury-2029-02-11?city=Mussoorie
-URL:https://occult.alokm.com/mercury-2029-02-11?city=Mussoorie
+  Moon's edge: https://occult.alokm.com/mercury-2029-02-11#city=Mussoorie
+URL:https://occult.alokm.com/mercury-2029-02-11#city=Mussoorie
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

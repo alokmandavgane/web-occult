@@ -10,19 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Africa/Cairo
 BEGIN:VEVENT
-UID:star-eea92408a119-alexandria-eg@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261114T182751Z
-DTEND:20261114T182951Z
-SUMMARY:The Moon hides 51 Sgr · mag 5.7
-DESCRIPTION:51 Sgr (magnitude 5.7) disappears at 20:27:51 at the dark limb 
- EET\, seen from Alexandria\, EG.\nThe Moon is 5° up in the WSW · dark sk
- y. Binoculars show it.\nEvery occultation this month\, for anywhere: https
- ://occult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:star-62addc4f0f41-alexandria-eg@occult.alokm.com
 DTSTAMP:20261101T000000Z
 DTSTART:20261130T220914Z
@@ -436,9 +423,9 @@ SUMMARY:The Moon occults Mars
 DESCRIPTION:Mars disappears at 14:10:37 and reappears at 15:41:49 EET\, see
  n from Alexandria\, EG.\nThe Moon is 35° up in the SSW · daylight\, Sun 
  +27°.\nTimes against the real lunar limb.\nMap\, timings and the view at 
- the Moon's edge: https://occult.alokm.com/mars-2027-12-29?city=Alexandria%
+ the Moon's edge: https://occult.alokm.com/mars-2027-12-29#city=Alexandria%
  2C%20EG
-URL:https://occult.alokm.com/mars-2027-12-29?city=Alexandria%2C%20EG
+URL:https://occult.alokm.com/mars-2027-12-29#city=Alexandria%2C%20EG
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -455,9 +442,9 @@ SUMMARY:The Moon occults Alcyone
 DESCRIPTION:Alcyone disappears at 14:25:28 and reappears at 15:41:50 EET\, 
  seen from Alexandria\, EG.\nThe Moon is 77° up in the ESE · daylight\, S
  un +47°.\nTimes for the Moon's mean limb\, ±2 s.\nMap\, timings and the 
- view at the Moon's edge: https://occult.alokm.com/alcyone-2028-03-30?lat=3
+ view at the Moon's edge: https://occult.alokm.com/alcyone-2028-03-30#lat=3
  1.2018&lon=29.9158
-URL:https://occult.alokm.com/alcyone-2028-03-30?lat=31.2018&lon=29.9158
+URL:https://occult.alokm.com/alcyone-2028-03-30#lat=31.2018&lon=29.9158
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -474,9 +461,9 @@ SUMMARY:The Moon occults Antares
 DESCRIPTION:Antares disappears at 23:43:07 and reappears at 00:32:22 EET\, 
  seen from Alexandria\, EG.\nThe Moon is 15° up in the SE · dark sky.\nTi
  mes for the Moon's mean limb\, ±2 s.\nMap\, timings and the view at the M
- oon's edge: https://occult.alokm.com/antares-2028-04-12?lat=31.2018&lon=29
+ oon's edge: https://occult.alokm.com/antares-2028-04-12#lat=31.2018&lon=29
  .9158
-URL:https://occult.alokm.com/antares-2028-04-12?lat=31.2018&lon=29.9158
+URL:https://occult.alokm.com/antares-2028-04-12#lat=31.2018&lon=29.9158
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

@@ -10,33 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Africa/Ouagadougou
 BEGIN:VEVENT
-UID:star-bf3a32c463de-ouagadougou-bf@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261113T185355Z
-DTEND:20261113T194728Z
-SUMMARY:The Moon hides φ Sgr · mag 3.1
-DESCRIPTION:φ Sgr (magnitude 3.1) disappears at 18:53:55 at the dark limb 
- and reappears at 19:47:28 at the bright limb GMT\, seen from Ouagadougou\,
-  BF.\nThe Moon is 25° up in the SW · dark sky. Binoculars show it.\nEver
- y occultation this month\, for anywhere: https://occult.alokm.com/moon-sta
- rs-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:star-398e0ed96aaa-ouagadougou-bf@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261114T181802Z
-DTEND:20261114T182002Z
-SUMMARY:The Moon hides 52 Sgr · mag 4.6
-DESCRIPTION:52 Sgr (magnitude 4.6) disappears at 18:18:02 at the dark limb 
- GMT\, seen from Ouagadougou\, BF.\nThe Moon is 41° up in the SW · dusk. 
- Binoculars show it.\nEvery occultation this month\, for anywhere: https://
- occult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:star-377b9f89b2d5-ouagadougou-bf@occult.alokm.com
 DTSTAMP:20261201T000000Z
 DTSTART:20261202T035259Z
@@ -335,9 +308,9 @@ SUMMARY:The Moon occults Mars
 DESCRIPTION:Mars disappears at 10:14:07 and reappears at 11:59:01 GMT\, see
  n from Ouagadougou\, BF.\nThe Moon is 31° up in the SE · daylight\, Sun 
  +45°.\nTimes against the real lunar limb.\nMap\, timings and the view at 
- the Moon's edge: https://occult.alokm.com/mars-2027-12-29?city=Ouagadougou
+ the Moon's edge: https://occult.alokm.com/mars-2027-12-29#city=Ouagadougou
  %2C%20BF
-URL:https://occult.alokm.com/mars-2027-12-29?city=Ouagadougou%2C%20BF
+URL:https://occult.alokm.com/mars-2027-12-29#city=Ouagadougou%2C%20BF
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -354,9 +327,9 @@ SUMMARY:The Moon occults Alcyone
 DESCRIPTION:Alcyone disappears at 11:13:11 and reappears at 12:06:27 GMT\, 
  seen from Ouagadougou\, BF.\nThe Moon is 31° up in the ENE · daylight\, 
  Sun +74°.\nTimes for the Moon's mean limb\, ±2 s.\nMap\, timings and the
-  view at the Moon's edge: https://occult.alokm.com/alcyone-2028-03-30?lat=
+  view at the Moon's edge: https://occult.alokm.com/alcyone-2028-03-30#lat=
  12.3657&lon=-1.5339
-URL:https://occult.alokm.com/alcyone-2028-03-30?lat=12.3657&lon=-1.5339
+URL:https://occult.alokm.com/alcyone-2028-03-30#lat=12.3657&lon=-1.5339
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

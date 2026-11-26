@@ -10,19 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Africa/Monrovia
 BEGIN:VEVENT
-UID:star-22e26e26becc-monrovia-lr@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261113T193836Z
-DTEND:20261113T194036Z
-SUMMARY:The Moon hides φ Sgr · mag 3.1
-DESCRIPTION:φ Sgr (magnitude 3.1) reappears at 19:38:36 at the bright limb
-  GMT\, seen from Monrovia\, LR.\nThe Moon is 28° up in the SW · dark sky
- . Binoculars show it.\nEvery occultation this month\, for anywhere: https:
- //occult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:star-59716ea505b1-monrovia-lr@occult.alokm.com
 DTSTAMP:20261101T000000Z
 DTSTART:20261128T003612Z
@@ -386,9 +373,9 @@ SUMMARY:The Moon occults Mars
 DESCRIPTION:Mars disappears at 09:50:42 and reappears at 11:24:43 GMT\, see
  n from Monrovia\, LR.\nThe Moon is 22° up in the ESE · daylight\, Sun +3
  8°.\nTimes against the real lunar limb.\nMap\, timings and the view at th
- e Moon's edge: https://occult.alokm.com/mars-2027-12-29?city=Monrovia%2C%2
+ e Moon's edge: https://occult.alokm.com/mars-2027-12-29#city=Monrovia%2C%2
  0LR
-URL:https://occult.alokm.com/mars-2027-12-29?city=Monrovia%2C%20LR
+URL:https://occult.alokm.com/mars-2027-12-29#city=Monrovia%2C%20LR
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -405,9 +392,9 @@ SUMMARY:The Moon occults Alcyone
 DESCRIPTION:Alcyone disappears at 11:03:43 and reappears at 11:51:34 GMT\, 
  seen from Monrovia\, LR.\nThe Moon is 18° up in the ENE · daylight\, Sun
   +64°.\nTimes for the Moon's mean limb\, ±2 s.\nMap\, timings and the vi
- ew at the Moon's edge: https://occult.alokm.com/alcyone-2028-03-30?lat=6.3
+ ew at the Moon's edge: https://occult.alokm.com/alcyone-2028-03-30#lat=6.3
  005&lon=-10.7969
-URL:https://occult.alokm.com/alcyone-2028-03-30?lat=6.3005&lon=-10.7969
+URL:https://occult.alokm.com/alcyone-2028-03-30#lat=6.3005&lon=-10.7969
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

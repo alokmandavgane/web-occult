@@ -10,19 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Asia/Singapore
 BEGIN:VEVENT
-UID:star-a509f27786d0-singapore-sg@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261116T152543Z
-DTEND:20261116T152743Z
-SUMMARY:The Moon hides θ Cap · mag 4.1
-DESCRIPTION:θ Cap (magnitude 4.1) disappears at 23:25:43 at the dark limb 
- +08\, seen from Singapore\, SG.\nThe Moon is 15° up in the WSW · dark sk
- y. Binoculars show it.\nEvery occultation this month\, for anywhere: https
- ://occult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:star-5595b902b971-singapore-sg@occult.alokm.com
 DTSTAMP:20261201T000000Z
 DTSTART:20261217T145101Z
@@ -449,9 +436,9 @@ SUMMARY:The Moon occults Antares
 DESCRIPTION:Antares disappears at 06:58:04 and reappears at 08:31:35 +08\, 
  seen from Singapore\, SG.\nThe Moon is 44° up in the SE · twilight.\nTim
  es for the Moon's mean limb\, ±2 s.\nMap\, timings and the view at the Mo
- on's edge: https://occult.alokm.com/antares-2028-01-22?lat=1.2897&lon=103.
+ on's edge: https://occult.alokm.com/antares-2028-01-22#lat=1.2897&lon=103.
  8501
-URL:https://occult.alokm.com/antares-2028-01-22?lat=1.2897&lon=103.8501
+URL:https://occult.alokm.com/antares-2028-01-22#lat=1.2897&lon=103.8501
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

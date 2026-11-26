@@ -10,19 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Europe/Stockholm
 BEGIN:VEVENT
-UID:star-a8be70e79ea1-stockholm-se@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261116T185154Z
-DTEND:20261116T185354Z
-SUMMARY:The Moon hides HR 8122 · mag 6.1
-DESCRIPTION:HR 8122 (magnitude 6.1) disappears at 19:51:54 at the dark limb
-  CET\, seen from Stockholm\, SE.\nThe Moon is 7° up in the SW · dark sky
- . Binoculars show it.\nEvery occultation this month\, for anywhere: https:
- //occult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:star-87b2f8d584bf-stockholm-se@occult.alokm.com
 DTSTAMP:20261201T000000Z
 DTSTART:20261214T160832Z
@@ -424,8 +411,8 @@ DESCRIPTION:Venus reappears at 06:47:24 CEST\, seen from Stockholm\, SE.\nT
  he Moon rises during the occultation: only the reappearance is above the h
  orizon.\nThe Moon is 0° up in the NE · daylight\, Sun +3°.\nTimes again
  st the real lunar limb.\nMap\, timings and the view at the Moon's edge: ht
- tps://occult.alokm.com/venus-2028-03-30?city=Stockholm%2C%20SE
-URL:https://occult.alokm.com/venus-2028-03-30?city=Stockholm%2C%20SE
+ tps://occult.alokm.com/venus-2028-03-30#city=Stockholm%2C%20SE
+URL:https://occult.alokm.com/venus-2028-03-30#city=Stockholm%2C%20SE
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

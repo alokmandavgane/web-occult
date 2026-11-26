@@ -10,32 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Asia/Kolkata
 BEGIN:VEVENT
-UID:star-6608e30408fc-jamshedpur@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261115T145700Z
-DTEND:20261115T145900Z
-SUMMARY:The Moon hides 4 Cap · mag 5.9
-DESCRIPTION:4 Cap (magnitude 5.9) disappears at 20:27:00 at the dark limb I
- ST\, seen from Jamshedpur.\nThe Moon is 16° up in the WSW · dark sky. Bi
- noculars show it.\nEvery occultation this month\, for anywhere: https://oc
- cult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:star-453554d04d86-jamshedpur@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261116T160612Z
-DTEND:20261116T160812Z
-SUMMARY:The Moon hides HR 8083 · mag 6.2
-DESCRIPTION:HR 8083 (magnitude 6.2) disappears at 21:36:12 at the dark limb
-  IST\, seen from Jamshedpur.\nThe Moon is 14° up in the WSW · dark sky. 
- Binoculars show it.\nEvery occultation this month\, for anywhere: https://
- occult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:ast-2026-11-20-1209-pumma-768640-jamshedpur@occult.alokm.com
 DTSTAMP:20260916T023050Z
 DTSTART:20261120T151527Z
@@ -1073,8 +1047,8 @@ SUMMARY:The Moon occults Antares
 DESCRIPTION:Antares disappears at 04:04:17 and reappears at 05:12:36 IST\, 
  seen from Jamshedpur.\nThe Moon is 12° up in the SE · dark sky.\nTimes a
  gainst the real lunar limb.\nMap\, timings and the view at the Moon's edge
- : https://occult.alokm.com/antares-2028-01-22?city=Jamshedpur
-URL:https://occult.alokm.com/antares-2028-01-22?city=Jamshedpur
+ : https://occult.alokm.com/antares-2028-01-22#city=Jamshedpur
+URL:https://occult.alokm.com/antares-2028-01-22#city=Jamshedpur
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1091,8 +1065,8 @@ SUMMARY:The Moon occults Alcyone
 DESCRIPTION:Alcyone disappears at 19:53:55 and reappears at 20:45:14 IST\, 
  seen from Jamshedpur.\nThe Moon is 23° up in the WNW · dark sky.\nTimes 
  against the real lunar limb.\nMap\, timings and the view at the Moon's edg
- e: https://occult.alokm.com/alcyone-2028-03-30?city=Jamshedpur
-URL:https://occult.alokm.com/alcyone-2028-03-30?city=Jamshedpur
+ e: https://occult.alokm.com/alcyone-2028-03-30#city=Jamshedpur
+URL:https://occult.alokm.com/alcyone-2028-03-30#city=Jamshedpur
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1109,8 +1083,8 @@ SUMMARY:The Moon occults Antares
 DESCRIPTION:Antares disappears at 05:03:38 and reappears at 06:06:34 IST\, 
  seen from Jamshedpur.\nThe Moon is 31° up in the SW · dusk.\nTimes again
  st the real lunar limb.\nMap\, timings and the view at the Moon's edge: ht
- tps://occult.alokm.com/antares-2028-04-12?city=Jamshedpur
-URL:https://occult.alokm.com/antares-2028-04-12?city=Jamshedpur
+ tps://occult.alokm.com/antares-2028-04-12#city=Jamshedpur
+URL:https://occult.alokm.com/antares-2028-04-12#city=Jamshedpur
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

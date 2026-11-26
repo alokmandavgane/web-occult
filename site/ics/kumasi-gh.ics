@@ -10,20 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Africa/Accra
 BEGIN:VEVENT
-UID:star-d4ec2920e767-kumasi-gh@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261113T191037Z
-DTEND:20261113T192611Z
-SUMMARY:The Moon hides φ Sgr · mag 3.1
-DESCRIPTION:φ Sgr (magnitude 3.1) disappears at 19:10:37 at the dark limb 
- and reappears at 19:26:11 at the dark limb GMT\, seen from Kumasi\, GH.\nT
- he Moon is 25° up in the SW · dark sky. Binoculars show it.\nEvery occul
- tation this month\, for anywhere: https://occult.alokm.com/moon-stars-2026
- -11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:star-6c598dd2ee22-kumasi-gh@occult.alokm.com
 DTSTAMP:20261101T000000Z
 DTSTART:20261128T005656Z
@@ -347,8 +333,8 @@ SUMMARY:The Moon occults Mars
 DESCRIPTION:Mars disappears at 10:06:19 and reappears at 11:53:14 GMT\, see
  n from Kumasi\, GH.\nThe Moon is 33° up in the ESE · daylight\, Sun +48
  °.\nTimes against the real lunar limb.\nMap\, timings and the view at the
-  Moon's edge: https://occult.alokm.com/mars-2027-12-29?city=Kumasi%2C%20GH
-URL:https://occult.alokm.com/mars-2027-12-29?city=Kumasi%2C%20GH
+  Moon's edge: https://occult.alokm.com/mars-2027-12-29#city=Kumasi%2C%20GH
+URL:https://occult.alokm.com/mars-2027-12-29#city=Kumasi%2C%20GH
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -365,9 +351,9 @@ SUMMARY:The Moon occults Alcyone
 DESCRIPTION:Alcyone disappears at 11:21:57 and reappears at 11:43:05 GMT\, 
  seen from Kumasi\, GH.\nThe Moon is 30° up in the ENE · daylight\, Sun +
  78°.\nTimes for the Moon's mean limb\, ±2 s.\nMap\, timings and the view
-  at the Moon's edge: https://occult.alokm.com/alcyone-2028-03-30?lat=6.688
+  at the Moon's edge: https://occult.alokm.com/alcyone-2028-03-30#lat=6.688
  5&lon=-1.6244
-URL:https://occult.alokm.com/alcyone-2028-03-30?lat=6.6885&lon=-1.6244
+URL:https://occult.alokm.com/alcyone-2028-03-30#lat=6.6885&lon=-1.6244
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

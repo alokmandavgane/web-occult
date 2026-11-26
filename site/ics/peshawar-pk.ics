@@ -10,52 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Asia/Karachi
 BEGIN:VEVENT
-UID:ast-2026-11-12-37-fides-411008-peshawar-pk@occult.alokm.com
-DTSTAMP:20260916T023050Z
-DTSTART:20261112T142035Z
-DTEND:20261112T143035Z
-SUMMARY:(37) Fides hides a mag 10.6 star (just outside the path) · 24% cha
- nce
-DESCRIPTION:(37) Fides hides a magnitude 10.6 star\, seen from Peshawar\, P
- K.\nThe edge is 21 km to the SSE. A miss is likely\, but an edge timing is
-  very valuable.\nChance of an occultation here: 24%\, allowing for the pat
- h's 1σ of 23 km.\nClosest approach 19:25:35 PKT\, give or take 1 s. The s
- tar is 16° up in the SW · dark sky.\nIt fades 2.4 magnitudes for up to 3
- .5 s on the centre line\, and the path is 108 km wide\, give or take 23 km
- .\nThe map\, the finder chart and the path as KML: https://occult.alokm.co
- m/asteroid?e=2026-11-12-37-fides-411008
-URL:https://occult.alokm.com/asteroid?e=2026-11-12-37-fides-411008
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:(37) Fides hides a mag 10.6 star (just outside the path) · 24%
-  chance
-TRIGGER:-PT105M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:ast-2026-11-16-5116-korsor-752896-peshawar-pk@occult.alokm.com
-DTSTAMP:20260916T023050Z
-DTSTART:20261116T163829Z
-DTEND:20261116T164829Z
-SUMMARY:(5116) Korsor hides a mag 12.6 star · 41% chance
-DESCRIPTION:(5116) Korsor hides a magnitude 12.6 star\, seen from Peshawar\
- , PK.\nYou're inside the path\, 19 km from the centre line. The star vanis
- hes for up to 3.8 s.\nChance of an occultation here: 41%\, allowing for th
- e path's 1σ of 15 km.\nClosest approach 21:43:29 PKT\, give or take 5 s. 
- The star is 13° up in the ENE · dark sky.\nIt fades 4.2 magnitudes for u
- p to 6.6 s on the centre line\, and the path is 19 km wide\, give or take 
- 15 km.\nThe map\, the finder chart and the path as KML: https://occult.alo
- km.com/asteroid?e=2026-11-16-5116-korsor-752896
-URL:https://occult.alokm.com/asteroid?e=2026-11-16-5116-korsor-752896
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:(5116) Korsor hides a mag 12.6 star · 41% chance
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:star-8ec04dd1abe6-peshawar-pk@occult.alokm.com
 DTSTAMP:20261101T000000Z
 DTSTART:20261128T201504Z
@@ -854,8 +808,8 @@ DESCRIPTION:Mars disappears at 18:16:14 PKT\, seen from Peshawar\, PK.\nThe
   Moon sets during the occultation: only the disappearance is above the hor
  izon.\nThe Moon is 3° up in the WSW · dark sky.\nTimes against the real 
  lunar limb.\nMap\, timings and the view at the Moon's edge: https://occult
- .alokm.com/mars-2027-12-29?city=Peshawar%2C%20PK
-URL:https://occult.alokm.com/mars-2027-12-29?city=Peshawar%2C%20PK
+ .alokm.com/mars-2027-12-29#city=Peshawar%2C%20PK
+URL:https://occult.alokm.com/mars-2027-12-29#city=Peshawar%2C%20PK
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -873,8 +827,8 @@ DESCRIPTION:Antares reappears at 04:31:12 PKT\, seen from Peshawar\, PK.\nT
  he Moon rises during the occultation: only the reappearance is above the h
  orizon.\nThe Moon is 5° up in the SE · dark sky.\nTimes for the Moon's m
  ean limb\, ±2 s.\nMap\, timings and the view at the Moon's edge: https://
- occult.alokm.com/antares-2028-01-22?lat=34.0080&lon=71.5785
-URL:https://occult.alokm.com/antares-2028-01-22?lat=34.0080&lon=71.5785
+ occult.alokm.com/antares-2028-01-22#lat=34.0080&lon=71.5785
+URL:https://occult.alokm.com/antares-2028-01-22#lat=34.0080&lon=71.5785
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -891,9 +845,9 @@ SUMMARY:The Moon occults Venus
 DESCRIPTION:Venus disappears at 08:09:20 and reappears at 08:24:51 PKT\, se
  en from Peshawar\, PK.\nThe Moon is 1° up in the ENE · daylight\, Sun +2
  5°.\nTimes against the real lunar limb.\nMap\, timings and the view at th
- e Moon's edge: https://occult.alokm.com/venus-2028-03-30?city=Peshawar%2C%
+ e Moon's edge: https://occult.alokm.com/venus-2028-03-30#city=Peshawar%2C%
  20PK
-URL:https://occult.alokm.com/venus-2028-03-30?city=Peshawar%2C%20PK
+URL:https://occult.alokm.com/venus-2028-03-30#city=Peshawar%2C%20PK
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -910,9 +864,9 @@ SUMMARY:The Moon occults Alcyone
 DESCRIPTION:Alcyone disappears at 18:53:54 and reappears at 20:03:34 PKT\, 
  seen from Peshawar\, PK.\nThe Moon is 44° up in the W · twilight.\nTimes
   for the Moon's mean limb\, ±2 s.\nMap\, timings and the view at the Moon
- 's edge: https://occult.alokm.com/alcyone-2028-03-30?lat=34.0080&lon=71.57
+ 's edge: https://occult.alokm.com/alcyone-2028-03-30#lat=34.0080&lon=71.57
  85
-URL:https://occult.alokm.com/alcyone-2028-03-30?lat=34.0080&lon=71.5785
+URL:https://occult.alokm.com/alcyone-2028-03-30#lat=34.0080&lon=71.5785
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -929,9 +883,9 @@ SUMMARY:The Moon occults Antares
 DESCRIPTION:Antares disappears at 03:45:31 and reappears at 05:12:54 PKT\, 
  seen from Peshawar\, PK.\nThe Moon is 29° up in the S · dark sky.\nTimes
   for the Moon's mean limb\, ±2 s.\nMap\, timings and the view at the Moon
- 's edge: https://occult.alokm.com/antares-2028-04-12?lat=34.0080&lon=71.57
+ 's edge: https://occult.alokm.com/antares-2028-04-12#lat=34.0080&lon=71.57
  85
-URL:https://occult.alokm.com/antares-2028-04-12?lat=34.0080&lon=71.5785
+URL:https://occult.alokm.com/antares-2028-04-12#lat=34.0080&lon=71.5785
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -948,9 +902,9 @@ SUMMARY:The Moon occults Mercury
 DESCRIPTION:Mercury disappears at 08:36:51 and reappears at 09:45:58 PKT\, 
  seen from Peshawar\, PK.\nThe Moon is 28° up in the SSE · daylight\, Sun
   +17°.\nTimes for the Moon's mean limb\, ±2 s.\nMap\, timings and the vi
- ew at the Moon's edge: https://occult.alokm.com/mercury-2029-02-11?lat=34.
+ ew at the Moon's edge: https://occult.alokm.com/mercury-2029-02-11#lat=34.
  0080&lon=71.5785
-URL:https://occult.alokm.com/mercury-2029-02-11?lat=34.0080&lon=71.5785
+URL:https://occult.alokm.com/mercury-2029-02-11#lat=34.0080&lon=71.5785
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

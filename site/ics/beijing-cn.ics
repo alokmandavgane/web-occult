@@ -10,19 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Asia/Shanghai
 BEGIN:VEVENT
-UID:star-89ed7a376e98-beijing-cn@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261116T102634Z
-DTEND:20261116T102834Z
-SUMMARY:The Moon hides 20 Cap · mag 6.3
-DESCRIPTION:20 Cap (magnitude 6.3) disappears at 18:26:34 at the dark limb 
- CST\, seen from Beijing\, CN.\nThe Moon is 30° up in the SSW · dark sky.
-  Binoculars show it.\nEvery occultation this month\, for anywhere: https:/
- /occult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:star-b2db8dd43c18-beijing-cn@occult.alokm.com
 DTSTAMP:20261101T000000Z
 DTSTART:20261124T092400Z
@@ -411,9 +398,9 @@ SUMMARY:The Moon occults Alcyone
 DESCRIPTION:Alcyone disappears at 22:22:42 and reappears at 22:43:00 CST\, 
  seen from Beijing\, CN.\nThe Moon is 6° up in the WNW · dark sky.\nTimes
   for the Moon's mean limb\, ±2 s.\nMap\, timings and the view at the Moon
- 's edge: https://occult.alokm.com/alcyone-2028-03-30?lat=39.9075&lon=116.3
+ 's edge: https://occult.alokm.com/alcyone-2028-03-30#lat=39.9075&lon=116.3
  972
-URL:https://occult.alokm.com/alcyone-2028-03-30?lat=39.9075&lon=116.3972
+URL:https://occult.alokm.com/alcyone-2028-03-30#lat=39.9075&lon=116.3972
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

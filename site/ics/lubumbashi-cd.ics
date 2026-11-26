@@ -10,33 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Africa/Lubumbashi
 BEGIN:VEVENT
-UID:star-43b8e7312fc2-lubumbashi-cd@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261107T024307Z
-DTEND:20261107T024507Z
-SUMMARY:The Moon hides 49 Vir · mag 5.2
-DESCRIPTION:49 Vir (magnitude 5.2) reappears at 04:43:07 at the dark limb C
- AT\, seen from Lubumbashi\, CD.\nThe Moon is 9° up in the E · dark sky. 
- Binoculars show it.\nEvery occultation this month\, for anywhere: https://
- occult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:star-18c5519587c7-lubumbashi-cd@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261112T165812Z
-DTEND:20261112T172309Z
-SUMMARY:The Moon hides 3 Sgr · mag 4.6
-DESCRIPTION:3 Sgr (magnitude 4.6) disappears at 18:58:12 at the dark limb a
- nd reappears at 19:23:09 at the dark limb CAT\, seen from Lubumbashi\, CD.
- \nThe Moon is 26° up in the WSW · dusk. Binoculars show it.\nEvery occul
- tation this month\, for anywhere: https://occult.alokm.com/moon-stars-2026
- -11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:star-deafb0d2979f-lubumbashi-cd@occult.alokm.com
 DTSTAMP:20261101T000000Z
 DTSTART:20261128T023718Z
@@ -477,8 +450,8 @@ SUMMARY:The Moon occults Mars
 DESCRIPTION:Mars disappears at 19:13:25 and reappears at 20:20:09 CAT\, see
  n from Lubumbashi\, CD.\nThe Moon is 36° up in the WSW · dark sky.\nTime
  s against the real lunar limb.\nMap\, timings and the view at the Moon's e
- dge: https://occult.alokm.com/mars-2029-10-11?city=Lubumbashi%2C%20CD
-URL:https://occult.alokm.com/mars-2029-10-11?city=Lubumbashi%2C%20CD
+ dge: https://occult.alokm.com/mars-2029-10-11#city=Lubumbashi%2C%20CD
+URL:https://occult.alokm.com/mars-2029-10-11#city=Lubumbashi%2C%20CD
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

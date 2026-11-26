@@ -10,54 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Asia/Karachi
 BEGIN:VEVENT
-UID:ast-2026-11-11-6057-robbia-998656-multan-pk@occult.alokm.com
-DTSTAMP:20260916T023050Z
-DTSTART:20261111T233807Z
-DTEND:20261111T234807Z
-SUMMARY:(6057) Robbia hides a mag 9.8 star (just outside the path) · 24% c
- hance
-DESCRIPTION:(6057) Robbia hides a magnitude 9.8 star\, seen from Multan\, P
- K.\nThe edge is 11 km to the NNW. A miss is likely\, but an edge timing is
-  very valuable.\nChance of an occultation here: 24%\, allowing for the pat
- h's 1σ of 16 km.\nClosest approach 04:43:07 PKT\, give or take 1 s. The s
- tar is 35° up in the WSW · dark sky.\nIt fades 7.1 magnitudes for up to 
- 2.4 s on the centre line\, and the path is 29 km wide\, give or take 16 km
- .\nThe map\, the finder chart and the path as KML: https://occult.alokm.co
- m/asteroid?e=2026-11-11-6057-robbia-998656
-URL:https://occult.alokm.com/asteroid?e=2026-11-11-6057-robbia-998656
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:(6057) Robbia hides a mag 9.8 star (just outside the path) · 2
- 4% chance
-TRIGGER:-PT90M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:ast-2026-11-12-1911-schubart-238336-multan-pk@occult.alokm.com
-DTSTAMP:20260916T023050Z
-DTSTART:20261112T130026Z
-DTEND:20261112T131026Z
-SUMMARY:(1911) Schubart hides a mag 10.7 star (just outside the path) · 18
- % chance
-DESCRIPTION:(1911) Schubart hides a magnitude 10.7 star\, seen from Multan\
- , PK.\nThe edge is 45 km to the SSE. A miss is likely\, but an edge timing
-  is very valuable.\nChance of an occultation here: 18%\, allowing for the 
- path's 1σ of 37 km.\nClosest approach 18:05:26 PKT\, give or take 1 s. Th
- e star is 30° up in the SSW · dusk.\nIt fades 6.9 magnitudes for up to 2
- .3 s on the centre line\, and the path is 67 km wide\, give or take 37 km.
- \nThe map\, the finder chart and the path as KML: https://occult.alokm.com
- /asteroid?e=2026-11-12-1911-schubart-238336
-URL:https://occult.alokm.com/asteroid?e=2026-11-12-1911-schubart-238336
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:(1911) Schubart hides a mag 10.7 star (just outside the path) 
- · 18% chance
-TRIGGER:-PT135M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:star-1b3a6009cdc4-multan-pk@occult.alokm.com
 DTSTAMP:20261101T000000Z
 DTSTART:20261128T201713Z
@@ -860,8 +812,8 @@ DESCRIPTION:Antares reappears at 04:32:01 PKT\, seen from Multan\, PK.\nThe
   Moon rises during the occultation: only the reappearance is above the hor
  izon.\nThe Moon is 7° up in the SE · dark sky.\nTimes for the Moon's mea
  n limb\, ±2 s.\nMap\, timings and the view at the Moon's edge: https://oc
- cult.alokm.com/antares-2028-01-22?lat=30.1968&lon=71.4782
-URL:https://occult.alokm.com/antares-2028-01-22?lat=30.1968&lon=71.4782
+ cult.alokm.com/antares-2028-01-22#lat=30.1968&lon=71.4782
+URL:https://occult.alokm.com/antares-2028-01-22#lat=30.1968&lon=71.4782
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -878,8 +830,8 @@ SUMMARY:The Moon occults Alcyone
 DESCRIPTION:Alcyone disappears at 19:00:53 and reappears at 20:04:23 PKT\, 
  seen from Multan\, PK.\nThe Moon is 43° up in the W · dusk.\nTimes for t
  he Moon's mean limb\, ±2 s.\nMap\, timings and the view at the Moon's edg
- e: https://occult.alokm.com/alcyone-2028-03-30?lat=30.1968&lon=71.4782
-URL:https://occult.alokm.com/alcyone-2028-03-30?lat=30.1968&lon=71.4782
+ e: https://occult.alokm.com/alcyone-2028-03-30#lat=30.1968&lon=71.4782
+URL:https://occult.alokm.com/alcyone-2028-03-30#lat=30.1968&lon=71.4782
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -896,8 +848,8 @@ SUMMARY:The Moon occults Antares
 DESCRIPTION:Antares disappears at 03:46:59 and reappears at 05:15:04 PKT\, 
  seen from Multan\, PK.\nThe Moon is 33° up in the S · dark sky.\nTimes f
  or the Moon's mean limb\, ±2 s.\nMap\, timings and the view at the Moon's
-  edge: https://occult.alokm.com/antares-2028-04-12?lat=30.1968&lon=71.4782
-URL:https://occult.alokm.com/antares-2028-04-12?lat=30.1968&lon=71.4782
+  edge: https://occult.alokm.com/antares-2028-04-12#lat=30.1968&lon=71.4782
+URL:https://occult.alokm.com/antares-2028-04-12#lat=30.1968&lon=71.4782
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -914,9 +866,9 @@ SUMMARY:The Moon occults Mercury
 DESCRIPTION:Mercury disappears at 08:37:49 and reappears at 09:33:23 PKT\, 
  seen from Multan\, PK.\nThe Moon is 31° up in the SE · daylight\, Sun +1
  9°.\nTimes for the Moon's mean limb\, ±2 s.\nMap\, timings and the view 
- at the Moon's edge: https://occult.alokm.com/mercury-2029-02-11?lat=30.196
+ at the Moon's edge: https://occult.alokm.com/mercury-2029-02-11#lat=30.196
  8&lon=71.4782
-URL:https://occult.alokm.com/mercury-2029-02-11?lat=30.1968&lon=71.4782
+URL:https://occult.alokm.com/mercury-2029-02-11#lat=30.1968&lon=71.4782
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

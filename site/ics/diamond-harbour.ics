@@ -10,32 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Asia/Kolkata
 BEGIN:VEVENT
-UID:star-6608e30408fc-diamond-harbour@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261115T145713Z
-DTEND:20261115T145913Z
-SUMMARY:The Moon hides 4 Cap · mag 5.9
-DESCRIPTION:4 Cap (magnitude 5.9) disappears at 20:27:13 at the dark limb I
- ST\, seen from Diamond Harbour.\nThe Moon is 15° up in the WSW · dark sk
- y. Binoculars show it.\nEvery occultation this month\, for anywhere: https
- ://occult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:star-4c7f73715eb5-diamond-harbour@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261116T160555Z
-DTEND:20261116T160755Z
-SUMMARY:The Moon hides HR 8083 · mag 6.2
-DESCRIPTION:HR 8083 (magnitude 6.2) disappears at 21:35:55 at the dark limb
-  IST\, seen from Diamond Harbour.\nThe Moon is 12° up in the WSW · dark 
- sky. Binoculars show it.\nEvery occultation this month\, for anywhere: htt
- ps://occult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:star-4a89ef160ff0-diamond-harbour@occult.alokm.com
 DTSTAMP:20261101T000000Z
 DTSTART:20261127T164409Z
@@ -1010,8 +984,8 @@ SUMMARY:The Moon occults Antares
 DESCRIPTION:Antares disappears at 04:06:02 and reappears at 05:14:49 IST\, 
  seen from Diamond Harbour.\nThe Moon is 15° up in the SE · dark sky.\nTi
  mes against the real lunar limb.\nMap\, timings and the view at the Moon's
-  edge: https://occult.alokm.com/antares-2028-01-22?city=Diamond%20Harbour
-URL:https://occult.alokm.com/antares-2028-01-22?city=Diamond%20Harbour
+  edge: https://occult.alokm.com/antares-2028-01-22#city=Diamond%20Harbour
+URL:https://occult.alokm.com/antares-2028-01-22#city=Diamond%20Harbour
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1028,8 +1002,8 @@ SUMMARY:The Moon occults Alcyone
 DESCRIPTION:Alcyone disappears at 19:55:10 and reappears at 20:46:08 IST\, 
  seen from Diamond Harbour.\nThe Moon is 21° up in the WNW · dark sky.\nT
  imes against the real lunar limb.\nMap\, timings and the view at the Moon'
- s edge: https://occult.alokm.com/alcyone-2028-03-30?city=Diamond%20Harbour
-URL:https://occult.alokm.com/alcyone-2028-03-30?city=Diamond%20Harbour
+ s edge: https://occult.alokm.com/alcyone-2028-03-30#city=Diamond%20Harbour
+URL:https://occult.alokm.com/alcyone-2028-03-30#city=Diamond%20Harbour
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1046,8 +1020,8 @@ SUMMARY:The Moon occults Antares
 DESCRIPTION:Antares disappears at 05:10:21 and reappears at 06:07:09 IST\, 
  seen from Diamond Harbour.\nThe Moon is 29° up in the SW · twilight.\nTi
  mes against the real lunar limb.\nMap\, timings and the view at the Moon's
-  edge: https://occult.alokm.com/antares-2028-04-12?city=Diamond%20Harbour
-URL:https://occult.alokm.com/antares-2028-04-12?city=Diamond%20Harbour
+  edge: https://occult.alokm.com/antares-2028-04-12#city=Diamond%20Harbour
+URL:https://occult.alokm.com/antares-2028-04-12#city=Diamond%20Harbour
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

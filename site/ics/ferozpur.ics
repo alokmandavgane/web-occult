@@ -10,52 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Asia/Kolkata
 BEGIN:VEVENT
-UID:ast-2026-11-12-1911-schubart-238336-ferozpur@occult.alokm.com
-DTSTAMP:20260916T023050Z
-DTSTART:20261112T130034Z
-DTEND:20261112T131034Z
-SUMMARY:(1911) Schubart hides a mag 10.7 star · 53% chance
-DESCRIPTION:(1911) Schubart hides a magnitude 10.7 star\, seen from Ferozpu
- r.\nYou're inside the path\, 35 km from the centre line. The star vanishes
-  for up to 1.5 s.\nChance of an occultation here: 53%\, allowing for the p
- ath's 1σ of 37 km.\nClosest approach 18:35:34 IST\, give or take 1 s. The
-  star is 28° up in the SW · dark sky.\nIt fades 6.9 magnitudes for up to
-  2.3 s on the centre line\, and the path is 67 km wide\, give or take 37 k
- m.\nThe map\, the finder chart and the path as KML: https://occult.alokm.c
- om/asteroid?e=2026-11-12-1911-schubart-238336
-URL:https://occult.alokm.com/asteroid?e=2026-11-12-1911-schubart-238336
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:(1911) Schubart hides a mag 10.7 star · 53% chance
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:ast-2026-11-16-59-elpis-114880-ferozpur@occult.alokm.com
-DTSTAMP:20260916T023050Z
-DTSTART:20261116T190308Z
-DTEND:20261116T191308Z
-SUMMARY:(59) Elpis hides a mag 12.9 star (just outside the path) · 31% cha
- nce
-DESCRIPTION:(59) Elpis hides a magnitude 12.9 star\, seen from Ferozpur.\nT
- he edge is 17 km to the SE. A miss is likely\, but an edge timing is very 
- valuable.\nChance of an occultation here: 31%\, allowing for the path's 1
- σ of 27 km.\nClosest approach 00:38:08 IST\, give or take 2 s. The star i
- s 50° up in the ESE · dark sky.\nIt fades 0.4 magnitudes for up to 28.6 
- s on the centre line\, and the path is 165 km wide\, give or take 27 km.\n
- The map\, the finder chart and the path as KML: https://occult.alokm.com/a
- steroid?e=2026-11-16-59-elpis-114880
-URL:https://occult.alokm.com/asteroid?e=2026-11-16-59-elpis-114880
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:(59) Elpis hides a mag 12.9 star (just outside the path) · 31%
-  chance
-TRIGGER:-PT105M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:star-1291c89c2b30-ferozpur@occult.alokm.com
 DTSTAMP:20261101T000000Z
 DTSTART:20261128T202156Z
@@ -810,8 +764,8 @@ DESCRIPTION:Antares reappears at 05:02:41 IST\, seen from Ferozpur.\nThe Mo
  on rises during the occultation: only the reappearance is above the horizo
  n.\nThe Moon is 9° up in the SE · dark sky.\nTimes against the real luna
  r limb.\nMap\, timings and the view at the Moon's edge: https://occult.alo
- km.com/antares-2028-01-22?city=Ferozpur
-URL:https://occult.alokm.com/antares-2028-01-22?city=Ferozpur
+ km.com/antares-2028-01-22#city=Ferozpur
+URL:https://occult.alokm.com/antares-2028-01-22#city=Ferozpur
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -828,8 +782,8 @@ SUMMARY:The Moon occults Alcyone
 DESCRIPTION:Alcyone disappears at 19:32:18 and reappears at 20:37:25 IST\, 
  seen from Ferozpur.\nThe Moon is 40° up in the W · dusk.\nTimes against 
  the real lunar limb.\nMap\, timings and the view at the Moon's edge: https
- ://occult.alokm.com/alcyone-2028-03-30?city=Ferozpur
-URL:https://occult.alokm.com/alcyone-2028-03-30?city=Ferozpur
+ ://occult.alokm.com/alcyone-2028-03-30#city=Ferozpur
+URL:https://occult.alokm.com/alcyone-2028-03-30#city=Ferozpur
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -846,8 +800,8 @@ SUMMARY:The Moon occults Antares
 DESCRIPTION:Antares disappears at 04:24:18 and reappears at 05:50:45 IST\, 
  seen from Ferozpur.\nThe Moon is 31° up in the SSW · dark sky.\nTimes ag
  ainst the real lunar limb.\nMap\, timings and the view at the Moon's edge:
-  https://occult.alokm.com/antares-2028-04-12?city=Ferozpur
-URL:https://occult.alokm.com/antares-2028-04-12?city=Ferozpur
+  https://occult.alokm.com/antares-2028-04-12#city=Ferozpur
+URL:https://occult.alokm.com/antares-2028-04-12#city=Ferozpur
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -864,8 +818,8 @@ SUMMARY:The Moon occults Mercury
 DESCRIPTION:Mercury disappears at 09:16:51 and reappears at 10:10:00 IST\, 
  seen from Ferozpur.\nThe Moon is 33° up in the SSE · daylight\, Sun +23
  °.\nTimes against the real lunar limb.\nMap\, timings and the view at the
-  Moon's edge: https://occult.alokm.com/mercury-2029-02-11?city=Ferozpur
-URL:https://occult.alokm.com/mercury-2029-02-11?city=Ferozpur
+  Moon's edge: https://occult.alokm.com/mercury-2029-02-11#city=Ferozpur
+URL:https://occult.alokm.com/mercury-2029-02-11#city=Ferozpur
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

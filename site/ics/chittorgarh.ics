@@ -10,56 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Asia/Kolkata
 BEGIN:VEVENT
-UID:ast-2026-11-15-1323-tugela-968448-chittorgarh@occult.alokm.com
-DTSTAMP:20260916T023050Z
-DTSTART:20261115T123431Z
-DTEND:20261115T124431Z
-SUMMARY:(1323) Tugela hides a mag 12.6 star (just outside the path) · 22% 
- chance
-DESCRIPTION:(1323) Tugela hides a magnitude 12.6 star\, seen from Chittorga
- rh.\nThe edge is 30 km to the NW. A miss is likely\, but an edge timing is
-  very valuable.\nChance of an occultation here: 22%\, allowing for the pat
- h's 1σ of 28 km.\nClosest approach 18:09:31 IST\, give or take 1 s. The s
- tar is 14° up in the SW · dusk.\nIt fades 3.5 magnitudes for up to 1.9 s
-  on the centre line\, and the path is 78 km wide\, give or take 28 km.\nTh
- e map\, the finder chart and the path as KML: https://occult.alokm.com/ast
- eroid?e=2026-11-15-1323-tugela-968448
-URL:https://occult.alokm.com/asteroid?e=2026-11-15-1323-tugela-968448
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:(1323) Tugela hides a mag 12.6 star (just outside the path) · 
- 22% chance
-TRIGGER:-PT120M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:star-330d88035812-chittorgarh@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261115T145916Z
-DTEND:20261115T150116Z
-SUMMARY:The Moon hides 4 Cap · mag 5.9
-DESCRIPTION:4 Cap (magnitude 5.9) disappears at 20:29:16 at the dark limb I
- ST\, seen from Chittorgarh.\nThe Moon is 23° up in the SW · dark sky. Bi
- noculars show it.\nEvery occultation this month\, for anywhere: https://oc
- cult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:star-8e8e22c580c0-chittorgarh@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261116T161025Z
-DTEND:20261116T161225Z
-SUMMARY:The Moon hides HR 8083 · mag 6.2
-DESCRIPTION:HR 8083 (magnitude 6.2) disappears at 21:40:25 at the dark limb
-  IST\, seen from Chittorgarh.\nThe Moon is 21° up in the WSW · dark sky.
-  Binoculars show it.\nEvery occultation this month\, for anywhere: https:/
- /occult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:star-49dd203f757b-chittorgarh@occult.alokm.com
 DTSTAMP:20261101T000000Z
 DTSTART:20261127T162228Z
@@ -1016,8 +966,8 @@ SUMMARY:The Moon occults Antares
 DESCRIPTION:Antares disappears at 03:57:53 and reappears at 05:03:37 IST\, 
  seen from Chittorgarh.\nThe Moon is 1° up in the ESE · dark sky.\nTimes 
  against the real lunar limb.\nMap\, timings and the view at the Moon's edg
- e: https://occult.alokm.com/antares-2028-01-22?city=Chittorgarh
-URL:https://occult.alokm.com/antares-2028-01-22?city=Chittorgarh
+ e: https://occult.alokm.com/antares-2028-01-22#city=Chittorgarh
+URL:https://occult.alokm.com/antares-2028-01-22#city=Chittorgarh
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1034,8 +984,8 @@ SUMMARY:The Moon occults Alcyone
 DESCRIPTION:Alcyone disappears at 19:46:45 and reappears at 20:35:07 IST\, 
  seen from Chittorgarh.\nThe Moon is 36° up in the WNW · dark sky.\nTimes
   against the real lunar limb.\nMap\, timings and the view at the Moon's ed
- ge: https://occult.alokm.com/alcyone-2028-03-30?city=Chittorgarh
-URL:https://occult.alokm.com/alcyone-2028-03-30?city=Chittorgarh
+ ge: https://occult.alokm.com/alcyone-2028-03-30#city=Chittorgarh
+URL:https://occult.alokm.com/alcyone-2028-03-30#city=Chittorgarh
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1052,8 +1002,8 @@ SUMMARY:The Moon occults Antares
 DESCRIPTION:Antares disappears at 04:29:30 and reappears at 05:52:21 IST\, 
  seen from Chittorgarh.\nThe Moon is 37° up in the SSW · dark sky.\nTimes
   against the real lunar limb.\nMap\, timings and the view at the Moon's ed
- ge: https://occult.alokm.com/antares-2028-04-12?city=Chittorgarh
-URL:https://occult.alokm.com/antares-2028-04-12?city=Chittorgarh
+ ge: https://occult.alokm.com/antares-2028-04-12#city=Chittorgarh
+URL:https://occult.alokm.com/antares-2028-04-12#city=Chittorgarh
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

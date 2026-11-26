@@ -10,54 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Asia/Kolkata
 BEGIN:VEVENT
-UID:ast-2026-11-15-1323-tugela-968448-jaipur@occult.alokm.com
-DTSTAMP:20260916T023050Z
-DTSTART:20261115T123431Z
-DTEND:20261115T124431Z
-SUMMARY:(1323) Tugela hides a mag 12.6 star · 81% chance
-DESCRIPTION:(1323) Tugela hides a magnitude 12.6 star\, seen from Jaipur.\n
- You're inside the path\, 14 km from the centre line. The star vanishes for
-  up to 1.9 s.\nChance of an occultation here: 81%\, allowing for the path'
- s 1σ of 28 km.\nClosest approach 18:09:31 IST\, give or take 1 s. The sta
- r is 11° up in the SW · dusk.\nIt fades 3.5 magnitudes for up to 1.9 s o
- n the centre line\, and the path is 78 km wide\, give or take 28 km.\nThe 
- map\, the finder chart and the path as KML: https://occult.alokm.com/aster
- oid?e=2026-11-15-1323-tugela-968448
-URL:https://occult.alokm.com/asteroid?e=2026-11-15-1323-tugela-968448
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:(1323) Tugela hides a mag 12.6 star · 81% chance
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:star-fb5f360ffc27-jaipur@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261115T150321Z
-DTEND:20261115T150521Z
-SUMMARY:The Moon hides 4 Cap · mag 5.9
-DESCRIPTION:4 Cap (magnitude 5.9) disappears at 20:33:21 at the dark limb I
- ST\, seen from Jaipur.\nThe Moon is 20° up in the SW · dark sky. Binocul
- ars show it.\nEvery occultation this month\, for anywhere: https://occult.
- alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:star-1b83b7b45a91-jaipur@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261116T161456Z
-DTEND:20261116T161656Z
-SUMMARY:The Moon hides HR 8083 · mag 6.2
-DESCRIPTION:HR 8083 (magnitude 6.2) disappears at 21:44:56 at the dark limb
-  IST\, seen from Jaipur.\nThe Moon is 18° up in the WSW · dark sky. Bino
- culars show it.\nEvery occultation this month\, for anywhere: https://occu
- lt.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:star-d2d74b87ff9a-jaipur@occult.alokm.com
 DTSTAMP:20261101T000000Z
 DTSTART:20261128T202508Z
@@ -791,8 +743,8 @@ SUMMARY:The Moon occults Antares
 DESCRIPTION:Antares disappears at 03:59:51 and reappears at 05:04:05 IST\, 
  seen from Jaipur.\nThe Moon is 1° up in the ESE · dark sky.\nTimes again
  st the real lunar limb.\nMap\, timings and the view at the Moon's edge: ht
- tps://occult.alokm.com/antares-2028-01-22?city=Jaipur
-URL:https://occult.alokm.com/antares-2028-01-22?city=Jaipur
+ tps://occult.alokm.com/antares-2028-01-22#city=Jaipur
+URL:https://occult.alokm.com/antares-2028-01-22#city=Jaipur
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -809,8 +761,8 @@ SUMMARY:The Moon occults Alcyone
 DESCRIPTION:Alcyone disappears at 19:41:43 and reappears at 20:38:11 IST\, 
  seen from Jaipur.\nThe Moon is 36° up in the WNW · dark sky.\nTimes agai
  nst the real lunar limb.\nMap\, timings and the view at the Moon's edge: h
- ttps://occult.alokm.com/alcyone-2028-03-30?city=Jaipur
-URL:https://occult.alokm.com/alcyone-2028-03-30?city=Jaipur
+ ttps://occult.alokm.com/alcyone-2028-03-30#city=Jaipur
+URL:https://occult.alokm.com/alcyone-2028-03-30#city=Jaipur
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -827,8 +779,8 @@ SUMMARY:The Moon occults Antares
 DESCRIPTION:Antares disappears at 04:30:26 and reappears at 05:54:19 IST\, 
  seen from Jaipur.\nThe Moon is 35° up in the SSW · dark sky.\nTimes agai
  nst the real lunar limb.\nMap\, timings and the view at the Moon's edge: h
- ttps://occult.alokm.com/antares-2028-04-12?city=Jaipur
-URL:https://occult.alokm.com/antares-2028-04-12?city=Jaipur
+ ttps://occult.alokm.com/antares-2028-04-12#city=Jaipur
+URL:https://occult.alokm.com/antares-2028-04-12#city=Jaipur
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

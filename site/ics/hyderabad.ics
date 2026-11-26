@@ -10,32 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Asia/Kolkata
 BEGIN:VEVENT
-UID:star-1e3150bb3ec2-hyderabad@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261115T144908Z
-DTEND:20261115T145108Z
-SUMMARY:The Moon hides 4 Cap · mag 5.9
-DESCRIPTION:4 Cap (magnitude 5.9) disappears at 20:19:08 at the dark limb I
- ST\, seen from Hyderabad.\nThe Moon is 27° up in the SW · dark sky. Bino
- culars show it.\nEvery occultation this month\, for anywhere: https://occu
- lt.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:star-6baa7e1646fe-hyderabad@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261116T155855Z
-DTEND:20261116T160055Z
-SUMMARY:The Moon hides HR 8083 · mag 6.2
-DESCRIPTION:HR 8083 (magnitude 6.2) disappears at 21:28:55 at the dark limb
-  IST\, seen from Hyderabad.\nThe Moon is 24° up in the WSW · dark sky. B
- inoculars show it.\nEvery occultation this month\, for anywhere: https://o
- ccult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:star-d0fbd8debe71-hyderabad@occult.alokm.com
 DTSTAMP:20261101T000000Z
 DTSTART:20261127T163614Z
@@ -1104,8 +1078,8 @@ SUMMARY:The Moon occults Antares
 DESCRIPTION:Antares disappears at 03:57:32 and reappears at 05:06:12 IST\, 
  seen from Hyderabad.\nThe Moon is 8° up in the ESE · dark sky.\nTimes ag
  ainst the real lunar limb.\nMap\, timings and the view at the Moon's edge:
-  https://occult.alokm.com/antares-2028-01-22?city=Hyderabad
-URL:https://occult.alokm.com/antares-2028-01-22?city=Hyderabad
+  https://occult.alokm.com/antares-2028-01-22#city=Hyderabad
+URL:https://occult.alokm.com/antares-2028-01-22#city=Hyderabad
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1122,8 +1096,8 @@ SUMMARY:The Moon occults Antares
 DESCRIPTION:Antares disappears at 04:54:03 and reappears at 05:52:20 IST\, 
  seen from Hyderabad.\nThe Moon is 41° up in the SSW · dark sky.\nTimes a
  gainst the real lunar limb.\nMap\, timings and the view at the Moon's edge
- : https://occult.alokm.com/antares-2028-04-12?city=Hyderabad
-URL:https://occult.alokm.com/antares-2028-04-12?city=Hyderabad
+ : https://occult.alokm.com/antares-2028-04-12#city=Hyderabad
+URL:https://occult.alokm.com/antares-2028-04-12#city=Hyderabad
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

@@ -10,19 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Asia/Kuala_Lumpur
 BEGIN:VEVENT
-UID:star-80335ddd578d-kuala-lumpur-my@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261116T152921Z
-DTEND:20261116T153121Z
-SUMMARY:The Moon hides θ Cap · mag 4.1
-DESCRIPTION:θ Cap (magnitude 4.1) disappears at 23:29:21 at the dark limb 
- +08\, seen from Kuala Lumpur\, MY.\nThe Moon is 15° up in the WSW · dark
-  sky. Binoculars show it.\nEvery occultation this month\, for anywhere: ht
- tps://occult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:star-e16152102b28-kuala-lumpur-my@occult.alokm.com
 DTSTAMP:20261101T000000Z
 DTSTART:20261127T163512Z
@@ -501,9 +488,9 @@ SUMMARY:The Moon occults Antares
 DESCRIPTION:Antares disappears at 06:52:53 and reappears at 08:24:16 +08\, 
  seen from Kuala Lumpur\, MY.\nThe Moon is 40° up in the SE · dusk.\nTime
  s for the Moon's mean limb\, ±2 s.\nMap\, timings and the view at the Moo
- n's edge: https://occult.alokm.com/antares-2028-01-22?lat=3.1412&lon=101.6
+ n's edge: https://occult.alokm.com/antares-2028-01-22#lat=3.1412&lon=101.6
  865
-URL:https://occult.alokm.com/antares-2028-01-22?lat=3.1412&lon=101.6865
+URL:https://occult.alokm.com/antares-2028-01-22#lat=3.1412&lon=101.6865
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

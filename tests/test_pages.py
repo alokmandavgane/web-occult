@@ -70,6 +70,25 @@ def test_sitemap_lists_every_asteroid_event():
     assert "'?e=' + encodeURIComponent(id)" in page and "rel=\"canonical\"" in page
 
 
+def test_place_never_rides_in_the_query():
+    """A crawler takes every distinct query string for a page of its own, so `?city=` links in the public calendar
+    feeds and in shared addresses turned each event page into hundreds of per-place copies ("Alternate page with proper
+    canonical tag"). The place goes in the fragment, which a crawler ignores; old `?city=` links are still read."""
+    site = os.path.join(HERE, "..", "site")
+    feeds = sorted(glob.glob(os.path.join(site, "ics", "*.ics")))
+    if not feeds:
+        import pytest
+        pytest.skip("site not built")
+    for f in feeds:
+        text = open(f).read().replace("\r\n ", "")       # unfold the folded lines
+        assert not re.search(r"occult\.alokm\.com/[^\s]*\?(city|lat|lon)=", text), os.path.basename(f)
+        assert not re.search(r"&(lat|lon)=[^\s]*\?", text)
+    js = open(os.path.join(site, "js", "occultation.js")).read()
+    assert "'#city=' + encodeURIComponent(label)" in js and "'?city='" not in js
+    page = open(os.path.join(site, "asteroid.html")).read()
+    assert "'#lat=' + LOC.lat.toFixed(4)" in page and "'&lat=' + LOC.lat" not in page
+
+
 def test_service_worker_is_wired_up():
     """The site is read in fields with no signal, so every page registers a worker that keeps what it fetched. What can
     go wrong quietly: a precached URL that 404s (a stale ?v= hash), a page that never registers the worker, or a worker

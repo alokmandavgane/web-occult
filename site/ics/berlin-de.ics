@@ -10,19 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Europe/Berlin
 BEGIN:VEVENT
-UID:star-4591828b9bd7-berlin-de@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261116T185024Z
-DTEND:20261116T185224Z
-SUMMARY:The Moon hides HR 8122 · mag 6.1
-DESCRIPTION:HR 8122 (magnitude 6.1) disappears at 19:50:24 at the dark limb
-  CET\, seen from Berlin\, DE.\nThe Moon is 14° up in the SSW · dark sky.
-  Binoculars show it.\nEvery occultation this month\, for anywhere: https:/
- /occult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:star-66fc9a9b6ec3-berlin-de@occult.alokm.com
 DTSTAMP:20261201T000000Z
 DTSTART:20261205T042309Z
@@ -436,9 +423,9 @@ SUMMARY:The Moon occults Alcyone
 DESCRIPTION:Alcyone disappears at 14:38:08 and reappears at 15:15:23 CEST\,
   seen from Berlin\, DE.\nThe Moon is 55° up in the SE · daylight\, Sun +
  38°.\nTimes for the Moon's mean limb\, ±2 s.\nMap\, timings and the view
-  at the Moon's edge: https://occult.alokm.com/alcyone-2028-03-30?lat=52.52
+  at the Moon's edge: https://occult.alokm.com/alcyone-2028-03-30#lat=52.52
  44&lon=13.4105
-URL:https://occult.alokm.com/alcyone-2028-03-30?lat=52.5244&lon=13.4105
+URL:https://occult.alokm.com/alcyone-2028-03-30#lat=52.5244&lon=13.4105
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

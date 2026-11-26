@@ -10,100 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Asia/Kolkata
 BEGIN:VEVENT
-UID:ast-2026-11-06-1014-semphyra-949824-jaisalmer@occult.alokm.com
-DTSTAMP:20260916T023050Z
-DTSTART:20261106T172859Z
-DTEND:20261106T173859Z
-SUMMARY:(1014) Semphyra hides a mag 12.6 star · 56% chance
-DESCRIPTION:(1014) Semphyra hides a magnitude 12.6 star\, seen from Jaisalm
- er.\nYou're inside the path\, 2 km from the centre line. The star vanishes
-  for up to 2.5 s.\nChance of an occultation here: 56%\, allowing for the p
- ath's 1σ of 11 km.\nClosest approach 23:03:59 IST\, give or take 2 s. The
-  star is 43° up in the E · dark sky.\nIt fades 3.0 magnitudes for up to 
- 2.7 s on the centre line\, and the path is 17 km wide\, give or take 11 km
- .\nThe map\, the finder chart and the path as KML: https://occult.alokm.co
- m/asteroid?e=2026-11-06-1014-semphyra-949824
-URL:https://occult.alokm.com/asteroid?e=2026-11-06-1014-semphyra-949824
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:(1014) Semphyra hides a mag 12.6 star · 56% chance
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:ast-2026-11-13-261-prymno-607424-jaisalmer@occult.alokm.com
-DTSTAMP:20260916T023050Z
-DTSTART:20261113T000134Z
-DTEND:20261113T001134Z
-SUMMARY:(261) Prymno hides a mag 9.4 star (just outside the path) · 24% ch
- ance
-DESCRIPTION:(261) Prymno hides a magnitude 9.4 star\, seen from Jaisalmer.\
- nThe edge is 26 km to the S. A miss is likely\, but an edge timing is very
-  valuable.\nChance of an occultation here: 24%\, allowing for the path's 1
- σ of 47 km.\nClosest approach 05:36:34 IST\, give or take 0 s. The star i
- s 32° up in the ESE · dark sky.\nIt fades 4.9 magnitudes for up to 1.3 s
-  on the centre line\, and the path is 50 km wide\, give or take 47 km.\nTh
- e map\, the finder chart and the path as KML: https://occult.alokm.com/ast
- eroid?e=2026-11-13-261-prymno-607424
-URL:https://occult.alokm.com/asteroid?e=2026-11-13-261-prymno-607424
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:(261) Prymno hides a mag 9.4 star (just outside the path) · 24
- % chance
-TRIGGER:-PT120M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:star-5051db3589a2-jaisalmer@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261115T150930Z
-DTEND:20261115T151130Z
-SUMMARY:The Moon hides 4 Cap · mag 5.9
-DESCRIPTION:4 Cap (magnitude 5.9) disappears at 20:39:30 at the dark limb I
- ST\, seen from Jaisalmer.\nThe Moon is 23° up in the SW · dark sky. Bino
- culars show it.\nEvery occultation this month\, for anywhere: https://occu
- lt.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:star-976f57b00556-jaisalmer@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261116T162119Z
-DTEND:20261116T162319Z
-SUMMARY:The Moon hides HR 8083 · mag 6.2
-DESCRIPTION:HR 8083 (magnitude 6.2) disappears at 21:51:19 at the dark limb
-  IST\, seen from Jaisalmer.\nThe Moon is 21° up in the SW · dark sky. Bi
- noculars show it.\nEvery occultation this month\, for anywhere: https://oc
- cult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:ast-2026-11-16-59-elpis-114880-jaisalmer@occult.alokm.com
-DTSTAMP:20260916T023050Z
-DTSTART:20261116T190438Z
-DTEND:20261116T191438Z
-SUMMARY:(59) Elpis hides a mag 12.9 star · 96% chance
-DESCRIPTION:(59) Elpis hides a magnitude 12.9 star\, seen from Jaisalmer.\n
- You're inside the path\, 42 km from the centre line. The star vanishes for
-  up to 24.8 s.\nChance of an occultation here: 96%\, allowing for the path
- 's 1σ of 27 km.\nClosest approach 00:39:38 IST\, give or take 2 s. The st
- ar is 48° up in the ESE · dark sky.\nIt fades 0.4 magnitudes for up to 2
- 8.6 s on the centre line\, and the path is 165 km wide\, give or take 27 k
- m.\nThe map\, the finder chart and the path as KML: https://occult.alokm.c
- om/asteroid?e=2026-11-16-59-elpis-114880
-URL:https://occult.alokm.com/asteroid?e=2026-11-16-59-elpis-114880
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:(59) Elpis hides a mag 12.9 star · 96% chance
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:ast-2026-11-24-1984-fedynskij-323072-jaisalmer@occult.alokm.com
 DTSTAMP:20260916T023050Z
 DTSTART:20261124T202646Z
@@ -945,8 +851,8 @@ DESCRIPTION:Antares reappears at 05:01:46 IST\, seen from Jaisalmer.\nThe M
  oon rises during the occultation: only the reappearance is above the horiz
  on.\nThe Moon is 9° up in the SE · dark sky.\nTimes against the real lun
  ar limb.\nMap\, timings and the view at the Moon's edge: https://occult.al
- okm.com/antares-2028-01-22?city=Jaisalmer
-URL:https://occult.alokm.com/antares-2028-01-22?city=Jaisalmer
+ okm.com/antares-2028-01-22#city=Jaisalmer
+URL:https://occult.alokm.com/antares-2028-01-22#city=Jaisalmer
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -963,8 +869,8 @@ SUMMARY:The Moon occults Alcyone
 DESCRIPTION:Alcyone disappears at 19:38:45 and reappears at 20:32:00 IST\, 
  seen from Jaisalmer.\nThe Moon is 41° up in the W · dusk.\nTimes against
   the real lunar limb.\nMap\, timings and the view at the Moon's edge: http
- s://occult.alokm.com/alcyone-2028-03-30?city=Jaisalmer
-URL:https://occult.alokm.com/alcyone-2028-03-30?city=Jaisalmer
+ s://occult.alokm.com/alcyone-2028-03-30#city=Jaisalmer
+URL:https://occult.alokm.com/alcyone-2028-03-30#city=Jaisalmer
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -981,8 +887,8 @@ SUMMARY:The Moon occults Antares
 DESCRIPTION:Antares disappears at 04:17:40 and reappears at 05:44:59 IST\, 
  seen from Jaisalmer.\nThe Moon is 36° up in the S · dark sky.\nTimes aga
  inst the real lunar limb.\nMap\, timings and the view at the Moon's edge: 
- https://occult.alokm.com/antares-2028-04-12?city=Jaisalmer
-URL:https://occult.alokm.com/antares-2028-04-12?city=Jaisalmer
+ https://occult.alokm.com/antares-2028-04-12#city=Jaisalmer
+URL:https://occult.alokm.com/antares-2028-04-12#city=Jaisalmer
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -999,8 +905,8 @@ SUMMARY:The Moon occults Mercury
 DESCRIPTION:Mercury disappears at 09:11:52 and reappears at 09:46:39 IST\, 
  seen from Jaisalmer.\nThe Moon is 34° up in the SE · daylight\, Sun +21
  °.\nTimes against the real lunar limb.\nMap\, timings and the view at the
-  Moon's edge: https://occult.alokm.com/mercury-2029-02-11?city=Jaisalmer
-URL:https://occult.alokm.com/mercury-2029-02-11?city=Jaisalmer
+  Moon's edge: https://occult.alokm.com/mercury-2029-02-11#city=Jaisalmer
+URL:https://occult.alokm.com/mercury-2029-02-11#city=Jaisalmer
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

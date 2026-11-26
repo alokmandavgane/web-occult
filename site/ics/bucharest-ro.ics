@@ -10,19 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Europe/Bucharest
 BEGIN:VEVENT
-UID:star-19929fb50018-bucharest-ro@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261116T190646Z
-DTEND:20261116T190846Z
-SUMMARY:The Moon hides HR 8122 · mag 6.1
-DESCRIPTION:HR 8122 (magnitude 6.1) disappears at 21:06:46 at the dark limb
-  EET\, seen from Bucharest\, RO.\nThe Moon is 13° up in the SW · dark sk
- y. Binoculars show it.\nEvery occultation this month\, for anywhere: https
- ://occult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:star-4f43d564b360-bucharest-ro@occult.alokm.com
 DTSTAMP:20261201T000000Z
 DTSTART:20261214T162503Z
@@ -410,9 +397,9 @@ SUMMARY:The Moon occults Mars
 DESCRIPTION:Mars disappears at 14:29:15 and reappears at 15:14:12 EET\, see
  n from Bucharest\, RO.\nThe Moon is 22° up in the SSW · daylight\, Sun +
  16°.\nTimes against the real lunar limb.\nMap\, timings and the view at t
- he Moon's edge: https://occult.alokm.com/mars-2027-12-29?city=Bucharest%2C
+ he Moon's edge: https://occult.alokm.com/mars-2027-12-29#city=Bucharest%2C
  %20RO
-URL:https://occult.alokm.com/mars-2027-12-29?city=Bucharest%2C%20RO
+URL:https://occult.alokm.com/mars-2027-12-29#city=Bucharest%2C%20RO
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -429,9 +416,9 @@ SUMMARY:The Moon occults Alcyone
 DESCRIPTION:Alcyone disappears at 15:27:13 and reappears at 16:47:59 EEST\,
   seen from Bucharest\, RO.\nThe Moon is 66° up in the SE · daylight\, Su
  n +41°.\nTimes for the Moon's mean limb\, ±2 s.\nMap\, timings and the v
- iew at the Moon's edge: https://occult.alokm.com/alcyone-2028-03-30?lat=44
+ iew at the Moon's edge: https://occult.alokm.com/alcyone-2028-03-30#lat=44
  .4323&lon=26.1063
-URL:https://occult.alokm.com/alcyone-2028-03-30?lat=44.4323&lon=26.1063
+URL:https://occult.alokm.com/alcyone-2028-03-30#lat=44.4323&lon=26.1063
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -448,9 +435,9 @@ SUMMARY:The Moon occults Antares
 DESCRIPTION:Antares disappears at 00:38:51 and reappears at 01:45:03 EEST\,
   seen from Bucharest\, RO.\nThe Moon is 3° up in the SE · dark sky.\nTim
  es for the Moon's mean limb\, ±2 s.\nMap\, timings and the view at the Mo
- on's edge: https://occult.alokm.com/antares-2028-04-12?lat=44.4323&lon=26.
+ on's edge: https://occult.alokm.com/antares-2028-04-12#lat=44.4323&lon=26.
  1063
-URL:https://occult.alokm.com/antares-2028-04-12?lat=44.4323&lon=26.1063
+URL:https://occult.alokm.com/antares-2028-04-12#lat=44.4323&lon=26.1063
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

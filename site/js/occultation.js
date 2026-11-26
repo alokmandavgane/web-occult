@@ -81,7 +81,7 @@
   var latI = document.getElementById('loc-lat'), lonI = document.getElementById('loc-lon'), res = document.getElementById('loc-result');
   var sel = document.getElementById('limb-city'), where = document.getElementById('limb-where'), pin = document.getElementById('pin');
   var chip = document.getElementById('loc-chip'), chipName = document.getElementById('chip-name'), chipSub = document.getElementById('chip-sub');
-  var sheet = document.getElementById('loc-sheet'), P = D.proj, LOC = null, MZ = 1, gestureAt = 0;
+  var sheet = document.getElementById('loc-sheet'), P = D.proj, LOC = null, PLACE_URL = location.origin + location.pathname, MZ = 1, gestureAt = 0;
   Object.keys(D.cities).forEach(function (n) { sel.add(new Option(n, n)); });
   function fact(l, v, s) { return '<div class="fact"><div class="fact-label">' + l + '</div><div class="fact-value">' + v + '</div>' + (s ? '<div class="fact-sub">' + s + '</div>' : '') + '</div>'; }
   function tableRow(r, label) {
@@ -129,7 +129,10 @@
     var old = document.querySelector('tr.yours'); if (old) old.remove();
     var tb = document.querySelector('#city-table tbody'); if (tb) tb.insertAdjacentHTML('afterbegin', tableRow(r, 'Your location · ' + name));
     if (!label) sel.value = '';
-    if (!fromUrl) { var u = new URL(location.href); u.search = label ? '?city=' + encodeURIComponent(label) : '?lat=' + lat.toFixed(4) + '&lon=' + lon.toFixed(4); history.replaceState(null, '', u); }
+    // the place rides in the fragment, never the query: a crawler takes every query string for a page of its own, so
+    // ?city= links in feeds and shares turned one event page into hundreds of per-place duplicates in the index
+    PLACE_URL = location.origin + location.pathname + (label ? '#city=' + encodeURIComponent(label) : '#lat=' + lat.toFixed(4) + '&lon=' + lon.toFixed(4));
+    if (!fromUrl) history.replaceState(null, '', PLACE_URL);
     drawLimb(r);
     if (typeof drawGraze === 'function') drawGraze(r);
     actions(r, name);
@@ -158,15 +161,15 @@
                 + (c.D2 !== undefined && r.seen !== 'rises' ? D.target + ' disappears ' + localTime(c.D2, true) + ' ' + D.tzl + '. ' : '')
                 + (c.R1 !== undefined && r.seen !== 'sets' ? 'It reappears ' + localTime(c.R1, true) + ' ' + D.tzl + '. ' : '')
                 + 'Look ' + lookText(r.at) + '.',
-              url: location.href, uid: 'occ-' + location.pathname.slice(1) + '-' + LOC.lat.toFixed(3) + '-' + LOC.lon.toFixed(3),
+              url: PLACE_URL, uid: 'occ-' + location.pathname.slice(1) + '-' + LOC.lat.toFixed(3) + '-' + LOC.lon.toFixed(3),
               file: location.pathname.slice(1) || 'occultation', where: name, alarm: 30 };
       actG.href = Cal.google(CAL);
     }
     actIcs.hidden = actG.hidden = !CAL;
     if (Cal.android && CAL) acts.insertBefore(actG, actIcs);            // Android's calendar is Google's: offer it first
   }
-  actIcs.addEventListener('click', function () { if (CAL) { CAL.url = location.href; Cal.ics(CAL); } });
-  document.getElementById('act-share').addEventListener('click', function () { Cal.share(this, document.title, location.href); });
+  actIcs.addEventListener('click', function () { if (CAL) { CAL.url = PLACE_URL; Cal.ics(CAL); } });
+  document.getElementById('act-share').addEventListener('click', function () { Cal.share(this, document.title, PLACE_URL); });
   chip.addEventListener('click', function () { sheet.showModal(); });
   sheet.addEventListener('click', function (e) { if (e.target === sheet) sheet.close(); });
   document.getElementById('loc-go').addEventListener('click', function () { choose(latI.value, lonI.value); sheet.close(); });
@@ -391,7 +394,10 @@
     map.addEventListener('pointercancel', end);
     reset.addEventListener('click', function () { view(0, 0, W0); });
   })();
-  var qs = new URLSearchParams(location.search), qc = qs.get('city'), saved = null;
+  // #city= / #lat=&lon= (older links and feeds used ?city=: still read, then the address is cleaned to the fragment)
+  var qs = new URLSearchParams(location.hash.slice(1)), legacy = new URLSearchParams(location.search), saved = null;
+  if (!qs.get('city') && !qs.get('lat') && (legacy.get('city') || legacy.get('lat'))) qs = legacy;
+  var qc = qs.get('city');
   try { saved = JSON.parse(localStorage.getItem('occult-loc')); } catch (e) {}
   if (qc && D.cities[qc]) show(D.cities[qc][0], D.cities[qc][1], qc, true);
   else if (qs.get('lat') && qs.get('lon')) show(qs.get('lat'), qs.get('lon'), '', true);
@@ -401,4 +407,5 @@
     if (first) { var c0 = D.cities[first.value]; show(c0[0], c0[1], first.value, true); }
     askPlace(LOC ? LOC.name : '', function (lat, lon) { choose(lat, lon); });
   }
+  if (qs === legacy) history.replaceState(null, '', PLACE_URL);
 })();

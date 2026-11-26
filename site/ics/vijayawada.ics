@@ -10,32 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Asia/Kolkata
 BEGIN:VEVENT
-UID:star-1e3150bb3ec2-vijayawada@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261115T144951Z
-DTEND:20261115T145151Z
-SUMMARY:The Moon hides 4 Cap · mag 5.9
-DESCRIPTION:4 Cap (magnitude 5.9) disappears at 20:19:51 at the dark limb I
- ST\, seen from Vijayawada.\nThe Moon is 25° up in the SW · dark sky. Bin
- oculars show it.\nEvery occultation this month\, for anywhere: https://occ
- ult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:star-98614486764d-vijayawada@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261116T155908Z
-DTEND:20261116T160108Z
-SUMMARY:The Moon hides HR 8083 · mag 6.2
-DESCRIPTION:HR 8083 (magnitude 6.2) disappears at 21:29:08 at the dark limb
-  IST\, seen from Vijayawada.\nThe Moon is 23° up in the WSW · dark sky. 
- Binoculars show it.\nEvery occultation this month\, for anywhere: https://
- occult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:star-b30cb1ab1663-vijayawada@occult.alokm.com
 DTSTAMP:20261101T000000Z
 DTSTART:20261127T163811Z
@@ -1003,8 +977,8 @@ SUMMARY:The Moon occults Antares
 DESCRIPTION:Antares disappears at 03:58:18 and reappears at 05:08:41 IST\, 
  seen from Vijayawada.\nThe Moon is 10° up in the ESE · dark sky.\nTimes 
  against the real lunar limb.\nMap\, timings and the view at the Moon's edg
- e: https://occult.alokm.com/antares-2028-01-22?city=Vijayawada
-URL:https://occult.alokm.com/antares-2028-01-22?city=Vijayawada
+ e: https://occult.alokm.com/antares-2028-01-22#city=Vijayawada
+URL:https://occult.alokm.com/antares-2028-01-22#city=Vijayawada
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1021,8 +995,8 @@ SUMMARY:The Moon occults Antares
 DESCRIPTION:Antares disappears at 05:03:42 and reappears at 05:52:31 IST\, 
  seen from Vijayawada.\nThe Moon is 39° up in the SSW · dark sky.\nTimes 
  against the real lunar limb.\nMap\, timings and the view at the Moon's edg
- e: https://occult.alokm.com/antares-2028-04-12?city=Vijayawada
-URL:https://occult.alokm.com/antares-2028-04-12?city=Vijayawada
+ e: https://occult.alokm.com/antares-2028-04-12#city=Vijayawada
+URL:https://occult.alokm.com/antares-2028-04-12#city=Vijayawada
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

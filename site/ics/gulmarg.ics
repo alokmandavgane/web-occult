@@ -10,28 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Asia/Kolkata
 BEGIN:VEVENT
-UID:ast-2026-11-12-37-fides-411008-gulmarg@occult.alokm.com
-DTSTAMP:20260916T023050Z
-DTSTART:20261112T142040Z
-DTEND:20261112T143040Z
-SUMMARY:(37) Fides hides a mag 10.6 star · 75% chance
-DESCRIPTION:(37) Fides hides a magnitude 10.6 star\, seen from Gulmarg.\nYo
- u're inside the path\, 47 km from the centre line. The star vanishes for u
- p to 2.5 s.\nChance of an occultation here: 75%\, allowing for the path's 
- 1σ of 23 km.\nClosest approach 19:55:40 IST\, give or take 1 s. The star 
- is 14° up in the SW · dark sky.\nIt fades 2.4 magnitudes for up to 3.5 s
-  on the centre line\, and the path is 108 km wide\, give or take 23 km.\nT
- he map\, the finder chart and the path as KML: https://occult.alokm.com/as
- teroid?e=2026-11-12-37-fides-411008
-URL:https://occult.alokm.com/asteroid?e=2026-11-12-37-fides-411008
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:(37) Fides hides a mag 10.6 star · 75% chance
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:ast-2026-11-22-1918-aiguillon-656640-gulmarg@occult.alokm.com
 DTSTAMP:20260916T023050Z
 DTSTART:20261121T235940Z
@@ -850,8 +828,8 @@ SUMMARY:The Moon occults Mars
 DESCRIPTION:Mars disappears at 18:50:41 and reappears at 19:20:27 IST\, see
  n from Gulmarg.\nThe Moon is -0° up in the WSW · dark sky.\nTimes for th
  e Moon's mean limb\, ±2 s.\nMap\, timings and the view at the Moon's edge
- : https://occult.alokm.com/mars-2027-12-29?lat=34.0484&lon=74.3805
-URL:https://occult.alokm.com/mars-2027-12-29?lat=34.0484&lon=74.3805
+ : https://occult.alokm.com/mars-2027-12-29#lat=34.0484&lon=74.3805
+URL:https://occult.alokm.com/mars-2027-12-29#lat=34.0484&lon=74.3805
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -869,8 +847,8 @@ DESCRIPTION:Antares reappears at 05:01:14 IST\, seen from Gulmarg.\nThe Moo
  n rises during the occultation: only the reappearance is above the horizon
  .\nThe Moon is 7° up in the SE · dark sky.\nTimes against the real lunar
   limb.\nMap\, timings and the view at the Moon's edge: https://occult.alok
- m.com/antares-2028-01-22?city=Gulmarg
-URL:https://occult.alokm.com/antares-2028-01-22?city=Gulmarg
+ m.com/antares-2028-01-22#city=Gulmarg
+URL:https://occult.alokm.com/antares-2028-01-22#city=Gulmarg
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -887,9 +865,9 @@ SUMMARY:The Moon occults Venus
 DESCRIPTION:Venus disappears at 08:39:03 and reappears at 08:51:59 IST\, se
  en from Gulmarg.\nThe Moon is 3° up in the ENE · daylight\, Sun +27°.\n
  Times for the Moon's mean limb\, ±2 s.\nMap\, timings and the view at the
-  Moon's edge: https://occult.alokm.com/venus-2028-03-30?lat=34.0484&lon=74
+  Moon's edge: https://occult.alokm.com/venus-2028-03-30#lat=34.0484&lon=74
  .3805
-URL:https://occult.alokm.com/venus-2028-03-30?lat=34.0484&lon=74.3805
+URL:https://occult.alokm.com/venus-2028-03-30#lat=34.0484&lon=74.3805
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -906,8 +884,8 @@ SUMMARY:The Moon occults Alcyone
 DESCRIPTION:Alcyone disappears at 19:26:54 and reappears at 20:35:41 IST\, 
  seen from Gulmarg.\nThe Moon is 41° up in the W · dusk.\nTimes against t
  he real lunar limb.\nMap\, timings and the view at the Moon's edge: https:
- //occult.alokm.com/alcyone-2028-03-30?city=Gulmarg
-URL:https://occult.alokm.com/alcyone-2028-03-30?city=Gulmarg
+ //occult.alokm.com/alcyone-2028-03-30#city=Gulmarg
+URL:https://occult.alokm.com/alcyone-2028-03-30#city=Gulmarg
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -924,8 +902,8 @@ SUMMARY:The Moon occults Antares
 DESCRIPTION:Antares disappears at 04:22:04 and reappears at 05:48:16 IST\, 
  seen from Gulmarg.\nThe Moon is 29° up in the SSW · dark sky.\nTimes aga
  inst the real lunar limb.\nMap\, timings and the view at the Moon's edge: 
- https://occult.alokm.com/antares-2028-04-12?city=Gulmarg
-URL:https://occult.alokm.com/antares-2028-04-12?city=Gulmarg
+ https://occult.alokm.com/antares-2028-04-12#city=Gulmarg
+URL:https://occult.alokm.com/antares-2028-04-12#city=Gulmarg
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -942,8 +920,8 @@ SUMMARY:The Moon occults Mercury
 DESCRIPTION:Mercury disappears at 09:14:20 and reappears at 10:20:14 IST\, 
  seen from Gulmarg.\nThe Moon is 30° up in the SSE · daylight\, Sun +20°
  .\nTimes against the real lunar limb.\nMap\, timings and the view at the M
- oon's edge: https://occult.alokm.com/mercury-2029-02-11?city=Gulmarg
-URL:https://occult.alokm.com/mercury-2029-02-11?city=Gulmarg
+ oon's edge: https://occult.alokm.com/mercury-2029-02-11#city=Gulmarg
+URL:https://occult.alokm.com/mercury-2029-02-11#city=Gulmarg
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

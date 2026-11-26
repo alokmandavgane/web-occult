@@ -10,54 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Asia/Kathmandu
 BEGIN:VEVENT
-UID:ast-2026-11-13-16194-roderick-432064-kathmandu-np@occult.alokm.com
-DTSTAMP:20260916T023050Z
-DTSTART:20261113T140046Z
-DTEND:20261113T141046Z
-SUMMARY:(16194) Roderick hides a mag 11.9 star · 37% chance
-DESCRIPTION:(16194) Roderick hides a magnitude 11.9 star\, seen from Kathma
- ndu\, NP.\nYou're inside the path\, 12 km from the centre line. The star v
- anishes for up to 0.6 s.\nChance of an occultation here: 37%\, allowing fo
- r the path's 1σ of 18 km.\nClosest approach 19:50:46 +0545\, give or take
-  1 s. The star is 32° up in the ESE · dark sky.\nIt fades 6.1 magnitudes
-  for up to 1.3 s on the centre line\, and the path is 19 km wide\, give or
-  take 18 km.\nThe map\, the finder chart and the path as KML: https://occu
- lt.alokm.com/asteroid?e=2026-11-13-16194-roderick-432064
-URL:https://occult.alokm.com/asteroid?e=2026-11-13-16194-roderick-432064
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:(16194) Roderick hides a mag 11.9 star · 37% chance
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:star-c54d2bc4b626-kathmandu-np@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261115T150132Z
-DTEND:20261115T150332Z
-SUMMARY:The Moon hides 4 Cap · mag 5.9
-DESCRIPTION:4 Cap (magnitude 5.9) disappears at 20:46:32 at the dark limb +
- 0545\, seen from Kathmandu\, NP.\nThe Moon is 13° up in the SW · dark sk
- y. Binoculars show it.\nEvery occultation this month\, for anywhere: https
- ://occult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:star-70b7640acf5c-kathmandu-np@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261116T161212Z
-DTEND:20261116T161412Z
-SUMMARY:The Moon hides HR 8083 · mag 6.2
-DESCRIPTION:HR 8083 (magnitude 6.2) disappears at 21:57:12 at the dark limb
-  +0545\, seen from Kathmandu\, NP.\nThe Moon is 11° up in the WSW · dark
-  sky. Binoculars show it.\nEvery occultation this month\, for anywhere: ht
- tps://occult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:ast-2026-11-20-1574-meyer-317888-kathmandu-np@occult.alokm.com
 DTSTAMP:20260916T023050Z
 DTSTART:20261120T184022Z
@@ -994,9 +946,9 @@ SUMMARY:The Moon occults Antares
 DESCRIPTION:Antares disappears at 04:24:40 and reappears at 05:22:48 +0545\
  , seen from Kathmandu\, NP.\nThe Moon is 10° up in the SE · dark sky.\nT
  imes for the Moon's mean limb\, ±2 s.\nMap\, timings and the view at the 
- Moon's edge: https://occult.alokm.com/antares-2028-01-22?lat=27.7017&lon=8
+ Moon's edge: https://occult.alokm.com/antares-2028-01-22#lat=27.7017&lon=8
  5.3206
-URL:https://occult.alokm.com/antares-2028-01-22?lat=27.7017&lon=85.3206
+URL:https://occult.alokm.com/antares-2028-01-22#lat=27.7017&lon=85.3206
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1013,9 +965,9 @@ SUMMARY:The Moon occults Alcyone
 DESCRIPTION:Alcyone disappears at 19:59:44 and reappears at 20:59:56 +0545\
  , seen from Kathmandu\, NP.\nThe Moon is 27° up in the WNW · dark sky.\n
  Times for the Moon's mean limb\, ±2 s.\nMap\, timings and the view at the
-  Moon's edge: https://occult.alokm.com/alcyone-2028-03-30?lat=27.7017&lon=
+  Moon's edge: https://occult.alokm.com/alcyone-2028-03-30#lat=27.7017&lon=
  85.3206
-URL:https://occult.alokm.com/alcyone-2028-03-30?lat=27.7017&lon=85.3206
+URL:https://occult.alokm.com/alcyone-2028-03-30#lat=27.7017&lon=85.3206
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1032,9 +984,9 @@ SUMMARY:The Moon occults Antares
 DESCRIPTION:Antares disappears at 05:08:22 and reappears at 06:22:29 +0545\
  , seen from Kathmandu\, NP.\nThe Moon is 29° up in the SSW · dusk.\nTime
  s for the Moon's mean limb\, ±2 s.\nMap\, timings and the view at the Moo
- n's edge: https://occult.alokm.com/antares-2028-04-12?lat=27.7017&lon=85.3
+ n's edge: https://occult.alokm.com/antares-2028-04-12#lat=27.7017&lon=85.3
  206
-URL:https://occult.alokm.com/antares-2028-04-12?lat=27.7017&lon=85.3206
+URL:https://occult.alokm.com/antares-2028-04-12#lat=27.7017&lon=85.3206
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

@@ -10,19 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Asia/Almaty
 BEGIN:VEVENT
-UID:star-96250fdf56c0-astana-kz@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261117T141238Z
-DTEND:20261117T141438Z
-SUMMARY:The Moon hides μ Cap · mag 5.0
-DESCRIPTION:μ Cap (magnitude 5.0) disappears at 19:12:38 at the dark limb 
- +05\, seen from Astana\, KZ.\nThe Moon is 24° up in the SSW · dark sky. 
- Binoculars show it.\nEvery occultation this month\, for anywhere: https://
- occult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:star-120c3e7074a9-astana-kz@occult.alokm.com
 DTSTAMP:20261101T000000Z
 DTSTART:20261124T115913Z
@@ -345,9 +332,9 @@ SUMMARY:The Moon occults Venus
 DESCRIPTION:Venus disappears at 08:18:23 and reappears at 09:07:26 +05\, se
  en from Astana\, KZ.\nThe Moon is 10° up in the ENE · daylight\, Sun +21
  °.\nTimes against the real lunar limb.\nMap\, timings and the view at the
-  Moon's edge: https://occult.alokm.com/venus-2028-03-30?city=Astana%2C%20K
+  Moon's edge: https://occult.alokm.com/venus-2028-03-30#city=Astana%2C%20K
  Z
-URL:https://occult.alokm.com/venus-2028-03-30?city=Astana%2C%20KZ
+URL:https://occult.alokm.com/venus-2028-03-30#city=Astana%2C%20KZ
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -364,9 +351,9 @@ SUMMARY:The Moon occults Alcyone
 DESCRIPTION:Alcyone disappears at 18:43:45 and reappears at 19:35:24 +05\, 
  seen from Astana\, KZ.\nThe Moon is 44° up in the WSW · twilight.\nTimes
   for the Moon's mean limb\, ±2 s.\nMap\, timings and the view at the Moon
- 's edge: https://occult.alokm.com/alcyone-2028-03-30?lat=51.1801&lon=71.44
+ 's edge: https://occult.alokm.com/alcyone-2028-03-30#lat=51.1801&lon=71.44
  60
-URL:https://occult.alokm.com/alcyone-2028-03-30?lat=51.1801&lon=71.4460
+URL:https://occult.alokm.com/alcyone-2028-03-30#lat=51.1801&lon=71.4460
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -383,8 +370,8 @@ SUMMARY:The Moon occults Antares
 DESCRIPTION:Antares disappears at 03:43:05 and reappears at 04:55:41 +05\, 
  seen from Astana\, KZ.\nThe Moon is 12° up in the S · dark sky.\nTimes f
  or the Moon's mean limb\, ±2 s.\nMap\, timings and the view at the Moon's
-  edge: https://occult.alokm.com/antares-2028-04-12?lat=51.1801&lon=71.4460
-URL:https://occult.alokm.com/antares-2028-04-12?lat=51.1801&lon=71.4460
+  edge: https://occult.alokm.com/antares-2028-04-12#lat=51.1801&lon=71.4460
+URL:https://occult.alokm.com/antares-2028-04-12#lat=51.1801&lon=71.4460
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -401,9 +388,9 @@ SUMMARY:The Moon occults Mercury
 DESCRIPTION:Mercury disappears at 08:50:42 and reappears at 10:13:43 +05\, 
  seen from Astana\, KZ.\nThe Moon is 14° up in the SSE · daylight\, Sun +
  10°.\nTimes for the Moon's mean limb\, ±2 s.\nMap\, timings and the view
-  at the Moon's edge: https://occult.alokm.com/mercury-2029-02-11?lat=51.18
+  at the Moon's edge: https://occult.alokm.com/mercury-2029-02-11#lat=51.18
  01&lon=71.4460
-URL:https://occult.alokm.com/mercury-2029-02-11?lat=51.1801&lon=71.4460
+URL:https://occult.alokm.com/mercury-2029-02-11#lat=51.1801&lon=71.4460
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

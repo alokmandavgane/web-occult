@@ -10,28 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Asia/Kolkata
 BEGIN:VEVENT
-UID:ast-2026-11-12-37-fides-411008-srinagar@occult.alokm.com
-DTSTAMP:20260916T023050Z
-DTSTART:20261112T142040Z
-DTEND:20261112T143040Z
-SUMMARY:(37) Fides hides a mag 10.6 star · 53% chance
-DESCRIPTION:(37) Fides hides a magnitude 10.6 star\, seen from Srinagar.\nY
- ou're inside the path\, 65 km from the centre line. The star vanishes for 
- up to 0.9 s.\nChance of an occultation here: 53%\, allowing for the path's
-  1σ of 23 km.\nClosest approach 19:55:40 IST\, give or take 1 s. The star
-  is 14° up in the SW · dark sky.\nIt fades 2.4 magnitudes for up to 3.5 
- s on the centre line\, and the path is 108 km wide\, give or take 23 km.\n
- The map\, the finder chart and the path as KML: https://occult.alokm.com/a
- steroid?e=2026-11-12-37-fides-411008
-URL:https://occult.alokm.com/asteroid?e=2026-11-12-37-fides-411008
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:(37) Fides hides a mag 10.6 star · 53% chance
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:star-4fa287f463fe-srinagar@occult.alokm.com
 DTSTAMP:20261101T000000Z
 DTSTART:20261128T201951Z
@@ -789,8 +767,8 @@ DESCRIPTION:Antares reappears at 05:01:12 IST\, seen from Srinagar.\nThe Mo
  on rises during the occultation: only the reappearance is above the horizo
  n.\nThe Moon is 7° up in the SE · dark sky.\nTimes against the real luna
  r limb.\nMap\, timings and the view at the Moon's edge: https://occult.alo
- km.com/antares-2028-01-22?city=Srinagar
-URL:https://occult.alokm.com/antares-2028-01-22?city=Srinagar
+ km.com/antares-2028-01-22#city=Srinagar
+URL:https://occult.alokm.com/antares-2028-01-22#city=Srinagar
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -807,9 +785,9 @@ SUMMARY:The Moon occults Venus
 DESCRIPTION:Venus disappears at 08:39:33 and reappears at 08:51:09 IST\, se
  en from Srinagar.\nThe Moon is 3° up in the ENE · daylight\, Sun +28°.\
  nTimes for the Moon's mean limb\, ±2 s.\nMap\, timings and the view at th
- e Moon's edge: https://occult.alokm.com/venus-2028-03-30?lat=34.0837&lon=7
+ e Moon's edge: https://occult.alokm.com/venus-2028-03-30#lat=34.0837&lon=7
  4.7973
-URL:https://occult.alokm.com/venus-2028-03-30?lat=34.0837&lon=74.7973
+URL:https://occult.alokm.com/venus-2028-03-30#lat=34.0837&lon=74.7973
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -826,8 +804,8 @@ SUMMARY:The Moon occults Alcyone
 DESCRIPTION:Alcyone disappears at 19:27:18 and reappears at 20:35:57 IST\, 
  seen from Srinagar.\nThe Moon is 41° up in the W · dusk.\nTimes against 
  the real lunar limb.\nMap\, timings and the view at the Moon's edge: https
- ://occult.alokm.com/alcyone-2028-03-30?city=Srinagar
-URL:https://occult.alokm.com/alcyone-2028-03-30?city=Srinagar
+ ://occult.alokm.com/alcyone-2028-03-30#city=Srinagar
+URL:https://occult.alokm.com/alcyone-2028-03-30#city=Srinagar
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -844,8 +822,8 @@ SUMMARY:The Moon occults Antares
 DESCRIPTION:Antares disappears at 04:23:02 and reappears at 05:49:00 IST\, 
  seen from Srinagar.\nThe Moon is 28° up in the SSW · dark sky.\nTimes ag
  ainst the real lunar limb.\nMap\, timings and the view at the Moon's edge:
-  https://occult.alokm.com/antares-2028-04-12?city=Srinagar
-URL:https://occult.alokm.com/antares-2028-04-12?city=Srinagar
+  https://occult.alokm.com/antares-2028-04-12#city=Srinagar
+URL:https://occult.alokm.com/antares-2028-04-12#city=Srinagar
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -862,8 +840,8 @@ SUMMARY:The Moon occults Mercury
 DESCRIPTION:Mercury disappears at 09:15:34 and reappears at 10:20:53 IST\, 
  seen from Srinagar.\nThe Moon is 30° up in the SSE · daylight\, Sun +21
  °.\nTimes against the real lunar limb.\nMap\, timings and the view at the
-  Moon's edge: https://occult.alokm.com/mercury-2029-02-11?city=Srinagar
-URL:https://occult.alokm.com/mercury-2029-02-11?city=Srinagar
+  Moon's edge: https://occult.alokm.com/mercury-2029-02-11#city=Srinagar
+URL:https://occult.alokm.com/mercury-2029-02-11#city=Srinagar
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

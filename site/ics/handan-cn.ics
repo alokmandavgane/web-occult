@@ -10,19 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Asia/Shanghai
 BEGIN:VEVENT
-UID:star-b739982a6b5d-handan-cn@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261116T102315Z
-DTEND:20261116T102515Z
-SUMMARY:The Moon hides 20 Cap · mag 6.3
-DESCRIPTION:20 Cap (magnitude 6.3) disappears at 18:23:15 at the dark limb 
- CST\, seen from Handan\, CN.\nThe Moon is 34° up in the SSW · dark sky. 
- Binoculars show it.\nEvery occultation this month\, for anywhere: https://
- occult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:star-5225f72f469e-handan-cn@occult.alokm.com
 DTSTAMP:20261101T000000Z
 DTSTART:20261124T094730Z
@@ -358,9 +345,9 @@ SUMMARY:The Moon occults Alcyone
 DESCRIPTION:Alcyone disappears at 22:18:43 and reappears at 22:54:10 CST\, 
  seen from Handan\, CN.\nThe Moon is 6° up in the WNW · dark sky.\nTimes 
  for the Moon's mean limb\, ±2 s.\nMap\, timings and the view at the Moon'
- s edge: https://occult.alokm.com/alcyone-2028-03-30?lat=36.6100&lon=114.48
+ s edge: https://occult.alokm.com/alcyone-2028-03-30#lat=36.6100&lon=114.48
  76
-URL:https://occult.alokm.com/alcyone-2028-03-30?lat=36.6100&lon=114.4876
+URL:https://occult.alokm.com/alcyone-2028-03-30#lat=36.6100&lon=114.4876
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -378,8 +365,8 @@ DESCRIPTION:Antares disappears at 07:58:11 CST\, seen from Handan\, CN.\nTh
  e Moon sets during the occultation: only the disappearance is above the ho
  rizon.\nThe Moon is 0° up in the WSW · daylight\, Sun +25°.\nTimes for 
  the Moon's mean limb\, ±2 s.\nMap\, timings and the view at the Moon's ed
- ge: https://occult.alokm.com/antares-2028-04-12?lat=36.6100&lon=114.4876
-URL:https://occult.alokm.com/antares-2028-04-12?lat=36.6100&lon=114.4876
+ ge: https://occult.alokm.com/antares-2028-04-12#lat=36.6100&lon=114.4876
+URL:https://occult.alokm.com/antares-2028-04-12#lat=36.6100&lon=114.4876
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

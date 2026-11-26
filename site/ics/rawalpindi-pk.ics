@@ -10,74 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Asia/Karachi
 BEGIN:VEVENT
-UID:ast-2026-11-12-37-fides-411008-rawalpindi-pk@occult.alokm.com
-DTSTAMP:20260916T023050Z
-DTSTART:20261112T142038Z
-DTEND:20261112T143038Z
-SUMMARY:(37) Fides hides a mag 10.6 star · 93% chance
-DESCRIPTION:(37) Fides hides a magnitude 10.6 star\, seen from Rawalpindi\,
-  PK.\nYou're inside the path\, 23 km from the centre line. The star vanish
- es for up to 3.3 s.\nChance of an occultation here: 93%\, allowing for the
-  path's 1σ of 23 km.\nClosest approach 19:25:38 PKT\, give or take 1 s. T
- he star is 15° up in the SW · dark sky.\nIt fades 2.4 magnitudes for up 
- to 3.5 s on the centre line\, and the path is 108 km wide\, give or take 2
- 3 km.\nThe map\, the finder chart and the path as KML: https://occult.alok
- m.com/asteroid?e=2026-11-12-37-fides-411008
-URL:https://occult.alokm.com/asteroid?e=2026-11-12-37-fides-411008
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:(37) Fides hides a mag 10.6 star · 93% chance
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:ast-2026-11-13-1576-fabiola-559424-rawalpindi-pk@occult.alokm.com
-DTSTAMP:20260916T023050Z
-DTSTART:20261113T230543Z
-DTEND:20261113T231543Z
-SUMMARY:(1576) Fabiola hides a mag 12.5 star (just outside the path) · 22%
-  chance
-DESCRIPTION:(1576) Fabiola hides a magnitude 12.5 star\, seen from Rawalpin
- di\, PK.\nThe edge is 9 km to the S. A miss is likely\, but an edge timing
-  is very valuable.\nChance of an occultation here: 22%\, allowing for the 
- path's 1σ of 12 km.\nClosest approach 04:10:43 PKT\, give or take 1 s. Th
- e star is 34° up in the W · dark sky.\nIt fades 2.3 magnitudes for up to
-  2.7 s on the centre line\, and the path is 27 km wide\, give or take 12 k
- m.\nThe map\, the finder chart and the path as KML: https://occult.alokm.c
- om/asteroid?e=2026-11-13-1576-fabiola-559424
-URL:https://occult.alokm.com/asteroid?e=2026-11-13-1576-fabiola-559424
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:(1576) Fabiola hides a mag 12.5 star (just outside the path) ·
-  22% chance
-TRIGGER:-PT90M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:ast-2026-11-16-5116-korsor-752896-rawalpindi-pk@occult.alokm.com
-DTSTAMP:20260916T023050Z
-DTSTART:20261116T163755Z
-DTEND:20261116T164755Z
-SUMMARY:(5116) Korsor hides a mag 12.6 star · 45% chance
-DESCRIPTION:(5116) Korsor hides a magnitude 12.6 star\, seen from Rawalpind
- i\, PK.\nYou're inside the path\, 9 km from the centre line. The star vani
- shes for up to 5.7 s.\nChance of an occultation here: 45%\, allowing for t
- he path's 1σ of 15 km.\nClosest approach 21:42:55 PKT\, give or take 5 s.
-  The star is 13° up in the ENE · dark sky.\nIt fades 4.2 magnitudes for 
- up to 6.6 s on the centre line\, and the path is 19 km wide\, give or take
-  15 km.\nThe map\, the finder chart and the path as KML: https://occult.al
- okm.com/asteroid?e=2026-11-16-5116-korsor-752896
-URL:https://occult.alokm.com/asteroid?e=2026-11-16-5116-korsor-752896
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:(5116) Korsor hides a mag 12.6 star · 45% chance
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:star-1b3a6009cdc4-rawalpindi-pk@occult.alokm.com
 DTSTAMP:20261101T000000Z
 DTSTART:20261128T201737Z
@@ -940,8 +872,8 @@ DESCRIPTION:Mars disappears at 18:20:05 PKT\, seen from Rawalpindi\, PK.\nT
  he Moon sets during the occultation: only the disappearance is above the h
  orizon.\nThe Moon is 1° up in the WSW · dark sky.\nTimes against the rea
  l lunar limb.\nMap\, timings and the view at the Moon's edge: https://occu
- lt.alokm.com/mars-2027-12-29?city=Rawalpindi%2C%20PK
-URL:https://occult.alokm.com/mars-2027-12-29?city=Rawalpindi%2C%20PK
+ lt.alokm.com/mars-2027-12-29#city=Rawalpindi%2C%20PK
+URL:https://occult.alokm.com/mars-2027-12-29#city=Rawalpindi%2C%20PK
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -959,8 +891,8 @@ DESCRIPTION:Antares reappears at 04:31:24 PKT\, seen from Rawalpindi\, PK.\
  nThe Moon rises during the occultation: only the reappearance is above the
   horizon.\nThe Moon is 6° up in the SE · dark sky.\nTimes for the Moon's
   mean limb\, ±2 s.\nMap\, timings and the view at the Moon's edge: https:
- //occult.alokm.com/antares-2028-01-22?lat=33.5973&lon=73.0479
-URL:https://occult.alokm.com/antares-2028-01-22?lat=33.5973&lon=73.0479
+ //occult.alokm.com/antares-2028-01-22#lat=33.5973&lon=73.0479
+URL:https://occult.alokm.com/antares-2028-01-22#lat=33.5973&lon=73.0479
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -977,9 +909,9 @@ SUMMARY:The Moon occults Venus
 DESCRIPTION:Venus disappears at 08:13:08 and reappears at 08:18:10 PKT\, se
  en from Rawalpindi\, PK.\nThe Moon is 2° up in the ENE · daylight\, Sun 
  +27°.\nTimes against the real lunar limb.\nMap\, timings and the view at 
- the Moon's edge: https://occult.alokm.com/venus-2028-03-30?city=Rawalpindi
+ the Moon's edge: https://occult.alokm.com/venus-2028-03-30#city=Rawalpindi
  %2C%20PK
-URL:https://occult.alokm.com/venus-2028-03-30?city=Rawalpindi%2C%20PK
+URL:https://occult.alokm.com/venus-2028-03-30#city=Rawalpindi%2C%20PK
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -996,8 +928,8 @@ SUMMARY:The Moon occults Alcyone
 DESCRIPTION:Alcyone disappears at 18:56:11 and reappears at 20:05:01 PKT\, 
  seen from Rawalpindi\, PK.\nThe Moon is 43° up in the W · dusk.\nTimes f
  or the Moon's mean limb\, ±2 s.\nMap\, timings and the view at the Moon's
-  edge: https://occult.alokm.com/alcyone-2028-03-30?lat=33.5973&lon=73.0479
-URL:https://occult.alokm.com/alcyone-2028-03-30?lat=33.5973&lon=73.0479
+  edge: https://occult.alokm.com/alcyone-2028-03-30#lat=33.5973&lon=73.0479
+URL:https://occult.alokm.com/alcyone-2028-03-30#lat=33.5973&lon=73.0479
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1014,9 +946,9 @@ SUMMARY:The Moon occults Antares
 DESCRIPTION:Antares disappears at 03:49:09 and reappears at 05:16:03 PKT\, 
  seen from Rawalpindi\, PK.\nThe Moon is 29° up in the S · dark sky.\nTim
  es for the Moon's mean limb\, ±2 s.\nMap\, timings and the view at the Mo
- on's edge: https://occult.alokm.com/antares-2028-04-12?lat=33.5973&lon=73.
+ on's edge: https://occult.alokm.com/antares-2028-04-12#lat=33.5973&lon=73.
  0479
-URL:https://occult.alokm.com/antares-2028-04-12?lat=33.5973&lon=73.0479
+URL:https://occult.alokm.com/antares-2028-04-12#lat=33.5973&lon=73.0479
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1033,9 +965,9 @@ SUMMARY:The Moon occults Mercury
 DESCRIPTION:Mercury disappears at 08:40:46 and reappears at 09:47:01 PKT\, 
  seen from Rawalpindi\, PK.\nThe Moon is 29° up in the SSE · daylight\, S
  un +19°.\nTimes for the Moon's mean limb\, ±2 s.\nMap\, timings and the 
- view at the Moon's edge: https://occult.alokm.com/mercury-2029-02-11?lat=3
+ view at the Moon's edge: https://occult.alokm.com/mercury-2029-02-11#lat=3
  3.5973&lon=73.0479
-URL:https://occult.alokm.com/mercury-2029-02-11?lat=33.5973&lon=73.0479
+URL:https://occult.alokm.com/mercury-2029-02-11#lat=33.5973&lon=73.0479
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

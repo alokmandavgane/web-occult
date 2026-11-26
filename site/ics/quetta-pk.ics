@@ -10,50 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Asia/Karachi
 BEGIN:VEVENT
-UID:ast-2026-11-12-37-fides-411008-quetta-pk@occult.alokm.com
-DTSTAMP:20260916T023050Z
-DTSTART:20261112T142030Z
-DTEND:20261112T143030Z
-SUMMARY:(37) Fides hides a mag 10.6 star · 80% chance
-DESCRIPTION:(37) Fides hides a magnitude 10.6 star\, seen from Quetta\, PK.
- \nYou're inside the path\, 43 km from the centre line. The star vanishes f
- or up to 2.7 s.\nChance of an occultation here: 80%\, allowing for the pat
- h's 1σ of 23 km.\nClosest approach 19:25:30 PKT\, give or take 1 s. The s
- tar is 21° up in the SW · dark sky.\nIt fades 2.4 magnitudes for up to 3
- .5 s on the centre line\, and the path is 108 km wide\, give or take 23 km
- .\nThe map\, the finder chart and the path as KML: https://occult.alokm.co
- m/asteroid?e=2026-11-12-37-fides-411008
-URL:https://occult.alokm.com/asteroid?e=2026-11-12-37-fides-411008
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:(37) Fides hides a mag 10.6 star · 80% chance
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:ast-2026-11-17-182-elsa-362560-quetta-pk@occult.alokm.com
-DTSTAMP:20260916T023050Z
-DTSTART:20261117T130755Z
-DTEND:20261117T131755Z
-SUMMARY:(182) Elsa hides a mag 12.7 star · 52% chance
-DESCRIPTION:(182) Elsa hides a magnitude 12.7 star\, seen from Quetta\, PK.
- \nYou're inside the path\, 24 km from the centre line. The star vanishes f
- or up to 0.6 s.\nChance of an occultation here: 52%\, allowing for the pat
- h's 1σ of 19 km.\nClosest approach 18:12:55 PKT\, give or take 1 s. The s
- tar is 36° up in the SSW · dusk.\nIt fades 1.7 magnitudes for up to 1.4 
- s on the centre line\, and the path is 40 km wide\, give or take 19 km.\nT
- he map\, the finder chart and the path as KML: https://occult.alokm.com/as
- teroid?e=2026-11-17-182-elsa-362560
-URL:https://occult.alokm.com/asteroid?e=2026-11-17-182-elsa-362560
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:(182) Elsa hides a mag 12.7 star · 52% chance
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:star-516ae21d2071-quetta-pk@occult.alokm.com
 DTSTAMP:20261101T000000Z
 DTSTART:20261128T201035Z
@@ -950,8 +906,8 @@ SUMMARY:The Moon occults Mars
 DESCRIPTION:Mars disappears at 18:21:48 and reappears at 18:47:38 PKT\, see
  n from Quetta\, PK.\nThe Moon is 7° up in the WSW · dusk.\nTimes against
   the real lunar limb.\nMap\, timings and the view at the Moon's edge: http
- s://occult.alokm.com/mars-2027-12-29?city=Quetta%2C%20PK
-URL:https://occult.alokm.com/mars-2027-12-29?city=Quetta%2C%20PK
+ s://occult.alokm.com/mars-2027-12-29#city=Quetta%2C%20PK
+URL:https://occult.alokm.com/mars-2027-12-29#city=Quetta%2C%20PK
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -969,8 +925,8 @@ DESCRIPTION:Antares reappears at 04:30:49 PKT\, seen from Quetta\, PK.\nThe
   Moon rises during the occultation: only the reappearance is above the hor
  izon.\nThe Moon is 4° up in the SE · dark sky.\nTimes for the Moon's mea
  n limb\, ±2 s.\nMap\, timings and the view at the Moon's edge: https://oc
- cult.alokm.com/antares-2028-01-22?lat=30.1841&lon=67.0014
-URL:https://occult.alokm.com/antares-2028-01-22?lat=30.1841&lon=67.0014
+ cult.alokm.com/antares-2028-01-22#lat=30.1841&lon=67.0014
+URL:https://occult.alokm.com/antares-2028-01-22#lat=30.1841&lon=67.0014
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -987,8 +943,8 @@ SUMMARY:The Moon occults Alcyone
 DESCRIPTION:Alcyone disappears at 18:56:11 and reappears at 19:58:46 PKT\, 
  seen from Quetta\, PK.\nThe Moon is 48° up in the W · twilight.\nTimes f
  or the Moon's mean limb\, ±2 s.\nMap\, timings and the view at the Moon's
-  edge: https://occult.alokm.com/alcyone-2028-03-30?lat=30.1841&lon=67.0014
-URL:https://occult.alokm.com/alcyone-2028-03-30?lat=30.1841&lon=67.0014
+  edge: https://occult.alokm.com/alcyone-2028-03-30#lat=30.1841&lon=67.0014
+URL:https://occult.alokm.com/alcyone-2028-03-30#lat=30.1841&lon=67.0014
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1005,8 +961,8 @@ SUMMARY:The Moon occults Antares
 DESCRIPTION:Antares disappears at 03:35:49 and reappears at 05:05:30 PKT\, 
  seen from Quetta\, PK.\nThe Moon is 33° up in the S · dark sky.\nTimes f
  or the Moon's mean limb\, ±2 s.\nMap\, timings and the view at the Moon's
-  edge: https://occult.alokm.com/antares-2028-04-12?lat=30.1841&lon=67.0014
-URL:https://occult.alokm.com/antares-2028-04-12?lat=30.1841&lon=67.0014
+  edge: https://occult.alokm.com/antares-2028-04-12#lat=30.1841&lon=67.0014
+URL:https://occult.alokm.com/antares-2028-04-12#lat=30.1841&lon=67.0014
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1023,9 +979,9 @@ SUMMARY:The Moon occults Mercury
 DESCRIPTION:Mercury disappears at 08:26:13 and reappears at 09:26:16 PKT\, 
  seen from Quetta\, PK.\nThe Moon is 27° up in the SE · daylight\, Sun +1
  3°.\nTimes for the Moon's mean limb\, ±2 s.\nMap\, timings and the view 
- at the Moon's edge: https://occult.alokm.com/mercury-2029-02-11?lat=30.184
+ at the Moon's edge: https://occult.alokm.com/mercury-2029-02-11#lat=30.184
  1&lon=67.0014
-URL:https://occult.alokm.com/mercury-2029-02-11?lat=30.1841&lon=67.0014
+URL:https://occult.alokm.com/mercury-2029-02-11#lat=30.1841&lon=67.0014
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

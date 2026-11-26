@@ -10,56 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Asia/Kolkata
 BEGIN:VEVENT
-UID:ast-2026-11-13-261-prymno-607424-jhansi@occult.alokm.com
-DTSTAMP:20260916T023050Z
-DTSTART:20261113T000146Z
-DTEND:20261113T001146Z
-SUMMARY:(261) Prymno hides a mag 9.4 star (just outside the path) · 29% ch
- ance
-DESCRIPTION:(261) Prymno hides a magnitude 9.4 star\, seen from Jhansi.\nTh
- e edge is 15 km to the SSW. A miss is likely\, but an edge timing is very 
- valuable.\nChance of an occultation here: 29%\, allowing for the path's 1
- σ of 47 km.\nClosest approach 05:36:46 IST\, give or take 0 s. The star i
- s 39° up in the ESE · dark sky.\nIt fades 4.9 magnitudes for up to 1.3 s
-  on the centre line\, and the path is 50 km wide\, give or take 47 km.\nTh
- e map\, the finder chart and the path as KML: https://occult.alokm.com/ast
- eroid?e=2026-11-13-261-prymno-607424
-URL:https://occult.alokm.com/asteroid?e=2026-11-13-261-prymno-607424
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:(261) Prymno hides a mag 9.4 star (just outside the path) · 29
- % chance
-TRIGGER:-PT105M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:star-330d88035812-jhansi@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261115T145917Z
-DTEND:20261115T150117Z
-SUMMARY:The Moon hides 4 Cap · mag 5.9
-DESCRIPTION:4 Cap (magnitude 5.9) disappears at 20:29:17 at the dark limb I
- ST\, seen from Jhansi.\nThe Moon is 20° up in the SW · dark sky. Binocul
- ars show it.\nEvery occultation this month\, for anywhere: https://occult.
- alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:star-8e8e22c580c0-jhansi@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261116T161011Z
-DTEND:20261116T161211Z
-SUMMARY:The Moon hides HR 8083 · mag 6.2
-DESCRIPTION:HR 8083 (magnitude 6.2) disappears at 21:40:11 at the dark limb
-  IST\, seen from Jhansi.\nThe Moon is 18° up in the WSW · dark sky. Bino
- culars show it.\nEvery occultation this month\, for anywhere: https://occu
- lt.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:ast-2026-11-20-1574-meyer-317888-jhansi@occult.alokm.com
 DTSTAMP:20260916T023050Z
 DTSTART:20261120T184107Z
@@ -1020,8 +970,8 @@ SUMMARY:The Moon occults Antares
 DESCRIPTION:Antares disappears at 04:00:10 and reappears at 05:05:56 IST\, 
  seen from Jhansi.\nThe Moon is 4° up in the ESE · dark sky.\nTimes again
  st the real lunar limb.\nMap\, timings and the view at the Moon's edge: ht
- tps://occult.alokm.com/antares-2028-01-22?city=Jhansi
-URL:https://occult.alokm.com/antares-2028-01-22?city=Jhansi
+ tps://occult.alokm.com/antares-2028-01-22#city=Jhansi
+URL:https://occult.alokm.com/antares-2028-01-22#city=Jhansi
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1038,8 +988,8 @@ SUMMARY:The Moon occults Alcyone
 DESCRIPTION:Alcyone disappears at 19:46:32 and reappears at 20:40:18 IST\, 
  seen from Jhansi.\nThe Moon is 32° up in the WNW · dark sky.\nTimes agai
  nst the real lunar limb.\nMap\, timings and the view at the Moon's edge: h
- ttps://occult.alokm.com/alcyone-2028-03-30?city=Jhansi
-URL:https://occult.alokm.com/alcyone-2028-03-30?city=Jhansi
+ ttps://occult.alokm.com/alcyone-2028-03-30#city=Jhansi
+URL:https://occult.alokm.com/alcyone-2028-03-30#city=Jhansi
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1056,8 +1006,8 @@ SUMMARY:The Moon occults Antares
 DESCRIPTION:Antares disappears at 04:39:22 and reappears at 05:58:53 IST\, 
  seen from Jhansi.\nThe Moon is 35° up in the SSW · dark sky.\nTimes agai
  nst the real lunar limb.\nMap\, timings and the view at the Moon's edge: h
- ttps://occult.alokm.com/antares-2028-04-12?city=Jhansi
-URL:https://occult.alokm.com/antares-2028-04-12?city=Jhansi
+ ttps://occult.alokm.com/antares-2028-04-12#city=Jhansi
+URL:https://occult.alokm.com/antares-2028-04-12#city=Jhansi
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

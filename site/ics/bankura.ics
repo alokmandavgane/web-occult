@@ -10,56 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Asia/Kolkata
 BEGIN:VEVENT
-UID:star-6608e30408fc-bankura@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261115T145731Z
-DTEND:20261115T145931Z
-SUMMARY:The Moon hides 4 Cap · mag 5.9
-DESCRIPTION:4 Cap (magnitude 5.9) disappears at 20:27:31 at the dark limb I
- ST\, seen from Bankura.\nThe Moon is 15° up in the WSW · dark sky. Binoc
- ulars show it.\nEvery occultation this month\, for anywhere: https://occul
- t.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:star-453554d04d86-bankura@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261116T160640Z
-DTEND:20261116T160840Z
-SUMMARY:The Moon hides HR 8083 · mag 6.2
-DESCRIPTION:HR 8083 (magnitude 6.2) disappears at 21:36:40 at the dark limb
-  IST\, seen from Bankura.\nThe Moon is 13° up in the WSW · dark sky. Bin
- oculars show it.\nEvery occultation this month\, for anywhere: https://occ
- ult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:ast-2026-11-17-1815-beethoven-888704-bankura@occult.alokm.com
-DTSTAMP:20260916T023050Z
-DTSTART:20261117T211133Z
-DTEND:20261117T212133Z
-SUMMARY:(1815) Beethoven hides a mag 12.3 star (just outside the path) · 3
- 0% chance
-DESCRIPTION:(1815) Beethoven hides a magnitude 12.3 star\, seen from Bankur
- a.\nThe edge is 10 km to the N. A miss is likely\, but an edge timing is v
- ery valuable.\nChance of an occultation here: 30%\, allowing for the path'
- s 1σ of 25 km.\nClosest approach 02:46:33 IST\, give or take 3 s. The sta
- r is 66° up in the W · dark sky.\nIt fades 3.0 magnitudes for up to 3.8 
- s on the centre line\, and the path is 31 km wide\, give or take 25 km.\nT
- he map\, the finder chart and the path as KML: https://occult.alokm.com/as
- teroid?e=2026-11-17-1815-beethoven-888704
-URL:https://occult.alokm.com/asteroid?e=2026-11-17-1815-beethoven-888704
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:(1815) Beethoven hides a mag 12.3 star (just outside the path) 
- · 30% chance
-TRIGGER:-PT90M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:ast-2026-11-20-1209-pumma-768640-bankura@occult.alokm.com
 DTSTAMP:20260916T023050Z
 DTSTART:20261120T151524Z
@@ -1184,8 +1134,8 @@ SUMMARY:The Moon occults Antares
 DESCRIPTION:Antares disappears at 04:05:44 and reappears at 05:13:01 IST\, 
  seen from Bankura.\nThe Moon is 13° up in the SE · dark sky.\nTimes agai
  nst the real lunar limb.\nMap\, timings and the view at the Moon's edge: h
- ttps://occult.alokm.com/antares-2028-01-22?city=Bankura
-URL:https://occult.alokm.com/antares-2028-01-22?city=Bankura
+ ttps://occult.alokm.com/antares-2028-01-22#city=Bankura
+URL:https://occult.alokm.com/antares-2028-01-22#city=Bankura
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1202,8 +1152,8 @@ SUMMARY:The Moon occults Alcyone
 DESCRIPTION:Alcyone disappears at 19:53:04 and reappears at 20:45:55 IST\, 
  seen from Bankura.\nThe Moon is 23° up in the WNW · dark sky.\nTimes aga
  inst the real lunar limb.\nMap\, timings and the view at the Moon's edge: 
- https://occult.alokm.com/alcyone-2028-03-30?city=Bankura
-URL:https://occult.alokm.com/alcyone-2028-03-30?city=Bankura
+ https://occult.alokm.com/alcyone-2028-03-30#city=Bankura
+URL:https://occult.alokm.com/alcyone-2028-03-30#city=Bankura
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1220,8 +1170,8 @@ SUMMARY:The Moon occults Antares
 DESCRIPTION:Antares disappears at 05:05:03 and reappears at 06:07:32 IST\, 
  seen from Bankura.\nThe Moon is 30° up in the SW · twilight.\nTimes agai
  nst the real lunar limb.\nMap\, timings and the view at the Moon's edge: h
- ttps://occult.alokm.com/antares-2028-04-12?city=Bankura
-URL:https://occult.alokm.com/antares-2028-04-12?city=Bankura
+ ttps://occult.alokm.com/antares-2028-04-12#city=Bankura
+URL:https://occult.alokm.com/antares-2028-04-12#city=Bankura
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

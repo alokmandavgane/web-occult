@@ -10,32 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Europe/Paris
 BEGIN:VEVENT
-UID:star-282f3e6ec0f7-paris-fr@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261114T181718Z
-DTEND:20261114T181918Z
-SUMMARY:The Moon hides 52 Sgr · mag 4.6
-DESCRIPTION:52 Sgr (magnitude 4.6) disappears at 19:17:18 at the dark limb 
- CET\, seen from Paris\, FR.\nThe Moon is 9° up in the SSW · dark sky. Bi
- noculars show it.\nEvery occultation this month\, for anywhere: https://oc
- cult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:star-7387294582de-paris-fr@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261116T184049Z
-DTEND:20261116T184249Z
-SUMMARY:The Moon hides HR 8122 · mag 6.1
-DESCRIPTION:HR 8122 (magnitude 6.1) disappears at 19:40:49 at the dark limb
-  CET\, seen from Paris\, FR.\nThe Moon is 21° up in the SSW · dark sky. 
- Binoculars show it.\nEvery occultation this month\, for anywhere: https://
- occult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:star-982526a433de-paris-fr@occult.alokm.com
 DTSTAMP:20261201T000000Z
 DTSTART:20261221T222208Z
@@ -476,9 +450,9 @@ SUMMARY:The Moon occults Alcyone
 DESCRIPTION:Alcyone disappears at 14:24:03 and reappears at 14:54:55 CEST\,
   seen from Paris\, FR.\nThe Moon is 50° up in the ESE · daylight\, Sun +
  45°.\nTimes for the Moon's mean limb\, ±2 s.\nMap\, timings and the view
-  at the Moon's edge: https://occult.alokm.com/alcyone-2028-03-30?lat=48.85
+  at the Moon's edge: https://occult.alokm.com/alcyone-2028-03-30#lat=48.85
  34&lon=2.3488
-URL:https://occult.alokm.com/alcyone-2028-03-30?lat=48.8534&lon=2.3488
+URL:https://occult.alokm.com/alcyone-2028-03-30#lat=48.8534&lon=2.3488
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

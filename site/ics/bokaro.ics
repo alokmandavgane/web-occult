@@ -10,98 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Asia/Kolkata
 BEGIN:VEVENT
-UID:ast-2026-11-10-4980-magomaev-478976-bokaro@occult.alokm.com
-DTSTAMP:20260916T023050Z
-DTSTART:20261110T144021Z
-DTEND:20261110T145021Z
-SUMMARY:(4980) Magomaev hides a mag 11.4 star · 49% chance
-DESCRIPTION:(4980) Magomaev hides a magnitude 11.4 star\, seen from Bokaro.
- \nYou're inside the path\, 2 km from the centre line. The star vanishes fo
- r up to 1.5 s.\nChance of an occultation here: 49%\, allowing for the path
- 's 1σ of 13 km.\nClosest approach 20:15:21 IST\, give or take 2 s. The st
- ar is 45° up in the E · dark sky.\nIt fades 4.8 magnitudes for up to 1.6
-  s on the centre line\, and the path is 17 km wide\, give or take 13 km.\n
- The map\, the finder chart and the path as KML: https://occult.alokm.com/a
- steroid?e=2026-11-10-4980-magomaev-478976
-URL:https://occult.alokm.com/asteroid?e=2026-11-10-4980-magomaev-478976
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:(4980) Magomaev hides a mag 11.4 star · 49% chance
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:star-6608e30408fc-bokaro@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261115T145738Z
-DTEND:20261115T145938Z
-SUMMARY:The Moon hides 4 Cap · mag 5.9
-DESCRIPTION:4 Cap (magnitude 5.9) disappears at 20:27:38 at the dark limb I
- ST\, seen from Bokaro.\nThe Moon is 16° up in the WSW · dark sky. Binocu
- lars show it.\nEvery occultation this month\, for anywhere: https://occult
- .alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:star-4895ca35b59a-bokaro@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261116T160702Z
-DTEND:20261116T160902Z
-SUMMARY:The Moon hides HR 8083 · mag 6.2
-DESCRIPTION:HR 8083 (magnitude 6.2) disappears at 21:37:02 at the dark limb
-  IST\, seen from Bokaro.\nThe Moon is 13° up in the WSW · dark sky. Bino
- culars show it.\nEvery occultation this month\, for anywhere: https://occu
- lt.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:ast-2026-11-17-1815-beethoven-888704-bokaro@occult.alokm.com
-DTSTAMP:20260916T023050Z
-DTSTART:20261117T211143Z
-DTEND:20261117T212143Z
-SUMMARY:(1815) Beethoven hides a mag 12.3 star · 40% chance
-DESCRIPTION:(1815) Beethoven hides a magnitude 12.3 star\, seen from Bokaro
- .\nYou're inside the path\, 14 km from the centre line. The star vanishes 
- for up to 1.2 s.\nChance of an occultation here: 40%\, allowing for the pa
- th's 1σ of 25 km.\nClosest approach 02:46:43 IST\, give or take 3 s. The 
- star is 67° up in the W · dark sky.\nIt fades 3.0 magnitudes for up to 3
- .8 s on the centre line\, and the path is 31 km wide\, give or take 25 km.
- \nThe map\, the finder chart and the path as KML: https://occult.alokm.com
- /asteroid?e=2026-11-17-1815-beethoven-888704
-URL:https://occult.alokm.com/asteroid?e=2026-11-17-1815-beethoven-888704
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:(1815) Beethoven hides a mag 12.3 star · 40% chance
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:ast-2026-11-18-799-gudula-360000-bokaro@occult.alokm.com
-DTSTAMP:20260916T023050Z
-DTSTART:20261118T152508Z
-DTEND:20261118T153508Z
-SUMMARY:(799) Gudula hides a mag 8.2 star · 80% chance
-DESCRIPTION:(799) Gudula hides a magnitude 8.2 star\, seen from Bokaro.\nYo
- u're inside the path\, 12 km from the centre line. The star vanishes for u
- p to 6.4 s.\nChance of an occultation here: 80%\, allowing for the path's 
- 1σ of 14 km.\nClosest approach 21:00:08 IST\, give or take 2 s. The star 
- is 50° up in the SW · dark sky.\nIt fades 6.6 magnitudes for up to 6.8 s
-  on the centre line\, and the path is 47 km wide\, give or take 14 km.\nTh
- e map\, the finder chart and the path as KML: https://occult.alokm.com/ast
- eroid?e=2026-11-18-799-gudula-360000
-URL:https://occult.alokm.com/asteroid?e=2026-11-18-799-gudula-360000
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:(799) Gudula hides a mag 8.2 star · 80% chance
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:ast-2026-11-23-586-thekla-085184-bokaro@occult.alokm.com
 DTSTAMP:20260916T023050Z
 DTSTART:20261123T182237Z
@@ -1139,8 +1047,8 @@ SUMMARY:The Moon occults Antares
 DESCRIPTION:Antares disappears at 04:05:07 and reappears at 05:11:59 IST\, 
  seen from Bokaro.\nThe Moon is 12° up in the SE · dark sky.\nTimes again
  st the real lunar limb.\nMap\, timings and the view at the Moon's edge: ht
- tps://occult.alokm.com/antares-2028-01-22?city=Bokaro
-URL:https://occult.alokm.com/antares-2028-01-22?city=Bokaro
+ tps://occult.alokm.com/antares-2028-01-22#city=Bokaro
+URL:https://occult.alokm.com/antares-2028-01-22#city=Bokaro
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1157,8 +1065,8 @@ SUMMARY:The Moon occults Alcyone
 DESCRIPTION:Alcyone disappears at 19:52:08 and reappears at 20:45:32 IST\, 
  seen from Bokaro.\nThe Moon is 24° up in the WNW · dark sky.\nTimes agai
  nst the real lunar limb.\nMap\, timings and the view at the Moon's edge: h
- ttps://occult.alokm.com/alcyone-2028-03-30?city=Bokaro
-URL:https://occult.alokm.com/alcyone-2028-03-30?city=Bokaro
+ ttps://occult.alokm.com/alcyone-2028-03-30#city=Bokaro
+URL:https://occult.alokm.com/alcyone-2028-03-30#city=Bokaro
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1175,8 +1083,8 @@ SUMMARY:The Moon occults Antares
 DESCRIPTION:Antares disappears at 05:01:51 and reappears at 06:07:10 IST\, 
  seen from Bokaro.\nThe Moon is 31° up in the SW · dusk.\nTimes against t
  he real lunar limb.\nMap\, timings and the view at the Moon's edge: https:
- //occult.alokm.com/antares-2028-04-12?city=Bokaro
-URL:https://occult.alokm.com/antares-2028-04-12?city=Bokaro
+ //occult.alokm.com/antares-2028-04-12#city=Bokaro
+URL:https://occult.alokm.com/antares-2028-04-12#city=Bokaro
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

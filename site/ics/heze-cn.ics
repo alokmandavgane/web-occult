@@ -10,19 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Asia/Shanghai
 BEGIN:VEVENT
-UID:star-f62a6f24d1eb-heze-cn@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261116T102726Z
-DTEND:20261116T102926Z
-SUMMARY:The Moon hides 20 Cap · mag 6.3
-DESCRIPTION:20 Cap (magnitude 6.3) disappears at 18:27:26 at the dark limb 
- CST\, seen from Heze\, CN.\nThe Moon is 35° up in the SSW · dark sky. Bi
- noculars show it.\nEvery occultation this month\, for anywhere: https://oc
- cult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:star-b11896752e13-heze-cn@occult.alokm.com
 DTSTAMP:20261101T000000Z
 DTSTART:20261124T094459Z
@@ -359,8 +346,8 @@ DESCRIPTION:Alcyone disappears at 22:18:38 CST\, seen from Heze\, CN.\nThe
  Moon sets during the occultation: only the disappearance is above the hori
  zon.\nThe Moon is 5° up in the WNW · dark sky.\nTimes for the Moon's mea
  n limb\, ±2 s.\nMap\, timings and the view at the Moon's edge: https://oc
- cult.alokm.com/alcyone-2028-03-30?lat=35.2393&lon=115.4736
-URL:https://occult.alokm.com/alcyone-2028-03-30?lat=35.2393&lon=115.4736
+ cult.alokm.com/alcyone-2028-03-30#lat=35.2393&lon=115.4736
+URL:https://occult.alokm.com/alcyone-2028-03-30#lat=35.2393&lon=115.4736
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

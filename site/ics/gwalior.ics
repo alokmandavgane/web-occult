@@ -10,54 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Asia/Kolkata
 BEGIN:VEVENT
-UID:ast-2026-11-13-16194-roderick-432064-gwalior@occult.alokm.com
-DTSTAMP:20260916T023050Z
-DTSTART:20261113T140117Z
-DTEND:20261113T141117Z
-SUMMARY:(16194) Roderick hides a mag 11.9 star · 40% chance
-DESCRIPTION:(16194) Roderick hides a magnitude 11.9 star\, seen from Gwalio
- r.\nYou're inside the path\, 2 km from the centre line. The star vanishes 
- for up to 1.3 s.\nChance of an occultation here: 40%\, allowing for the pa
- th's 1σ of 18 km.\nClosest approach 19:36:17 IST\, give or take 1 s. The 
- star is 26° up in the ESE · dark sky.\nIt fades 6.1 magnitudes for up to
-  1.3 s on the centre line\, and the path is 19 km wide\, give or take 18 k
- m.\nThe map\, the finder chart and the path as KML: https://occult.alokm.c
- om/asteroid?e=2026-11-13-16194-roderick-432064
-URL:https://occult.alokm.com/asteroid?e=2026-11-13-16194-roderick-432064
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:(16194) Roderick hides a mag 11.9 star · 40% chance
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:star-2406bac40ee1-gwalior@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261115T150044Z
-DTEND:20261115T150244Z
-SUMMARY:The Moon hides 4 Cap · mag 5.9
-DESCRIPTION:4 Cap (magnitude 5.9) disappears at 20:30:44 at the dark limb I
- ST\, seen from Gwalior.\nThe Moon is 19° up in the SW · dark sky. Binocu
- lars show it.\nEvery occultation this month\, for anywhere: https://occult
- .alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:star-42d1993aeef2-gwalior@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261116T161152Z
-DTEND:20261116T161352Z
-SUMMARY:The Moon hides HR 8083 · mag 6.2
-DESCRIPTION:HR 8083 (magnitude 6.2) disappears at 21:41:52 at the dark limb
-  IST\, seen from Gwalior.\nThe Moon is 17° up in the WSW · dark sky. Bin
- oculars show it.\nEvery occultation this month\, for anywhere: https://occ
- ult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:star-6abcfd7c4d1f-gwalior@occult.alokm.com
 DTSTAMP:20261101T000000Z
 DTSTART:20261127T162511Z
@@ -871,8 +823,8 @@ SUMMARY:The Moon occults Antares
 DESCRIPTION:Antares disappears at 04:00:37 and reappears at 05:05:31 IST\, 
  seen from Gwalior.\nThe Moon is 4° up in the ESE · dark sky.\nTimes agai
  nst the real lunar limb.\nMap\, timings and the view at the Moon's edge: h
- ttps://occult.alokm.com/antares-2028-01-22?city=Gwalior
-URL:https://occult.alokm.com/antares-2028-01-22?city=Gwalior
+ ttps://occult.alokm.com/antares-2028-01-22#city=Gwalior
+URL:https://occult.alokm.com/antares-2028-01-22#city=Gwalior
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -889,8 +841,8 @@ SUMMARY:The Moon occults Alcyone
 DESCRIPTION:Alcyone disappears at 19:44:34 and reappears at 20:40:17 IST\, 
  seen from Gwalior.\nThe Moon is 33° up in the WNW · dark sky.\nTimes aga
  inst the real lunar limb.\nMap\, timings and the view at the Moon's edge: 
- https://occult.alokm.com/alcyone-2028-03-30?city=Gwalior
-URL:https://occult.alokm.com/alcyone-2028-03-30?city=Gwalior
+ https://occult.alokm.com/alcyone-2028-03-30#city=Gwalior
+URL:https://occult.alokm.com/alcyone-2028-03-30#city=Gwalior
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -907,8 +859,8 @@ SUMMARY:The Moon occults Antares
 DESCRIPTION:Antares disappears at 04:37:28 and reappears at 05:58:18 IST\, 
  seen from Gwalior.\nThe Moon is 34° up in the SSW · dark sky.\nTimes aga
  inst the real lunar limb.\nMap\, timings and the view at the Moon's edge: 
- https://occult.alokm.com/antares-2028-04-12?city=Gwalior
-URL:https://occult.alokm.com/antares-2028-04-12?city=Gwalior
+ https://occult.alokm.com/antares-2028-04-12#city=Gwalior
+URL:https://occult.alokm.com/antares-2028-04-12#city=Gwalior
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

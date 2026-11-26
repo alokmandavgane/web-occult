@@ -10,76 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Asia/Kolkata
 BEGIN:VEVENT
-UID:ast-2026-11-06-1014-semphyra-949824-roorkee@occult.alokm.com
-DTSTAMP:20260916T023050Z
-DTSTART:20261106T172732Z
-DTEND:20261106T173732Z
-SUMMARY:(1014) Semphyra hides a mag 12.6 star · 47% chance
-DESCRIPTION:(1014) Semphyra hides a magnitude 12.6 star\, seen from Roorkee
- .\nYou're inside the path\, 8 km from the centre line. The star vanishes f
- or up to 1.3 s.\nChance of an occultation here: 47%\, allowing for the pat
- h's 1σ of 11 km.\nClosest approach 23:02:32 IST\, give or take 2 s. The s
- tar is 49° up in the E · dark sky.\nIt fades 3.0 magnitudes for up to 2.
- 7 s on the centre line\, and the path is 17 km wide\, give or take 11 km.\
- nThe map\, the finder chart and the path as KML: https://occult.alokm.com/
- asteroid?e=2026-11-06-1014-semphyra-949824
-URL:https://occult.alokm.com/asteroid?e=2026-11-06-1014-semphyra-949824
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:(1014) Semphyra hides a mag 12.6 star · 47% chance
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:ast-2026-11-12-6057-robbia-589824-roorkee@occult.alokm.com
-DTSTAMP:20260916T023050Z
-DTSTART:20261112T185747Z
-DTEND:20261112T190747Z
-SUMMARY:(6057) Robbia hides a mag 12.6 star · 59% chance
-DESCRIPTION:(6057) Robbia hides a magnitude 12.6 star\, seen from Roorkee.\
- nYou're inside the path\, 9 km from the centre line. The star vanishes for
-  up to 2.0 s.\nChance of an occultation here: 59%\, allowing for the path'
- s 1σ of 16 km.\nClosest approach 00:32:47 IST\, give or take 1 s. The sta
- r is 55° up in the SSE · dark sky.\nIt fades 4.3 magnitudes for up to 2.
- 4 s on the centre line\, and the path is 29 km wide\, give or take 16 km.\
- nThe map\, the finder chart and the path as KML: https://occult.alokm.com/
- asteroid?e=2026-11-12-6057-robbia-589824
-URL:https://occult.alokm.com/asteroid?e=2026-11-12-6057-robbia-589824
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:(6057) Robbia hides a mag 12.6 star · 59% chance
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:star-5051db3589a2-roorkee@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261115T150934Z
-DTEND:20261115T151134Z
-SUMMARY:The Moon hides 4 Cap · mag 5.9
-DESCRIPTION:4 Cap (magnitude 5.9) disappears at 20:39:34 at the dark limb I
- ST\, seen from Roorkee.\nThe Moon is 16° up in the SW · dark sky. Binocu
- lars show it.\nEvery occultation this month\, for anywhere: https://occult
- .alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:star-de62246d4710-roorkee@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261116T162242Z
-DTEND:20261116T162442Z
-SUMMARY:The Moon hides HR 8083 · mag 6.2
-DESCRIPTION:HR 8083 (magnitude 6.2) disappears at 21:52:42 at the dark limb
-  IST\, seen from Roorkee.\nThe Moon is 14° up in the WSW · dark sky. Bin
- oculars show it.\nEvery occultation this month\, for anywhere: https://occ
- ult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:ast-2026-11-22-529-preziosa-127424-roorkee@occult.alokm.com
 DTSTAMP:20260916T023050Z
 DTSTART:20261122T134311Z
@@ -964,8 +894,8 @@ SUMMARY:The Moon occults Antares
 DESCRIPTION:Antares disappears at 04:04:40 and reappears at 05:03:55 IST\, 
  seen from Roorkee.\nThe Moon is 2° up in the ESE · dark sky.\nTimes agai
  nst the real lunar limb.\nMap\, timings and the view at the Moon's edge: h
- ttps://occult.alokm.com/antares-2028-01-22?city=Roorkee
-URL:https://occult.alokm.com/antares-2028-01-22?city=Roorkee
+ ttps://occult.alokm.com/antares-2028-01-22#city=Roorkee
+URL:https://occult.alokm.com/antares-2028-01-22#city=Roorkee
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -982,8 +912,8 @@ SUMMARY:The Moon occults Alcyone
 DESCRIPTION:Alcyone disappears at 19:36:55 and reappears at 20:40:15 IST\, 
  seen from Roorkee.\nThe Moon is 36° up in the W · dark sky.\nTimes again
  st the real lunar limb.\nMap\, timings and the view at the Moon's edge: ht
- tps://occult.alokm.com/alcyone-2028-03-30?city=Roorkee
-URL:https://occult.alokm.com/alcyone-2028-03-30?city=Roorkee
+ tps://occult.alokm.com/alcyone-2028-03-30#city=Roorkee
+URL:https://occult.alokm.com/alcyone-2028-03-30#city=Roorkee
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1000,8 +930,8 @@ SUMMARY:The Moon occults Antares
 DESCRIPTION:Antares disappears at 04:33:07 and reappears at 05:56:57 IST\, 
  seen from Roorkee.\nThe Moon is 31° up in the SSW · dark sky.\nTimes aga
  inst the real lunar limb.\nMap\, timings and the view at the Moon's edge: 
- https://occult.alokm.com/antares-2028-04-12?city=Roorkee
-URL:https://occult.alokm.com/antares-2028-04-12?city=Roorkee
+ https://occult.alokm.com/antares-2028-04-12#city=Roorkee
+URL:https://occult.alokm.com/antares-2028-04-12#city=Roorkee
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1018,8 +948,8 @@ SUMMARY:The Moon occults Mercury
 DESCRIPTION:Mercury disappears at 09:32:21 and reappears at 10:05:56 IST\, 
  seen from Roorkee.\nThe Moon is 37° up in the SSE · daylight\, Sun +28°
  .\nTimes against the real lunar limb.\nMap\, timings and the view at the M
- oon's edge: https://occult.alokm.com/mercury-2029-02-11?city=Roorkee
-URL:https://occult.alokm.com/mercury-2029-02-11?city=Roorkee
+ oon's edge: https://occult.alokm.com/mercury-2029-02-11#city=Roorkee
+URL:https://occult.alokm.com/mercury-2029-02-11#city=Roorkee
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
