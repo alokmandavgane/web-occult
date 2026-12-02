@@ -10,32 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Asia/Shanghai
 BEGIN:VEVENT
-UID:star-f5f9a14212df-fushun-cn@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261124T092540Z
-DTEND:20261124T092740Z
-SUMMARY:The Moon hides Electra (17 Tau) · mag 3.7
-DESCRIPTION:Electra (17 Tau) (magnitude 3.7) disappears at 17:25:40 at the 
- dark limb CST\, seen from Fushun\, CN.\nThe Moon is 18° up in the ENE · 
- dark sky. Binoculars show it.\nEvery occultation this month\, for anywhere
- : https://occult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:star-3fa977877198-fushun-cn@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261124T095329Z
-DTEND:20261124T095529Z
-SUMMARY:The Moon hides Maia (20 Tau) · mag 3.9
-DESCRIPTION:Maia (20 Tau) (magnitude 3.9) disappears at 17:53:29 at the dar
- k limb CST\, seen from Fushun\, CN.\nThe Moon is 22° up in the ENE · dar
- k sky. Binoculars show it.\nEvery occultation this month\, for anywhere: h
- ttps://occult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:star-867b132eb9be-fushun-cn@occult.alokm.com
 DTSTAMP:20261201T000000Z
 DTSTART:20261216T104738Z
@@ -321,6 +295,60 @@ DESCRIPTION:48 Gem (magnitude 5.8) reappears at 04:41:36 at the dark limb C
  inoculars show it.\nEvery occultation this month\, for anywhere: https://o
  ccult.alokm.com/moon-stars-2027-10
 URL:https://occult.alokm.com/moon-stars-2027-10
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-dbdff5a9f1d4-fushun-cn@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271114T193006Z
+DTEND:20271114T193206Z
+SUMMARY:The Moon hides Electra (17 Tau) · mag 3.7
+DESCRIPTION:Electra (17 Tau) (magnitude 3.7) reappears at 03:30:06 at the d
+ ark limb CST\, seen from Fushun\, CN.\nThe Moon is 43° up in the W · dar
+ k sky. Binoculars show it.\nEvery occultation this month\, for anywhere: h
+ ttps://occult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-3e267a3a3fa3-fushun-cn@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271114T194753Z
+DTEND:20271114T203954Z
+SUMMARY:The Moon hides Alcyone (η Tau) · mag 2.8
+DESCRIPTION:Alcyone (η Tau) (magnitude 2.8) disappears at 03:47:53 at the 
+ bright limb and reappears at 04:39:54 at the dark limb CST\, seen from Fus
+ hun\, CN.\nThe Moon is 40° up in the W · dark sky. Binoculars show it.\n
+ Every occultation this month\, for anywhere: https://occult.alokm.com/moon
+ -stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-878947f2cdf3-fushun-cn@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271114T195918Z
+DTEND:20271114T200118Z
+SUMMARY:The Moon hides Maia (20 Tau) · mag 3.9
+DESCRIPTION:Maia (20 Tau) (magnitude 3.9) reappears at 03:59:18 at the dark
+  limb CST\, seen from Fushun\, CN.\nThe Moon is 38° up in the W · dark s
+ ky. Binoculars show it.\nEvery occultation this month\, for anywhere: http
+ s://occult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-d3228f3d9d1a-fushun-cn@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271114T204601Z
+DTEND:20271114T211324Z
+SUMMARY:The Moon hides Atlas (27 Tau) · mag 3.6
+DESCRIPTION:Atlas (27 Tau) (magnitude 3.6) disappears at 04:46:01 at the da
+ rk limb and reappears at 05:13:24 at the dark limb CST\, seen from Fushun\
+ , CN.\nThe Moon is 29° up in the W · dark sky. Binoculars show it.\nEver
+ y occultation this month\, for anywhere: https://occult.alokm.com/moon-sta
+ rs-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

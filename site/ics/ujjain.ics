@@ -10,52 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Asia/Kolkata
 BEGIN:VEVENT
-UID:ast-2026-11-21-1409-isko-322560-ujjain@occult.alokm.com
-DTSTAMP:20260916T023050Z
-DTSTART:20261121T133649Z
-DTEND:20261121T134649Z
-SUMMARY:(1409) Isko hides a mag 12.4 star (just outside the path) · 41% ch
- ance
-DESCRIPTION:(1409) Isko hides a magnitude 12.4 star\, seen from Ujjain.\nTh
- e edge is 3 km to the SSE. A miss is likely\, but an edge timing is very v
- aluable.\nChance of an occultation here: 41%\, allowing for the path's 1σ
-  of 23 km.\nClosest approach 19:11:49 IST\, give or take 1 s. The star is 
- 26° up in the SW · dark sky.\nIt fades 4.2 magnitudes for up to 1.0 s on
-  the centre line\, and the path is 36 km wide\, give or take 23 km.\nThe m
- ap\, the finder chart and the path as KML: https://occult.alokm.com/astero
- id?e=2026-11-21-1409-isko-322560
-URL:https://occult.alokm.com/asteroid?e=2026-11-21-1409-isko-322560
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:(1409) Isko hides a mag 12.4 star (just outside the path) · 41
- % chance
-TRIGGER:-PT90M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:ast-2026-11-24-8188-okegaya-677440-ujjain@occult.alokm.com
-DTSTAMP:20260916T023050Z
-DTSTART:20261124T224047Z
-DTEND:20261124T225047Z
-SUMMARY:(8188) Okegaya hides a mag 11.1 star · 46% chance
-DESCRIPTION:(8188) Okegaya hides a magnitude 11.1 star\, seen from Ujjain.\
- nYou're inside the path\, 2 km from the centre line. The star vanishes for
-  up to 3.3 s.\nChance of an occultation here: 46%\, allowing for the path'
- s 1σ of 17 km.\nClosest approach 04:15:47 IST\, give or take 4 s. The sta
- r is 80° up in the ESE · dark sky.\nIt fades 6.5 magnitudes for up to 3.
- 2 s on the centre line\, and the path is 20 km wide\, give or take 17 km.\
- nThe map\, the finder chart and the path as KML: https://occult.alokm.com/
- asteroid?e=2026-11-24-8188-okegaya-677440
-URL:https://occult.alokm.com/asteroid?e=2026-11-24-8188-okegaya-677440
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:(8188) Okegaya hides a mag 11.1 star · 46% chance
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:star-04e2fc8b954f-ujjain@occult.alokm.com
 DTSTAMP:20261101T000000Z
 DTSTART:20261127T162833Z
@@ -946,6 +900,84 @@ DESCRIPTION:π2 Cnc (magnitude 5.4) reappears at 04:47:51 at the dark limb
  ars show it.\nEvery occultation this month\, for anywhere: https://occult.
  alokm.com/moon-stars-2027-10
 URL:https://occult.alokm.com/moon-stars-2027-10
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-f9ba6b6967f2-ujjain@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271102T131531Z
+DTEND:20271102T131731Z
+SUMMARY:The Moon hides HR 6621 · mag 6.3
+DESCRIPTION:HR 6621 (magnitude 6.3) disappears at 18:45:31 at the dark limb
+  IST\, seen from Ujjain.\nThe Moon is 21° up in the SW · dark sky. Binoc
+ ulars show it.\nEvery occultation this month\, for anywhere: https://occul
+ t.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-0d3d5bf6af1a-ujjain@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271106T154625Z
+DTEND:20271106T154825Z
+SUMMARY:The Moon hides 29 Cap · mag 5.3
+DESCRIPTION:29 Cap (magnitude 5.3) disappears at 21:16:25 at the dark limb 
+ IST\, seen from Ujjain.\nThe Moon is 36° up in the SW · dark sky. Binocu
+ lars show it.\nEvery occultation this month\, for anywhere: https://occult
+ .alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-77566e263528-ujjain@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271114T181725Z
+DTEND:20271114T181925Z
+SUMMARY:The Moon hides Taygeta (19 Tau) · mag 4.3
+DESCRIPTION:Taygeta (19 Tau) (magnitude 4.3) reappears at 23:47:25 at the d
+ ark limb IST\, seen from Ujjain.\nThe Moon is 78° up in the E · dark sky
+ . Binoculars show it.\nEvery occultation this month\, for anywhere: https:
+ //occult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-e48e6a97ed5f-ujjain@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271114T182847Z
+DTEND:20271114T183047Z
+SUMMARY:The Moon hides Maia (20 Tau) · mag 3.9
+DESCRIPTION:Maia (20 Tau) (magnitude 3.9) reappears at 23:58:47 at the dark
+  limb IST\, seen from Ujjain.\nThe Moon is 80° up in the E · dark sky. B
+ inoculars show it.\nEvery occultation this month\, for anywhere: https://o
+ ccult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-54918bb4cfe4-ujjain@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271117T230748Z
+DTEND:20271117T230948Z
+SUMMARY:The Moon hides ω Gem · mag 5.2
+DESCRIPTION:ω Gem (magnitude 5.2) reappears at 04:37:48 at the dark limb I
+ ST\, seen from Ujjain.\nThe Moon is 78° up in the W · dark sky. Binocula
+ rs show it.\nEvery occultation this month\, for anywhere: https://occult.a
+ lokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-d41fb3ee779e-ujjain@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271121T205030Z
+DTEND:20271121T205230Z
+SUMMARY:The Moon hides 35 Sex · mag 6.1
+DESCRIPTION:35 Sex (magnitude 6.1) reappears at 02:20:30 at the dark limb I
+ ST\, seen from Ujjain.\nThe Moon is 18° up in the E · dark sky. Binocula
+ rs show it.\nEvery occultation this month\, for anywhere: https://occult.a
+ lokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

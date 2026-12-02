@@ -10,33 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Asia/Shanghai
 BEGIN:VEVENT
-UID:star-a18ce7c9058f-yantai-cn@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261124T092044Z
-DTEND:20261124T100923Z
-SUMMARY:The Moon hides Electra (17 Tau) · mag 3.7
-DESCRIPTION:Electra (17 Tau) (magnitude 3.7) disappears at 17:20:44 at the 
- dark limb and reappears at 18:09:23 at the dark limb CST\, seen from Yanta
- i\, CN.\nThe Moon is 13° up in the ENE · dusk. Binoculars show it.\nEver
- y occultation this month\, for anywhere: https://occult.alokm.com/moon-sta
- rs-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:star-0b0361b04210-yantai-cn@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261124T094641Z
-DTEND:20261124T094841Z
-SUMMARY:The Moon hides Maia (20 Tau) · mag 3.9
-DESCRIPTION:Maia (20 Tau) (magnitude 3.9) disappears at 17:46:41 at the dar
- k limb CST\, seen from Yantai\, CN.\nThe Moon is 18° up in the ENE · dar
- k sky. Binoculars show it.\nEvery occultation this month\, for anywhere: h
- ttps://occult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:star-fc6ce1e42588-yantai-cn@occult.alokm.com
 DTSTAMP:20261101T000000Z
 DTSTART:20261127T171128Z
@@ -323,6 +296,85 @@ DESCRIPTION:48 Gem (magnitude 5.8) reappears at 04:47:31 at the dark limb C
  inoculars show it.\nEvery occultation this month\, for anywhere: https://o
  ccult.alokm.com/moon-stars-2027-10
 URL:https://occult.alokm.com/moon-stars-2027-10
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-a5a8e9ab37a5-yantai-cn@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271101T015528Z
+DTEND:20271101T015728Z
+SUMMARY:The Moon hides Antares (α Sco) · mag 1.0
+DESCRIPTION:Antares (α Sco) (magnitude 1.0) reappears at 09:55:28 at the b
+ right limb CST\, seen from Yantai\, CN.\nThe Moon is 6° up in the SE · d
+ aylight\, Sun +33°. Binoculars show it.\nEvery occultation this month\, f
+ or anywhere: https://occult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-c1782ce8bab8-yantai-cn@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271114T192447Z
+DTEND:20271114T192647Z
+SUMMARY:The Moon hides Electra (17 Tau) · mag 3.7
+DESCRIPTION:Electra (17 Tau) (magnitude 3.7) reappears at 03:24:47 at the d
+ ark limb CST\, seen from Yantai\, CN.\nThe Moon is 46° up in the W · dar
+ k sky. Binoculars show it.\nEvery occultation this month\, for anywhere: h
+ ttps://occult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-f0cc0567ff31-yantai-cn@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271114T194133Z
+DTEND:20271114T194333Z
+SUMMARY:The Moon hides Taygeta (19 Tau) · mag 4.3
+DESCRIPTION:Taygeta (19 Tau) (magnitude 4.3) reappears at 03:41:33 at the d
+ ark limb CST\, seen from Yantai\, CN.\nThe Moon is 43° up in the W · dar
+ k sky. Binoculars show it.\nEvery occultation this month\, for anywhere: h
+ ttps://occult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-9fbaa759808f-yantai-cn@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271114T200222Z
+DTEND:20271114T203208Z
+SUMMARY:The Moon hides Alcyone (η Tau) · mag 2.8
+DESCRIPTION:Alcyone (η Tau) (magnitude 2.8) disappears at 04:02:22 at the 
+ dark limb and reappears at 04:32:08 at the dark limb CST\, seen from Yanta
+ i\, CN.\nThe Moon is 39° up in the W · dark sky. Binoculars show it.\nEv
+ ery occultation this month\, for anywhere: https://occult.alokm.com/moon-s
+ tars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-dfa9d88c9376-yantai-cn@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271114T200510Z
+DTEND:20271114T200710Z
+SUMMARY:The Moon hides Maia (20 Tau) · mag 3.9
+DESCRIPTION:Maia (20 Tau) (magnitude 3.9) reappears at 04:05:10 at the dark
+  limb CST\, seen from Yantai\, CN.\nThe Moon is 38° up in the W · dark s
+ ky. Binoculars show it.\nEvery occultation this month\, for anywhere: http
+ s://occult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-406fd5302017-yantai-cn@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271121T212234Z
+DTEND:20271121T212434Z
+SUMMARY:The Moon hides 35 Sex · mag 6.1
+DESCRIPTION:35 Sex (magnitude 6.1) reappears at 05:22:34 at the dark limb C
+ ST\, seen from Yantai\, CN.\nThe Moon is 53° up in the SSE · dark sky. B
+ inoculars show it.\nEvery occultation this month\, for anywhere: https://o
+ ccult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

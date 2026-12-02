@@ -10,52 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Asia/Kolkata
 BEGIN:VEVENT
-UID:ast-2026-11-21-1409-isko-322560-indore@occult.alokm.com
-DTSTAMP:20260916T023050Z
-DTSTART:20261121T133650Z
-DTEND:20261121T134650Z
-SUMMARY:(1409) Isko hides a mag 12.4 star (just outside the path) · 37% ch
- ance
-DESCRIPTION:(1409) Isko hides a magnitude 12.4 star\, seen from Indore.\nTh
- e edge is 7 km to the NNW. A miss is likely\, but an edge timing is very v
- aluable.\nChance of an occultation here: 37%\, allowing for the path's 1σ
-  of 23 km.\nClosest approach 19:11:50 IST\, give or take 1 s. The star is 
- 27° up in the SW · dark sky.\nIt fades 4.2 magnitudes for up to 1.0 s on
-  the centre line\, and the path is 36 km wide\, give or take 23 km.\nThe m
- ap\, the finder chart and the path as KML: https://occult.alokm.com/astero
- id?e=2026-11-21-1409-isko-322560
-URL:https://occult.alokm.com/asteroid?e=2026-11-21-1409-isko-322560
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:(1409) Isko hides a mag 12.4 star (just outside the path) · 37
- % chance
-TRIGGER:-PT90M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:ast-2026-11-23-762-pulcova-301888-indore@occult.alokm.com
-DTSTAMP:20260916T023050Z
-DTSTART:20261123T164608Z
-DTEND:20261123T165608Z
-SUMMARY:(762) Pulcova hides a mag 12.1 star · 92% chance
-DESCRIPTION:(762) Pulcova hides a magnitude 12.1 star\, seen from Indore.\n
- You're inside the path\, 52 km from the centre line. The star vanishes for
-  up to 7.9 s.\nChance of an occultation here: 92%\, allowing for the path'
- s 1σ of 15 km.\nClosest approach 22:21:08 IST\, give or take 1 s. The sta
- r is 72° up in the NE · dark sky.\nIt fades 1.2 magnitudes for up to 11.
- 4 s on the centre line\, and the path is 147 km wide\, give or take 15 km.
- \nThe map\, the finder chart and the path as KML: https://occult.alokm.com
- /asteroid?e=2026-11-23-762-pulcova-301888
-URL:https://occult.alokm.com/asteroid?e=2026-11-23-762-pulcova-301888
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:(762) Pulcova hides a mag 12.1 star · 92% chance
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:star-df95125d8c5f-indore@occult.alokm.com
 DTSTAMP:20261101T000000Z
 DTSTART:20261127T162922Z
@@ -722,6 +676,84 @@ DESCRIPTION:π2 Cnc (magnitude 5.4) reappears at 04:47:04 at the dark limb
  ars show it.\nEvery occultation this month\, for anywhere: https://occult.
  alokm.com/moon-stars-2027-10
 URL:https://occult.alokm.com/moon-stars-2027-10
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-f9ba6b6967f2-indore@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271102T131528Z
+DTEND:20271102T131728Z
+SUMMARY:The Moon hides HR 6621 · mag 6.3
+DESCRIPTION:HR 6621 (magnitude 6.3) disappears at 18:45:28 at the dark limb
+  IST\, seen from Indore.\nThe Moon is 21° up in the SW · dark sky. Binoc
+ ulars show it.\nEvery occultation this month\, for anywhere: https://occul
+ t.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-0d3d5bf6af1a-indore@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271106T154624Z
+DTEND:20271106T154824Z
+SUMMARY:The Moon hides 29 Cap · mag 5.3
+DESCRIPTION:29 Cap (magnitude 5.3) disappears at 21:16:24 at the dark limb 
+ IST\, seen from Indore.\nThe Moon is 36° up in the SW · dark sky. Binocu
+ lars show it.\nEvery occultation this month\, for anywhere: https://occult
+ .alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-77566e263528-indore@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271114T181706Z
+DTEND:20271114T181906Z
+SUMMARY:The Moon hides Taygeta (19 Tau) · mag 4.3
+DESCRIPTION:Taygeta (19 Tau) (magnitude 4.3) reappears at 23:47:06 at the d
+ ark limb IST\, seen from Indore.\nThe Moon is 78° up in the ENE · dark s
+ ky. Binoculars show it.\nEvery occultation this month\, for anywhere: http
+ s://occult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-9f052641024d-indore@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271114T182744Z
+DTEND:20271114T182944Z
+SUMMARY:The Moon hides Maia (20 Tau) · mag 3.9
+DESCRIPTION:Maia (20 Tau) (magnitude 3.9) reappears at 23:57:44 at the dark
+  limb IST\, seen from Indore.\nThe Moon is 80° up in the ENE · dark sky.
+  Binoculars show it.\nEvery occultation this month\, for anywhere: https:/
+ /occult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-54918bb4cfe4-indore@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271117T230711Z
+DTEND:20271117T230911Z
+SUMMARY:The Moon hides ω Gem · mag 5.2
+DESCRIPTION:ω Gem (magnitude 5.2) reappears at 04:37:11 at the dark limb I
+ ST\, seen from Indore.\nThe Moon is 78° up in the W · dark sky. Binocula
+ rs show it.\nEvery occultation this month\, for anywhere: https://occult.a
+ lokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-7bb0994d0c94-indore@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271121T204953Z
+DTEND:20271121T205153Z
+SUMMARY:The Moon hides 35 Sex · mag 6.1
+DESCRIPTION:35 Sex (magnitude 6.1) reappears at 02:19:53 at the dark limb I
+ ST\, seen from Indore.\nThe Moon is 18° up in the E · dark sky. Binocula
+ rs show it.\nEvery occultation this month\, for anywhere: https://occult.a
+ lokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

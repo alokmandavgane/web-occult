@@ -10,33 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Asia/Seoul
 BEGIN:VEVENT
-UID:star-fe7190188c3c-gwangju-kr@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261124T091912Z
-DTEND:20261124T100333Z
-SUMMARY:The Moon hides Electra (17 Tau) · mag 3.7
-DESCRIPTION:Electra (17 Tau) (magnitude 3.7) disappears at 18:19:12 at the 
- dark limb and reappears at 19:03:33 at the dark limb KST\, seen from Gwang
- ju\, KR.\nThe Moon is 17° up in the ENE · dusk. Binoculars show it.\nEve
- ry occultation this month\, for anywhere: https://occult.alokm.com/moon-st
- ars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:star-b5b15148f4c9-gwangju-kr@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261124T094236Z
-DTEND:20261124T094436Z
-SUMMARY:The Moon hides Maia (20 Tau) · mag 3.9
-DESCRIPTION:Maia (20 Tau) (magnitude 3.9) disappears at 18:42:36 at the dar
- k limb KST\, seen from Gwangju\, KR.\nThe Moon is 21° up in the ENE · da
- rk sky. Binoculars show it.\nEvery occultation this month\, for anywhere: 
- https://occult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:star-6ab9b45dde77-gwangju-kr@occult.alokm.com
 DTSTAMP:20261101T000000Z
 DTSTART:20261127T173331Z
@@ -309,6 +282,87 @@ DESCRIPTION:ω Gem (magnitude 5.2) reappears at 00:37:13 at the dark limb K
  Binoculars show it.\nEvery occultation this month\, for anywhere: https://
  occult.alokm.com/moon-stars-2027-10
 URL:https://occult.alokm.com/moon-stars-2027-10
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-bbd53cad7498-gwangju-kr@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271101T011801Z
+DTEND:20271101T015611Z
+SUMMARY:The Moon hides Antares (α Sco) · mag 1.0
+DESCRIPTION:Antares (α Sco) (magnitude 1.0) disappears at 10:18:01 at the 
+ dark limb and reappears at 10:56:11 at the bright limb KST\, seen from Gwa
+ ngju\, KR.\nThe Moon is 5° up in the SE · daylight\, Sun +33°. Binocula
+ rs show it.\nEvery occultation this month\, for anywhere: https://occult.a
+ lokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-defbf781028c-gwangju-kr@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271114T193105Z
+DTEND:20271114T193305Z
+SUMMARY:The Moon hides Electra (17 Tau) · mag 3.7
+DESCRIPTION:Electra (17 Tau) (magnitude 3.7) reappears at 04:31:05 at the d
+ ark limb KST\, seen from Gwangju\, KR.\nThe Moon is 40° up in the W · da
+ rk sky. Binoculars show it.\nEvery occultation this month\, for anywhere: 
+ https://occult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-c27574b0b817-gwangju-kr@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271114T195024Z
+DTEND:20271114T195224Z
+SUMMARY:The Moon hides Taygeta (19 Tau) · mag 4.3
+DESCRIPTION:Taygeta (19 Tau) (magnitude 4.3) reappears at 04:50:24 at the d
+ ark limb KST\, seen from Gwangju\, KR.\nThe Moon is 37° up in the W · da
+ rk sky. Binoculars show it.\nEvery occultation this month\, for anywhere: 
+ https://occult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-ac54cf35bf01-gwangju-kr@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271114T201202Z
+DTEND:20271114T203622Z
+SUMMARY:The Moon hides Alcyone (η Tau) · mag 2.8
+DESCRIPTION:Alcyone (η Tau) (magnitude 2.8) disappears at 05:12:02 at the 
+ dark limb and reappears at 05:36:22 at the dark limb KST\, seen from Gwang
+ ju\, KR.\nThe Moon is 32° up in the W · dark sky. Binoculars show it.\nE
+ very occultation this month\, for anywhere: https://occult.alokm.com/moon-
+ stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-7e007814a059-gwangju-kr@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271114T201212Z
+DTEND:20271114T201412Z
+SUMMARY:The Moon hides Maia (20 Tau) · mag 3.9
+DESCRIPTION:Maia (20 Tau) (magnitude 3.9) reappears at 05:12:12 at the dark
+  limb KST\, seen from Gwangju\, KR.\nThe Moon is 32° up in the W · dark 
+ sky. Binoculars show it.\nEvery occultation this month\, for anywhere: htt
+ ps://occult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-4e38f4822747-gwangju-kr@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271117T133907Z
+DTEND:20271117T140519Z
+SUMMARY:The Moon hides ε Gem · mag 3.2
+DESCRIPTION:ε Gem (magnitude 3.2) disappears at 22:39:07 at the bright lim
+ b and reappears at 23:05:19 at the dark limb KST\, seen from Gwangju\, KR.
+ \nThe Moon is 27° up in the ENE · dark sky. Binoculars show it.\nEvery o
+ ccultation this month\, for anywhere: https://occult.alokm.com/moon-stars-
+ 2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

@@ -10,19 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:America/Santiago
 BEGIN:VEVENT
-UID:star-b29ee4e4ffb3-santiago-cl@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261122T053714Z
-DTEND:20261122T053914Z
-SUMMARY:The Moon hides η Psc · mag 3.8
-DESCRIPTION:η Psc (magnitude 3.8) disappears at 02:37:14 at the dark limb 
- -03\, seen from Santiago\, CL.\nThe Moon is 21° up in the NW · dark sky.
-  Binoculars show it.\nEvery occultation this month\, for anywhere: https:/
- /occult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:star-201fdf8dd3d7-santiago-cl@occult.alokm.com
 DTSTAMP:20261201T000000Z
 DTSTART:20261204T085101Z
@@ -493,6 +480,19 @@ DESCRIPTION:σ Sco (magnitude 2.9) disappears at 21:35:41 at the dark limb
  . Binoculars show it.\nEvery occultation this month\, for anywhere: https:
  //occult.alokm.com/moon-stars-2027-10
 URL:https://occult.alokm.com/moon-stars-2027-10
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-ca333bfe32bd-santiago-cl@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271110T010636Z
+DTEND:20271110T010836Z
+SUMMARY:The Moon hides 19 Psc · mag 5.0
+DESCRIPTION:19 Psc (magnitude 5.0) disappears at 22:06:36 at the dark limb 
+ -03\, seen from Santiago\, CL.\nThe Moon is 53° up in the N · dark sky. 
+ Binoculars show it.\nEvery occultation this month\, for anywhere: https://
+ occult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

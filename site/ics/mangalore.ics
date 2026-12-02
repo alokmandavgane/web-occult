@@ -10,28 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Asia/Kolkata
 BEGIN:VEVENT
-UID:ast-2026-11-19-6-hebe-055232-mangalore@occult.alokm.com
-DTSTAMP:20260916T023050Z
-DTSTART:20261119T211518Z
-DTEND:20261119T212518Z
-SUMMARY:(6) Hebe hides a mag 11.5 star · 93% chance
-DESCRIPTION:(6) Hebe hides a magnitude 11.5 star\, seen from Mangalore.\nYo
- u're inside the path\, 67 km from the centre line. The star vanishes for u
- p to 7.6 s.\nChance of an occultation here: 93%\, allowing for the path's 
- 1σ of 17 km.\nClosest approach 02:50:18 IST\, give or take 1 s. The star 
- is 31° up in the E · dark sky.\nIt fades 0.4 magnitudes for up to 10.8 s
-  on the centre line\, and the path is 185 km wide\, give or take 17 km.\nT
- he map\, the finder chart and the path as KML: https://occult.alokm.com/as
- teroid?e=2026-11-19-6-hebe-055232
-URL:https://occult.alokm.com/asteroid?e=2026-11-19-6-hebe-055232
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:(6) Hebe hides a mag 11.5 star · 93% chance
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:ast-2026-11-26-4562-poleungkuk-390016-mangalore@occult.alokm.com
 DTSTAMP:20260916T023050Z
 DTSTART:20261126T223239Z
@@ -996,6 +974,46 @@ DESCRIPTION:48 Gem (magnitude 5.8) reappears at 00:51:05 at the dark limb I
  oculars show it.\nEvery occultation this month\, for anywhere: https://occ
  ult.alokm.com/moon-stars-2027-10
 URL:https://occult.alokm.com/moon-stars-2027-10
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-0d3d5bf6af1a-mangalore@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271106T154621Z
+DTEND:20271106T154821Z
+SUMMARY:The Moon hides 29 Cap · mag 5.3
+DESCRIPTION:29 Cap (magnitude 5.3) disappears at 21:16:21 at the dark limb 
+ IST\, seen from Mangalore.\nThe Moon is 43° up in the SW · dark sky. Bin
+ oculars show it.\nEvery occultation this month\, for anywhere: https://occ
+ ult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-80a2e6b53a15-mangalore@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271114T172328Z
+DTEND:20271114T174212Z
+SUMMARY:The Moon hides Maia (20 Tau) · mag 3.9
+DESCRIPTION:Maia (20 Tau) (magnitude 3.9) disappears at 22:53:28 at the dar
+ k limb and reappears at 23:12:12 at the dark limb IST\, seen from Mangalor
+ e.\nThe Moon is 62° up in the ENE · dark sky. Binoculars show it.\nEvery
+  occultation this month\, for anywhere: https://occult.alokm.com/moon-star
+ s-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-3e0c5dda84a9-mangalore@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271114T175751Z
+DTEND:20271114T175951Z
+SUMMARY:The Moon hides Taygeta (19 Tau) · mag 4.3
+DESCRIPTION:Taygeta (19 Tau) (magnitude 4.3) reappears at 23:27:51 at the d
+ ark limb IST\, seen from Mangalore.\nThe Moon is 69° up in the NE · dark
+  sky. Binoculars show it.\nEvery occultation this month\, for anywhere: ht
+ tps://occult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

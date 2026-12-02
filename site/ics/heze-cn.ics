@@ -10,19 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Asia/Shanghai
 BEGIN:VEVENT
-UID:star-b11896752e13-heze-cn@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261124T094459Z
-DTEND:20261124T094659Z
-SUMMARY:The Moon hides Maia (20 Tau) · mag 3.9
-DESCRIPTION:Maia (20 Tau) (magnitude 3.9) disappears at 17:44:59 at the dar
- k limb CST\, seen from Heze\, CN.\nThe Moon is 13° up in the ENE · dusk.
-  Binoculars show it.\nEvery occultation this month\, for anywhere: https:/
- /occult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:star-4a771da56f81-heze-cn@occult.alokm.com
 DTSTAMP:20261101T000000Z
 DTSTART:20261127T171311Z
@@ -334,6 +321,59 @@ DESCRIPTION:48 Gem (magnitude 5.8) reappears at 04:38:53 at the dark limb C
  culars show it.\nEvery occultation this month\, for anywhere: https://occu
  lt.alokm.com/moon-stars-2027-10
 URL:https://occult.alokm.com/moon-stars-2027-10
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-04ab142b21b6-heze-cn@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271114T182624Z
+DTEND:20271114T190836Z
+SUMMARY:The Moon hides Electra (17 Tau) · mag 3.7
+DESCRIPTION:Electra (17 Tau) (magnitude 3.7) disappears at 02:26:24 at the 
+ dark limb and reappears at 03:08:36 at the dark limb CST\, seen from Heze\
+ , CN.\nThe Moon is 63° up in the WSW · dark sky. Binoculars show it.\nEv
+ ery occultation this month\, for anywhere: https://occult.alokm.com/moon-s
+ tars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-c9c01a3c412b-heze-cn@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271114T194040Z
+DTEND:20271114T194240Z
+SUMMARY:The Moon hides Taygeta (19 Tau) · mag 4.3
+DESCRIPTION:Taygeta (19 Tau) (magnitude 4.3) reappears at 03:40:40 at the d
+ ark limb CST\, seen from Heze\, CN.\nThe Moon is 48° up in the W · dark 
+ sky. Binoculars show it.\nEvery occultation this month\, for anywhere: htt
+ ps://occult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-24e9973c63b4-heze-cn@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271114T200135Z
+DTEND:20271114T200335Z
+SUMMARY:The Moon hides Maia (20 Tau) · mag 3.9
+DESCRIPTION:Maia (20 Tau) (magnitude 3.9) reappears at 04:01:35 at the dark
+  limb CST\, seen from Heze\, CN.\nThe Moon is 44° up in the W · dark sky
+ . Binoculars show it.\nEvery occultation this month\, for anywhere: https:
+ //occult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-65b26c20690d-heze-cn@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271121T213026Z
+DTEND:20271121T213226Z
+SUMMARY:The Moon hides 35 Sex · mag 6.1
+DESCRIPTION:35 Sex (magnitude 6.1) reappears at 05:30:26 at the dark limb C
+ ST\, seen from Heze\, CN.\nThe Moon is 53° up in the SE · dark sky. Bino
+ culars show it.\nEvery occultation this month\, for anywhere: https://occu
+ lt.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

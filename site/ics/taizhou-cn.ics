@@ -10,32 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Asia/Shanghai
 BEGIN:VEVENT
-UID:star-88812c507749-taizhou-cn@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261124T093944Z
-DTEND:20261124T094144Z
-SUMMARY:The Moon hides Maia (20 Tau) · mag 3.9
-DESCRIPTION:Maia (20 Tau) (magnitude 3.9) disappears at 17:39:44 at the dar
- k limb CST\, seen from Taizhou\, CN.\nThe Moon is 14° up in the ENE · du
- sk. Binoculars show it.\nEvery occultation this month\, for anywhere: http
- s://occult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:star-6468c33fecf0-taizhou-cn@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261124T100047Z
-DTEND:20261124T100247Z
-SUMMARY:The Moon hides Electra (17 Tau) · mag 3.7
-DESCRIPTION:Electra (17 Tau) (magnitude 3.7) reappears at 18:00:47 at the d
- ark limb CST\, seen from Taizhou\, CN.\nThe Moon is 18° up in the ENE · 
- dark sky. Binoculars show it.\nEvery occultation this month\, for anywhere
- : https://occult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:star-2ad0c12288f6-taizhou-cn@occult.alokm.com
 DTSTAMP:20261101T000000Z
 DTSTART:20261127T172920Z
@@ -363,6 +337,73 @@ DESCRIPTION:48 Gem (magnitude 5.8) reappears at 04:50:48 at the dark limb C
  inoculars show it.\nEvery occultation this month\, for anywhere: https://o
  ccult.alokm.com/moon-stars-2027-10
 URL:https://occult.alokm.com/moon-stars-2027-10
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-e77576f91f06-taizhou-cn@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271101T015928Z
+DTEND:20271101T020128Z
+SUMMARY:The Moon hides Antares (α Sco) · mag 1.0
+DESCRIPTION:Antares (α Sco) (magnitude 1.0) reappears at 09:59:28 at the b
+ right limb CST\, seen from Taizhou\, CN.\nThe Moon is 9° up in the SE · 
+ daylight\, Sun +37°. Binoculars show it.\nEvery occultation this month\, 
+ for anywhere: https://occult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-6fc6c5624f83-taizhou-cn@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271114T185230Z
+DTEND:20271114T190319Z
+SUMMARY:The Moon hides Electra (17 Tau) · mag 3.7
+DESCRIPTION:Electra (17 Tau) (magnitude 3.7) disappears at 02:52:30 at the 
+ dark limb and reappears at 03:03:19 at the dark limb CST\, seen from Taizh
+ ou\, CN.\nThe Moon is 54° up in the W · dark sky. Binoculars show it.\nE
+ very occultation this month\, for anywhere: https://occult.alokm.com/moon-
+ stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-ff0c4b12cf6b-taizhou-cn@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271114T194957Z
+DTEND:20271114T195157Z
+SUMMARY:The Moon hides Taygeta (19 Tau) · mag 4.3
+DESCRIPTION:Taygeta (19 Tau) (magnitude 4.3) reappears at 03:49:57 at the d
+ ark limb CST\, seen from Taizhou\, CN.\nThe Moon is 42° up in the W · da
+ rk sky. Binoculars show it.\nEvery occultation this month\, for anywhere: 
+ https://occult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-e7a80ade4acc-taizhou-cn@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271114T200841Z
+DTEND:20271114T201041Z
+SUMMARY:The Moon hides Maia (20 Tau) · mag 3.9
+DESCRIPTION:Maia (20 Tau) (magnitude 3.9) reappears at 04:08:41 at the dark
+  limb CST\, seen from Taizhou\, CN.\nThe Moon is 39° up in the W · dark 
+ sky. Binoculars show it.\nEvery occultation this month\, for anywhere: htt
+ ps://occult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-e786c20f411a-taizhou-cn@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271117T133459Z
+DTEND:20271117T135819Z
+SUMMARY:The Moon hides ε Gem · mag 3.2
+DESCRIPTION:ε Gem (magnitude 3.2) disappears at 21:34:59 at the bright lim
+ b and reappears at 21:58:19 at the dark limb CST\, seen from Taizhou\, CN.
+ \nThe Moon is 20° up in the ENE · dark sky. Binoculars show it.\nEvery o
+ ccultation this month\, for anywhere: https://occult.alokm.com/moon-stars-
+ 2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

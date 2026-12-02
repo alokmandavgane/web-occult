@@ -10,30 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Asia/Kolkata
 BEGIN:VEVENT
-UID:ast-2026-11-21-1409-isko-322560-gangtok@occult.alokm.com
-DTSTAMP:20260916T023050Z
-DTSTART:20261121T133705Z
-DTEND:20261121T134705Z
-SUMMARY:(1409) Isko hides a mag 12.4 star (just outside the path) · 42% ch
- ance
-DESCRIPTION:(1409) Isko hides a magnitude 12.4 star\, seen from Gangtok.\nT
- he edge is 2 km to the SSE. A miss is likely\, but an edge timing is very 
- valuable.\nChance of an occultation here: 42%\, allowing for the path's 1
- σ of 23 km.\nClosest approach 19:12:05 IST\, give or take 1 s. The star i
- s 14° up in the WSW · dark sky.\nIt fades 4.2 magnitudes for up to 1.0 s
-  on the centre line\, and the path is 36 km wide\, give or take 23 km.\nTh
- e map\, the finder chart and the path as KML: https://occult.alokm.com/ast
- eroid?e=2026-11-21-1409-isko-322560
-URL:https://occult.alokm.com/asteroid?e=2026-11-21-1409-isko-322560
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:(1409) Isko hides a mag 12.4 star (just outside the path) · 42
- % chance
-TRIGGER:-PT90M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:star-f2af40b53f19-gangtok@occult.alokm.com
 DTSTAMP:20261101T000000Z
 DTSTART:20261127T164013Z
@@ -896,6 +872,71 @@ DESCRIPTION:48 Gem (magnitude 5.8) reappears at 01:18:24 at the dark limb I
  ars show it.\nEvery occultation this month\, for anywhere: https://occult.
  alokm.com/moon-stars-2027-10
 URL:https://occult.alokm.com/moon-stars-2027-10
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-031e27292009-gangtok@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271102T132439Z
+DTEND:20271102T132639Z
+SUMMARY:The Moon hides HR 6621 · mag 6.3
+DESCRIPTION:HR 6621 (magnitude 6.3) disappears at 18:54:39 at the dark limb
+  IST\, seen from Gangtok.\nThe Moon is 8° up in the SW · dark sky. Binoc
+ ulars show it.\nEvery occultation this month\, for anywhere: https://occul
+ t.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-2778570c821e-gangtok@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271106T160319Z
+DTEND:20271106T160519Z
+SUMMARY:The Moon hides 29 Cap · mag 5.3
+DESCRIPTION:29 Cap (magnitude 5.3) disappears at 21:33:19 at the dark limb 
+ IST\, seen from Gangtok.\nThe Moon is 21° up in the WSW · dark sky. Bino
+ culars show it.\nEvery occultation this month\, for anywhere: https://occu
+ lt.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-cf17330015dd-gangtok@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271114T185239Z
+DTEND:20271114T185439Z
+SUMMARY:The Moon hides Taygeta (19 Tau) · mag 4.3
+DESCRIPTION:Taygeta (19 Tau) (magnitude 4.3) reappears at 00:22:39 at the d
+ ark limb IST\, seen from Gangtok.\nThe Moon is 82° up in the WSW · dark 
+ sky. Binoculars show it.\nEvery occultation this month\, for anywhere: htt
+ ps://occult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-3359d6ecaa90-gangtok@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271114T190509Z
+DTEND:20271114T190709Z
+SUMMARY:The Moon hides Maia (20 Tau) · mag 3.9
+DESCRIPTION:Maia (20 Tau) (magnitude 3.9) reappears at 00:35:09 at the dark
+  limb IST\, seen from Gangtok.\nThe Moon is 79° up in the WSW · dark sky
+ . Binoculars show it.\nEvery occultation this month\, for anywhere: https:
+ //occult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-c31b43357ee6-gangtok@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271121T210629Z
+DTEND:20271121T210829Z
+SUMMARY:The Moon hides 35 Sex · mag 6.1
+DESCRIPTION:35 Sex (magnitude 6.1) reappears at 02:36:29 at the dark limb I
+ ST\, seen from Gangtok.\nThe Moon is 32° up in the ESE · dark sky. Binoc
+ ulars show it.\nEvery occultation this month\, for anywhere: https://occul
+ t.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

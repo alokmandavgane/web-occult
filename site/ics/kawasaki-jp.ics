@@ -10,47 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Asia/Tokyo
 BEGIN:VEVENT
-UID:star-cb3af1ff460c-kawasaki-jp@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261124T092829Z
-DTEND:20261124T095803Z
-SUMMARY:The Moon hides Electra (17 Tau) · mag 3.7
-DESCRIPTION:Electra (17 Tau) (magnitude 3.7) disappears at 18:28:29 at the 
- dark limb and reappears at 18:58:03 at the dark limb JST\, seen from Kawas
- aki\, JP.\nThe Moon is 29° up in the E · dark sky. Binoculars show it.\n
- Every occultation this month\, for anywhere: https://occult.alokm.com/moon
- -stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:star-da4579a5baaf-kawasaki-jp@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261124T093604Z
-DTEND:20261124T093804Z
-SUMMARY:The Moon hides Taygeta (19 Tau) · mag 4.3
-DESCRIPTION:Taygeta (19 Tau) (magnitude 4.3) disappears at 18:36:04 at the 
- dark limb JST\, seen from Kawasaki\, JP.\nThe Moon is 30° up in the E · 
- dark sky. Binoculars show it.\nEvery occultation this month\, for anywhere
- : https://occult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:star-0b0361b04210-kawasaki-jp@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261124T094628Z
-DTEND:20261124T104420Z
-SUMMARY:The Moon hides Maia (20 Tau) · mag 3.9
-DESCRIPTION:Maia (20 Tau) (magnitude 3.9) disappears at 18:46:28 at the dar
- k limb and reappears at 19:44:20 at the dark limb JST\, seen from Kawasaki
- \, JP.\nThe Moon is 32° up in the E · dark sky. Binoculars show it.\nEve
- ry occultation this month\, for anywhere: https://occult.alokm.com/moon-st
- ars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:star-fdc502e3493d-kawasaki-jp@occult.alokm.com
 DTSTAMP:20261201T000000Z
 DTSTART:20261216T090400Z
@@ -375,6 +334,59 @@ DESCRIPTION:ω Gem (magnitude 5.2) reappears at 00:40:14 at the dark limb J
  inoculars show it.\nEvery occultation this month\, for anywhere: https://o
  ccult.alokm.com/moon-stars-2027-10
 URL:https://occult.alokm.com/moon-stars-2027-10
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-d740a0e8c58c-kawasaki-jp@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271114T194731Z
+DTEND:20271114T194931Z
+SUMMARY:The Moon hides Electra (17 Tau) · mag 3.7
+DESCRIPTION:Electra (17 Tau) (magnitude 3.7) reappears at 04:47:31 at the d
+ ark limb JST\, seen from Kawasaki\, JP.\nThe Moon is 27° up in the WNW ·
+  dark sky. Binoculars show it.\nEvery occultation this month\, for anywher
+ e: https://occult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-ae987fa93373-kawasaki-jp@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271114T200636Z
+DTEND:20271114T200836Z
+SUMMARY:The Moon hides Alcyone (η Tau) · mag 2.8
+DESCRIPTION:Alcyone (η Tau) (magnitude 2.8) disappears at 05:06:36 at the 
+ bright limb JST\, seen from Kawasaki\, JP.\nThe Moon is 23° up in the WNW
+  · dark sky. Binoculars show it.\nEvery occultation this month\, for anyw
+ here: https://occult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-5098b288230a-kawasaki-jp@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271114T201543Z
+DTEND:20271114T201743Z
+SUMMARY:The Moon hides Maia (20 Tau) · mag 3.9
+DESCRIPTION:Maia (20 Tau) (magnitude 3.9) reappears at 05:15:43 at the dark
+  limb JST\, seen from Kawasaki\, JP.\nThe Moon is 21° up in the WNW · da
+ rk sky. Binoculars show it.\nEvery occultation this month\, for anywhere: 
+ https://occult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-c77d56195ae4-kawasaki-jp@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271117T133735Z
+DTEND:20271117T142754Z
+SUMMARY:The Moon hides ε Gem · mag 3.2
+DESCRIPTION:ε Gem (magnitude 3.2) disappears at 22:37:35 at the bright lim
+ b and reappears at 23:27:54 at the dark limb JST\, seen from Kawasaki\, JP
+ .\nThe Moon is 37° up in the E · dark sky. Binoculars show it.\nEvery oc
+ cultation this month\, for anywhere: https://occult.alokm.com/moon-stars-2
+ 027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

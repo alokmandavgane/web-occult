@@ -10,30 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Asia/Kolkata
 BEGIN:VEVENT
-UID:ast-2026-11-20-1574-meyer-317888-jhansi@occult.alokm.com
-DTSTAMP:20260916T023050Z
-DTSTART:20261120T184107Z
-DTEND:20261120T185107Z
-SUMMARY:(1574) Meyer hides a mag 12.6 star (just outside the path) · 35% c
- hance
-DESCRIPTION:(1574) Meyer hides a magnitude 12.6 star\, seen from Jhansi.\nT
- he edge is 7 km to the SSE. A miss is likely\, but an edge timing is very 
- valuable.\nChance of an occultation here: 35%\, allowing for the path's 1
- σ of 18 km.\nClosest approach 00:16:07 IST\, give or take 2 s. The star i
- s 86° up in the SW · dark sky.\nIt fades 2.4 magnitudes for up to 3.8 s 
- on the centre line\, and the path is 58 km wide\, give or take 18 km.\nThe
-  map\, the finder chart and the path as KML: https://occult.alokm.com/aste
- roid?e=2026-11-20-1574-meyer-317888
-URL:https://occult.alokm.com/asteroid?e=2026-11-20-1574-meyer-317888
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:(1574) Meyer hides a mag 12.6 star (just outside the path) · 3
- 5% chance
-TRIGGER:-PT90M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:star-04e2fc8b954f-jhansi@occult.alokm.com
 DTSTAMP:20261101T000000Z
 DTSTART:20261127T162804Z
@@ -959,6 +935,111 @@ DESCRIPTION:π2 Cnc (magnitude 5.4) reappears at 04:57:11 at the dark limb
  ars show it.\nEvery occultation this month\, for anywhere: https://occult.
  alokm.com/moon-stars-2027-10
 URL:https://occult.alokm.com/moon-stars-2027-10
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-7db64f92a687-jhansi@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271102T131825Z
+DTEND:20271102T132025Z
+SUMMARY:The Moon hides HR 6621 · mag 6.3
+DESCRIPTION:HR 6621 (magnitude 6.3) disappears at 18:48:25 at the dark limb
+  IST\, seen from Jhansi.\nThe Moon is 17° up in the SW · dark sky. Binoc
+ ulars show it.\nEvery occultation this month\, for anywhere: https://occul
+ t.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-bd1423162e51-jhansi@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271106T155105Z
+DTEND:20271106T155305Z
+SUMMARY:The Moon hides 29 Cap · mag 5.3
+DESCRIPTION:29 Cap (magnitude 5.3) disappears at 21:21:05 at the dark limb 
+ IST\, seen from Jhansi.\nThe Moon is 32° up in the SW · dark sky. Binocu
+ lars show it.\nEvery occultation this month\, for anywhere: https://occult
+ .alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-169d9e3c84e1-jhansi@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271114T170125Z
+DTEND:20271114T172121Z
+SUMMARY:The Moon hides Electra (17 Tau) · mag 3.7
+DESCRIPTION:Electra (17 Tau) (magnitude 3.7) disappears at 22:31:25 at the 
+ dark limb and reappears at 22:51:21 at the dark limb IST\, seen from Jhans
+ i.\nThe Moon is 64° up in the E · dark sky. Binoculars show it.\nEvery o
+ ccultation this month\, for anywhere: https://occult.alokm.com/moon-stars-
+ 2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-b088892aa4de-jhansi@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271114T182613Z
+DTEND:20271114T182813Z
+SUMMARY:The Moon hides Taygeta (19 Tau) · mag 4.3
+DESCRIPTION:Taygeta (19 Tau) (magnitude 4.3) reappears at 23:56:13 at the d
+ ark limb IST\, seen from Jhansi.\nThe Moon is 82° up in the E · dark sky
+ . Binoculars show it.\nEvery occultation this month\, for anywhere: https:
+ //occult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-7d0a09909fc7-jhansi@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271114T183928Z
+DTEND:20271114T184128Z
+SUMMARY:The Moon hides Maia (20 Tau) · mag 3.9
+DESCRIPTION:Maia (20 Tau) (magnitude 3.9) reappears at 00:09:28 at the dark
+  limb IST\, seen from Jhansi.\nThe Moon is 85° up in the E · dark sky. B
+ inoculars show it.\nEvery occultation this month\, for anywhere: https://o
+ ccult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-246f0c168eb7-jhansi@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271117T231843Z
+DTEND:20271117T232043Z
+SUMMARY:The Moon hides ω Gem · mag 5.2
+DESCRIPTION:ω Gem (magnitude 5.2) reappears at 04:48:43 at the dark limb I
+ ST\, seen from Jhansi.\nThe Moon is 73° up in the W · dark sky. Binocula
+ rs show it.\nEvery occultation this month\, for anywhere: https://occult.a
+ lokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-31c0e95c1cde-jhansi@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271121T205513Z
+DTEND:20271121T205713Z
+SUMMARY:The Moon hides 35 Sex · mag 6.1
+DESCRIPTION:35 Sex (magnitude 6.1) reappears at 02:25:13 at the dark limb I
+ ST\, seen from Jhansi.\nThe Moon is 21° up in the E · dark sky. Binocula
+ rs show it.\nEvery occultation this month\, for anywhere: https://occult.a
+ lokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-bd03803202aa-jhansi@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271122T232649Z
+DTEND:20271122T233837Z
+SUMMARY:The Moon hides HR 4484 · mag 6.3
+DESCRIPTION:HR 4484 (magnitude 6.3) disappears at 04:56:49 at the dark limb
+  and reappears at 05:08:37 at the dark limb IST\, seen from Jhansi.\nThe M
+ oon is 40° up in the ESE · dark sky. Binoculars show it.\nEvery occultat
+ ion this month\, for anywhere: https://occult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

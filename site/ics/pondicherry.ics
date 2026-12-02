@@ -10,28 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Asia/Kolkata
 BEGIN:VEVENT
-UID:ast-2026-11-21-59-elpis-158080-pondicherry@occult.alokm.com
-DTSTAMP:20260916T023050Z
-DTSTART:20261121T201317Z
-DTEND:20261121T202317Z
-SUMMARY:(59) Elpis hides a mag 12.6 star · 96% chance
-DESCRIPTION:(59) Elpis hides a magnitude 12.6 star\, seen from Pondicherry.
- \nYou're inside the path\, 34 km from the centre line. The star vanishes f
- or up to 20.2 s.\nChance of an occultation here: 96%\, allowing for the pa
- th's 1σ of 29 km.\nClosest approach 01:48:17 IST\, give or take 2 s. The 
- star is 81° up in the E · dark sky.\nIt fades 0.5 magnitudes for up to 2
- 3.4 s on the centre line\, and the path is 165 km wide\, give or take 29 k
- m.\nThe map\, the finder chart and the path as KML: https://occult.alokm.c
- om/asteroid?e=2026-11-21-59-elpis-158080
-URL:https://occult.alokm.com/asteroid?e=2026-11-21-59-elpis-158080
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:(59) Elpis hides a mag 12.6 star · 96% chance
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:ast-2026-11-26-351-yrsa-662464-pondicherry@occult.alokm.com
 DTSTAMP:20260916T023050Z
 DTSTART:20261126T000611Z
@@ -959,6 +937,46 @@ DESCRIPTION:48 Gem (magnitude 5.8) reappears at 00:49:25 at the dark limb I
  inoculars show it.\nEvery occultation this month\, for anywhere: https://o
  ccult.alokm.com/moon-stars-2027-10
 URL:https://occult.alokm.com/moon-stars-2027-10
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-09dba8ea7dcf-pondicherry@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271102T132310Z
+DTEND:20271102T132510Z
+SUMMARY:The Moon hides HR 6621 · mag 6.3
+DESCRIPTION:HR 6621 (magnitude 6.3) disappears at 18:53:10 at the dark limb
+  IST\, seen from Pondicherry.\nThe Moon is 24° up in the SW · dark sky. 
+ Binoculars show it.\nEvery occultation this month\, for anywhere: https://
+ occult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-55ec10ea7889-pondicherry@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271106T160711Z
+DTEND:20271106T163055Z
+SUMMARY:The Moon hides 29 Cap · mag 5.3
+DESCRIPTION:29 Cap (magnitude 5.3) disappears at 21:37:11 at the dark limb 
+ and reappears at 22:00:55 at the dark limb IST\, seen from Pondicherry.\nT
+ he Moon is 35° up in the WSW · dark sky. Binoculars show it.\nEvery occu
+ ltation this month\, for anywhere: https://occult.alokm.com/moon-stars-202
+ 7-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-adbc3b8b06be-pondicherry@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271114T180239Z
+DTEND:20271114T180439Z
+SUMMARY:The Moon hides Taygeta (19 Tau) · mag 4.3
+DESCRIPTION:Taygeta (19 Tau) (magnitude 4.3) reappears at 23:32:39 at the d
+ ark limb IST\, seen from Pondicherry.\nThe Moon is 72° up in the NE · da
+ rk sky. Binoculars show it.\nEvery occultation this month\, for anywhere: 
+ https://occult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

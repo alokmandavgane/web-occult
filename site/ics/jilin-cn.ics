@@ -10,32 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Asia/Shanghai
 BEGIN:VEVENT
-UID:star-cb3af1ff460c-jilin-cn@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261124T092815Z
-DTEND:20261124T093015Z
-SUMMARY:The Moon hides Electra (17 Tau) · mag 3.7
-DESCRIPTION:Electra (17 Tau) (magnitude 3.7) disappears at 17:28:15 at the 
- dark limb CST\, seen from Jilin\, CN.\nThe Moon is 20° up in the ENE · d
- ark sky. Binoculars show it.\nEvery occultation this month\, for anywhere:
-  https://occult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:star-725d7e3389c9-jilin-cn@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261124T095634Z
-DTEND:20261124T095834Z
-SUMMARY:The Moon hides Maia (20 Tau) · mag 3.9
-DESCRIPTION:Maia (20 Tau) (magnitude 3.9) disappears at 17:56:34 at the dar
- k limb CST\, seen from Jilin\, CN.\nThe Moon is 25° up in the E · dark s
- ky. Binoculars show it.\nEvery occultation this month\, for anywhere: http
- s://occult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:star-e30482027352-jilin-cn@occult.alokm.com
 DTSTAMP:20261201T000000Z
 DTSTART:20261216T105111Z
@@ -296,6 +270,73 @@ DESCRIPTION:48 Gem (magnitude 5.8) reappears at 04:37:53 at the dark limb C
  culars show it.\nEvery occultation this month\, for anywhere: https://occu
  lt.alokm.com/moon-stars-2027-10
 URL:https://occult.alokm.com/moon-stars-2027-10
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-a722a93f6e6e-jilin-cn@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271114T193214Z
+DTEND:20271114T194634Z
+SUMMARY:The Moon hides Merope (23 Tau) · mag 4.2
+DESCRIPTION:Merope (23 Tau) (magnitude 4.2) disappears at 03:32:14 at the d
+ ark limb and reappears at 03:46:34 at the dark limb CST\, seen from Jilin\
+ , CN.\nThe Moon is 40° up in the W · dark sky. Binoculars show it.\nEver
+ y occultation this month\, for anywhere: https://occult.alokm.com/moon-sta
+ rs-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-ebfbaad0d605-jilin-cn@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271114T193216Z
+DTEND:20271114T193416Z
+SUMMARY:The Moon hides Electra (17 Tau) · mag 3.7
+DESCRIPTION:Electra (17 Tau) (magnitude 3.7) reappears at 03:32:16 at the d
+ ark limb CST\, seen from Jilin\, CN.\nThe Moon is 40° up in the W · dark
+  sky. Binoculars show it.\nEvery occultation this month\, for anywhere: ht
+ tps://occult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-0153135a841c-jilin-cn@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271114T194447Z
+DTEND:20271114T204148Z
+SUMMARY:The Moon hides Alcyone (η Tau) · mag 2.8
+DESCRIPTION:Alcyone (η Tau) (magnitude 2.8) disappears at 03:44:47 at the 
+ bright limb and reappears at 04:41:48 at the dark limb CST\, seen from Jil
+ in\, CN.\nThe Moon is 38° up in the W · dark sky. Binoculars show it.\nE
+ very occultation this month\, for anywhere: https://occult.alokm.com/moon-
+ stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-9fd7a1a19971-jilin-cn@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271114T195558Z
+DTEND:20271114T195758Z
+SUMMARY:The Moon hides Maia (20 Tau) · mag 3.9
+DESCRIPTION:Maia (20 Tau) (magnitude 3.9) reappears at 03:55:58 at the dark
+  limb CST\, seen from Jilin\, CN.\nThe Moon is 36° up in the W · dark sk
+ y. Binoculars show it.\nEvery occultation this month\, for anywhere: https
+ ://occult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-49eebedd5953-jilin-cn@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271114T211803Z
+DTEND:20271114T212003Z
+SUMMARY:The Moon hides Atlas (27 Tau) · mag 3.6
+DESCRIPTION:Atlas (27 Tau) (magnitude 3.6) reappears at 05:18:03 at the dar
+ k limb CST\, seen from Jilin\, CN.\nThe Moon is 22° up in the WNW · dark
+  sky. Binoculars show it.\nEvery occultation this month\, for anywhere: ht
+ tps://occult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

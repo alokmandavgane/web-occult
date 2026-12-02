@@ -10,30 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Asia/Kolkata
 BEGIN:VEVENT
-UID:ast-2026-11-21-65866-wynneozrics-673536-ahmedabad@occult.alokm.com
-DTSTAMP:20260916T023050Z
-DTSTART:20261121T153948Z
-DTEND:20261121T154948Z
-SUMMARY:(65866) Wynneozrics hides a mag 12.5 star (just outside the path) 
- · 19% chance
-DESCRIPTION:(65866) Wynneozrics hides a magnitude 12.5 star\, seen from Ahm
- edabad.\nThe edge is 10 km to the ESE. A miss is likely\, but an edge timi
- ng is very valuable.\nChance of an occultation here: 19%\, allowing for th
- e path's 1σ of 11 km.\nClosest approach 21:14:48 IST\, give or take 1 s. 
- The star is 62° up in the NNE · dark sky.\nIt fades 4.1 magnitudes for u
- p to 1.9 s on the centre line\, and the path is 17 km wide\, give or take 
- 11 km.\nThe map\, the finder chart and the path as KML: https://occult.alo
- km.com/asteroid?e=2026-11-21-65866-wynneozrics-673536
-URL:https://occult.alokm.com/asteroid?e=2026-11-21-65866-wynneozrics-673536
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:(65866) Wynneozrics hides a mag 12.5 star (just outside the pat
- h) · 19% chance
-TRIGGER:-PT90M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:star-0fe14bfa646c-ahmedabad@occult.alokm.com
 DTSTAMP:20261101T000000Z
 DTSTART:20261127T162424Z
@@ -1001,6 +977,84 @@ DESCRIPTION:π2 Cnc (magnitude 5.4) reappears at 04:41:04 at the dark limb
  culars show it.\nEvery occultation this month\, for anywhere: https://occu
  lt.alokm.com/moon-stars-2027-10
 URL:https://occult.alokm.com/moon-stars-2027-10
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-6ad276d39389-ahmedabad@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271106T154115Z
+DTEND:20271106T154315Z
+SUMMARY:The Moon hides 29 Cap · mag 5.3
+DESCRIPTION:29 Cap (magnitude 5.3) disappears at 21:11:15 at the dark limb 
+ IST\, seen from Ahmedabad.\nThe Moon is 39° up in the SW · dark sky. Bin
+ oculars show it.\nEvery occultation this month\, for anywhere: https://occ
+ ult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-556752df7b90-ahmedabad@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271114T171334Z
+DTEND:20271114T171534Z
+SUMMARY:The Moon hides Electra (17 Tau) · mag 3.7
+DESCRIPTION:Electra (17 Tau) (magnitude 3.7) reappears at 22:43:34 at the d
+ ark limb IST\, seen from Ahmedabad.\nThe Moon is 61° up in the E · dark 
+ sky. Binoculars show it.\nEvery occultation this month\, for anywhere: htt
+ ps://occult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-68cf4946c928-ahmedabad@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271114T180940Z
+DTEND:20271114T181140Z
+SUMMARY:The Moon hides Taygeta (19 Tau) · mag 4.3
+DESCRIPTION:Taygeta (19 Tau) (magnitude 4.3) reappears at 23:39:40 at the d
+ ark limb IST\, seen from Ahmedabad.\nThe Moon is 73° up in the E · dark 
+ sky. Binoculars show it.\nEvery occultation this month\, for anywhere: htt
+ ps://occult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-1dada207f7c7-ahmedabad@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271114T182238Z
+DTEND:20271114T182438Z
+SUMMARY:The Moon hides Maia (20 Tau) · mag 3.9
+DESCRIPTION:Maia (20 Tau) (magnitude 3.9) reappears at 23:52:38 at the dark
+  limb IST\, seen from Ahmedabad.\nThe Moon is 76° up in the E · dark sky
+ . Binoculars show it.\nEvery occultation this month\, for anywhere: https:
+ //occult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-2d611bd140fa-ahmedabad@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271117T225515Z
+DTEND:20271117T225715Z
+SUMMARY:The Moon hides ω Gem · mag 5.2
+DESCRIPTION:ω Gem (magnitude 5.2) reappears at 04:25:15 at the dark limb I
+ ST\, seen from Ahmedabad.\nThe Moon is 84° up in the WNW · dark sky. Bin
+ oculars show it.\nEvery occultation this month\, for anywhere: https://occ
+ ult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-ba4eec2d11e1-ahmedabad@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271121T204821Z
+DTEND:20271121T205021Z
+SUMMARY:The Moon hides 35 Sex · mag 6.1
+DESCRIPTION:35 Sex (magnitude 6.1) reappears at 02:18:21 at the dark limb I
+ ST\, seen from Ahmedabad.\nThe Moon is 15° up in the E · dark sky. Binoc
+ ulars show it.\nEvery occultation this month\, for anywhere: https://occul
+ t.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

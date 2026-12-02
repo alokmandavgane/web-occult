@@ -10,19 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:America/Sao_Paulo
 BEGIN:VEVENT
-UID:star-023456b7caff-curitiba-br@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261120T002114Z
-DTEND:20261120T002314Z
-SUMMARY:The Moon hides λ Psc · mag 4.5
-DESCRIPTION:λ Psc (magnitude 4.5) disappears at 21:21:14 at the dark limb 
- -03\, seen from Curitiba\, BR.\nThe Moon is 57° up in the NW · dark sky.
-  Binoculars show it.\nEvery occultation this month\, for anywhere: https:/
- /occult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:star-24b80ed4e83e-curitiba-br@occult.alokm.com
 DTSTAMP:20261201T000000Z
 DTSTART:20261208T091957Z
@@ -387,6 +374,45 @@ DESCRIPTION:76 Leo (magnitude 5.9) reappears at 04:24:24 at the dark limb -
  inoculars show it.\nEvery occultation this month\, for anywhere: https://o
  ccult.alokm.com/moon-stars-2027-10
 URL:https://occult.alokm.com/moon-stars-2027-10
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-1ece6ec33340-curitiba-br@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271108T004146Z
+DTEND:20271108T004346Z
+SUMMARY:The Moon hides θ Aqr · mag 4.3
+DESCRIPTION:θ Aqr (magnitude 4.3) disappears at 21:41:46 at the dark limb 
+ -03\, seen from Curitiba\, BR.\nThe Moon is 53° up in the WNW · dark sky
+ . Binoculars show it.\nEvery occultation this month\, for anywhere: https:
+ //occult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-6826891a43e7-curitiba-br@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271110T020253Z
+DTEND:20271110T020453Z
+SUMMARY:The Moon hides 19 Psc · mag 5.0
+DESCRIPTION:19 Psc (magnitude 5.0) disappears at 23:02:53 at the dark limb 
+ -03\, seen from Curitiba\, BR.\nThe Moon is 46° up in the NW · dark sky.
+  Binoculars show it.\nEvery occultation this month\, for anywhere: https:/
+ /occult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-562d2290470a-curitiba-br@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271122T045741Z
+DTEND:20271122T045941Z
+SUMMARY:The Moon hides 58 Leo · mag 4.8
+DESCRIPTION:58 Leo (magnitude 4.8) reappears at 01:57:41 at the dark limb -
+ 03\, seen from Curitiba\, BR.\nThe Moon is 8° up in the E · dark sky. Bi
+ noculars show it.\nEvery occultation this month\, for anywhere: https://oc
+ cult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

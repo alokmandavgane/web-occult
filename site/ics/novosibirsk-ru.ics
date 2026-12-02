@@ -10,20 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Asia/Novosibirsk
 BEGIN:VEVENT
-UID:star-bddeb5334f00-novosibirsk-ru@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261124T112133Z
-DTEND:20261124T120029Z
-SUMMARY:The Moon hides Atlas (27 Tau) · mag 3.6
-DESCRIPTION:Atlas (27 Tau) (magnitude 3.6) disappears at 18:21:33 at the da
- rk limb and reappears at 19:00:29 at the dark limb +07\, seen from Novosib
- irsk\, RU.\nThe Moon is 14° up in the ENE · dusk. Binoculars show it.\nE
- very occultation this month\, for anywhere: https://occult.alokm.com/moon-
- stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:star-bc0552d35989-novosibirsk-ru@occult.alokm.com
 DTSTAMP:20261201T000000Z
 DTSTART:20261221T230028Z
@@ -348,6 +334,85 @@ DESCRIPTION:π1 Cnc (magnitude 6.5) reappears at 05:09:27 at the dark limb
  sky. Binoculars show it.\nEvery occultation this month\, for anywhere: htt
  ps://occult.alokm.com/moon-stars-2027-10
 URL:https://occult.alokm.com/moon-stars-2027-10
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-f9dc22dc8a6a-novosibirsk-ru@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271114T182724Z
+DTEND:20271114T182924Z
+SUMMARY:The Moon hides Electra (17 Tau) · mag 3.7
+DESCRIPTION:Electra (17 Tau) (magnitude 3.7) reappears at 01:27:24 at the d
+ ark limb +07\, seen from Novosibirsk\, RU.\nThe Moon is 59° up in the S 
+ · dark sky. Binoculars show it.\nEvery occultation this month\, for anywh
+ ere: https://occult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-84df741253d9-novosibirsk-ru@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271114T183721Z
+DTEND:20271114T195045Z
+SUMMARY:The Moon hides Alcyone (η Tau) · mag 2.8
+DESCRIPTION:Alcyone (η Tau) (magnitude 2.8) disappears at 01:37:21 at the 
+ bright limb and reappears at 02:50:45 at the dark limb +07\, seen from Nov
+ osibirsk\, RU.\nThe Moon is 59° up in the S · dark sky. Binoculars show 
+ it.\nEvery occultation this month\, for anywhere: https://occult.alokm.com
+ /moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-d2c7d48c05f3-novosibirsk-ru@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271114T190706Z
+DTEND:20271114T190906Z
+SUMMARY:The Moon hides Merope (23 Tau) · mag 4.2
+DESCRIPTION:Merope (23 Tau) (magnitude 4.2) reappears at 02:07:06 at the da
+ rk limb +07\, seen from Novosibirsk\, RU.\nThe Moon is 59° up in the S ·
+  dark sky. Binoculars show it.\nEvery occultation this month\, for anywher
+ e: https://occult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-f6e3b997cc6e-novosibirsk-ru@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271114T203422Z
+DTEND:20271114T203622Z
+SUMMARY:The Moon hides Atlas (27 Tau) · mag 3.6
+DESCRIPTION:Atlas (27 Tau) (magnitude 3.6) reappears at 03:34:22 at the dar
+ k limb +07\, seen from Novosibirsk\, RU.\nThe Moon is 53° up in the SW ·
+  dark sky. Binoculars show it.\nEvery occultation this month\, for anywher
+ e: https://occult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-e47708de90b6-novosibirsk-ru@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271116T221955Z
+DTEND:20271116T222155Z
+SUMMARY:The Moon hides 139 Tau · mag 4.8
+DESCRIPTION:139 Tau (magnitude 4.8) reappears at 05:19:55 at the dark limb 
+ +07\, seen from Novosibirsk\, RU.\nThe Moon is 56° up in the SW · dark s
+ ky. Binoculars show it.\nEvery occultation this month\, for anywhere: http
+ s://occult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-6c7b9cb8824c-novosibirsk-ru@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271122T235457Z
+DTEND:20271122T235657Z
+SUMMARY:The Moon hides HR 4484 · mag 6.3
+DESCRIPTION:HR 4484 (magnitude 6.3) reappears at 06:54:57 at the dark limb 
+ +07\, seen from Novosibirsk\, RU.\nThe Moon is 27° up in the SE · dark s
+ ky. Binoculars show it.\nEvery occultation this month\, for anywhere: http
+ s://occult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

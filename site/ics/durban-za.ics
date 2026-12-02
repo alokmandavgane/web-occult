@@ -10,19 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Africa/Johannesburg
 BEGIN:VEVENT
-UID:star-fafb7829b0e5-durban-za@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261125T014049Z
-DTEND:20261125T014249Z
-SUMMARY:The Moon hides φ Tau · mag 5.0
-DESCRIPTION:φ Tau (magnitude 5.0) reappears at 03:40:49 at the dark limb S
- AST\, seen from Durban\, ZA.\nThe Moon is 13° up in the NW · dark sky. B
- inoculars show it.\nEvery occultation this month\, for anywhere: https://o
- ccult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:star-8417e48e9b4f-durban-za@occult.alokm.com
 DTSTAMP:20261101T000000Z
 DTSTART:20261125T231451Z
@@ -490,6 +477,19 @@ DESCRIPTION:HR 5973 (magnitude 6.2) disappears at 19:31:19 at the dark limb
  . Binoculars show it.\nEvery occultation this month\, for anywhere: https:
  //occult.alokm.com/moon-stars-2027-10
 URL:https://occult.alokm.com/moon-stars-2027-10
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-720a7293615c-durban-za@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271119T001209Z
+DTEND:20271119T001409Z
+SUMMARY:The Moon hides μ2 Cnc · mag 5.3
+DESCRIPTION:μ2 Cnc (magnitude 5.3) reappears at 02:12:09 at the dark limb 
+ SAST\, seen from Durban\, ZA.\nThe Moon is 31° up in the NNE · dark sky.
+  Binoculars show it.\nEvery occultation this month\, for anywhere: https:/
+ /occult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

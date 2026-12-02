@@ -10,28 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Asia/Bangkok
 BEGIN:VEVENT
-UID:ast-2026-11-19-6-hebe-055232-bangkok-th@occult.alokm.com
-DTSTAMP:20260916T023050Z
-DTSTART:20261119T211711Z
-DTEND:20261119T212711Z
-SUMMARY:(6) Hebe hides a mag 11.5 star · 99% chance
-DESCRIPTION:(6) Hebe hides a magnitude 11.5 star\, seen from Bangkok\, TH.\
- nYou're inside the path\, 51 km from the centre line. The star vanishes fo
- r up to 9.2 s.\nChance of an occultation here: 99%\, allowing for the path
- 's 1σ of 17 km.\nClosest approach 04:22:11 +07\, give or take 1 s. The st
- ar is 57° up in the E · dark sky.\nIt fades 0.4 magnitudes for up to 10.
- 8 s on the centre line\, and the path is 185 km wide\, give or take 17 km.
- \nThe map\, the finder chart and the path as KML: https://occult.alokm.com
- /asteroid?e=2026-11-19-6-hebe-055232
-URL:https://occult.alokm.com/asteroid?e=2026-11-19-6-hebe-055232
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:(6) Hebe hides a mag 11.5 star · 99% chance
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:star-1f0af6d99ffb-bangkok-th@occult.alokm.com
 DTSTAMP:20261101T000000Z
 DTSTART:20261127T165806Z
@@ -699,6 +677,46 @@ DESCRIPTION:λ Psc (magnitude 4.5) disappears at 20:03:56 at the dark limb
   Binoculars show it.\nEvery occultation this month\, for anywhere: https:/
  /occult.alokm.com/moon-stars-2027-10
 URL:https://occult.alokm.com/moon-stars-2027-10
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-efb0904a3f58-bangkok-th@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271114T182105Z
+DTEND:20271114T184240Z
+SUMMARY:The Moon hides Taygeta (19 Tau) · mag 4.3
+DESCRIPTION:Taygeta (19 Tau) (magnitude 4.3) disappears at 01:21:05 at the 
+ dark limb and reappears at 01:42:40 at the dark limb +07\, seen from Bangk
+ ok\, TH.\nThe Moon is 74° up in the NW · dark sky. Binoculars show it.\n
+ Every occultation this month\, for anywhere: https://occult.alokm.com/moon
+ -stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-00c78c7fd6ed-bangkok-th@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271120T180810Z
+DTEND:20271120T181010Z
+SUMMARY:The Moon hides 18 Leo · mag 5.7
+DESCRIPTION:18 Leo (magnitude 5.7) reappears at 01:08:10 at the dark limb +
+ 07\, seen from Bangkok\, TH.\nThe Moon is 17° up in the E · dark sky. Bi
+ noculars show it.\nEvery occultation this month\, for anywhere: https://oc
+ cult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-8fdf408e9810-bangkok-th@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271121T211015Z
+DTEND:20271121T211215Z
+SUMMARY:The Moon hides 35 Sex · mag 6.1
+DESCRIPTION:35 Sex (magnitude 6.1) reappears at 04:10:15 at the dark limb +
+ 07\, seen from Bangkok\, TH.\nThe Moon is 47° up in the E · dark sky. Bi
+ noculars show it.\nEvery occultation this month\, for anywhere: https://oc
+ cult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

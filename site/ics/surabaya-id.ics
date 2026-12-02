@@ -10,19 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Asia/Jakarta
 BEGIN:VEVENT
-UID:star-63e33285e32d-surabaya-id@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261122T171731Z
-DTEND:20261122T171931Z
-SUMMARY:The Moon hides ι Ari · mag 5.1
-DESCRIPTION:ι Ari (magnitude 5.1) disappears at 00:17:31 at the dark limb 
- WIB\, seen from Surabaya\, ID.\nThe Moon is 40° up in the WNW · dark sky
- . Binoculars show it.\nEvery occultation this month\, for anywhere: https:
- //occult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:star-0d8732743adf-surabaya-id@occult.alokm.com
 DTSTAMP:20261201T000000Z
 DTSTART:20261205T204542Z
@@ -386,6 +373,19 @@ DESCRIPTION:μ2 Cnc (magnitude 5.3) reappears at 00:39:41 at the dark limb
  . Binoculars show it.\nEvery occultation this month\, for anywhere: https:
  //occult.alokm.com/moon-stars-2027-10
 URL:https://occult.alokm.com/moon-stars-2027-10
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-d12e28123f8c-surabaya-id@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271130T113143Z
+DTEND:20271130T113343Z
+SUMMARY:The Moon hides HR 6846 · mag 6.5
+DESCRIPTION:HR 6846 (magnitude 6.5) disappears at 18:31:43 at the dark limb
+  WIB\, seen from Surabaya\, ID.\nThe Moon is 12° up in the WSW · dark sk
+ y. Binoculars show it.\nEvery occultation this month\, for anywhere: https
+ ://occult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

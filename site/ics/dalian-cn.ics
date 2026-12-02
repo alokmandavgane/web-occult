@@ -10,33 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Asia/Shanghai
 BEGIN:VEVENT
-UID:star-1fa653bc7078-dalian-cn@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261124T092215Z
-DTEND:20261124T101154Z
-SUMMARY:The Moon hides Electra (17 Tau) · mag 3.7
-DESCRIPTION:Electra (17 Tau) (magnitude 3.7) disappears at 17:22:15 at the 
- dark limb and reappears at 18:11:54 at the dark limb CST\, seen from Dalia
- n\, CN.\nThe Moon is 14° up in the ENE · dusk. Binoculars show it.\nEver
- y occultation this month\, for anywhere: https://occult.alokm.com/moon-sta
- rs-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:star-22e835780cb6-dalian-cn@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261124T094856Z
-DTEND:20261124T095056Z
-SUMMARY:The Moon hides Maia (20 Tau) · mag 3.9
-DESCRIPTION:Maia (20 Tau) (magnitude 3.9) disappears at 17:48:56 at the dar
- k limb CST\, seen from Dalian\, CN.\nThe Moon is 19° up in the ENE · dar
- k sky. Binoculars show it.\nEvery occultation this month\, for anywhere: h
- ttps://occult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:star-62e4098fb278-dalian-cn@occult.alokm.com
 DTSTAMP:20261201T000000Z
 DTSTART:20261216T104507Z
@@ -283,6 +256,72 @@ DESCRIPTION:48 Gem (magnitude 5.8) reappears at 04:45:09 at the dark limb C
  inoculars show it.\nEvery occultation this month\, for anywhere: https://o
  ccult.alokm.com/moon-stars-2027-10
 URL:https://occult.alokm.com/moon-stars-2027-10
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-8aea4b69e648-dalian-cn@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271101T015315Z
+DTEND:20271101T015515Z
+SUMMARY:The Moon hides Antares (α Sco) · mag 1.0
+DESCRIPTION:Antares (α Sco) (magnitude 1.0) reappears at 09:53:15 at the b
+ right limb CST\, seen from Dalian\, CN.\nThe Moon is 5° up in the SE · d
+ aylight\, Sun +31°. Binoculars show it.\nEvery occultation this month\, f
+ or anywhere: https://occult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-61c91181bcfa-dalian-cn@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271114T192616Z
+DTEND:20271114T192816Z
+SUMMARY:The Moon hides Electra (17 Tau) · mag 3.7
+DESCRIPTION:Electra (17 Tau) (magnitude 3.7) reappears at 03:26:16 at the d
+ ark limb CST\, seen from Dalian\, CN.\nThe Moon is 46° up in the W · dar
+ k sky. Binoculars show it.\nEvery occultation this month\, for anywhere: h
+ ttps://occult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-47a99da00f73-dalian-cn@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271114T193747Z
+DTEND:20271114T193947Z
+SUMMARY:The Moon hides Taygeta (19 Tau) · mag 4.3
+DESCRIPTION:Taygeta (19 Tau) (magnitude 4.3) reappears at 03:37:47 at the d
+ ark limb CST\, seen from Dalian\, CN.\nThe Moon is 43° up in the W · dar
+ k sky. Binoculars show it.\nEvery occultation this month\, for anywhere: h
+ ttps://occult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-89da4cba160e-dalian-cn@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271114T195608Z
+DTEND:20271114T203510Z
+SUMMARY:The Moon hides Alcyone (η Tau) · mag 2.8
+DESCRIPTION:Alcyone (η Tau) (magnitude 2.8) disappears at 03:56:08 at the 
+ dark limb and reappears at 04:35:10 at the dark limb CST\, seen from Dalia
+ n\, CN.\nThe Moon is 40° up in the W · dark sky. Binoculars show it.\nEv
+ ery occultation this month\, for anywhere: https://occult.alokm.com/moon-s
+ tars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-f2cf1ab5425a-dalian-cn@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271114T200311Z
+DTEND:20271114T200511Z
+SUMMARY:The Moon hides Maia (20 Tau) · mag 3.9
+DESCRIPTION:Maia (20 Tau) (magnitude 3.9) reappears at 04:03:11 at the dark
+  limb CST\, seen from Dalian\, CN.\nThe Moon is 39° up in the W · dark s
+ ky. Binoculars show it.\nEvery occultation this month\, for anywhere: http
+ s://occult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

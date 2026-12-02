@@ -10,52 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Asia/Dhaka
 BEGIN:VEVENT
-UID:ast-2026-11-20-1209-pumma-768640-dhaka-bd@occult.alokm.com
-DTSTAMP:20260916T023050Z
-DTSTART:20261120T151511Z
-DTEND:20261120T152511Z
-SUMMARY:(1209) Pumma hides a mag 14.4 star (just outside the path) · 16% c
- hance
-DESCRIPTION:(1209) Pumma hides a magnitude 14.4 star\, seen from Dhaka\, BD
- .\nThe edge is 21 km to the NNW. A miss is likely\, but an edge timing is 
- very valuable.\nChance of an occultation here: 16%\, allowing for the path
- 's 1σ of 21 km.\nClosest approach 21:20:11 +06\, give or take 2 s. The st
- ar is 29° up in the ENE · dark sky.\nIt fades 2.0 magnitudes for up to 2
- .2 s on the centre line\, and the path is 27 km wide\, give or take 21 km.
- \nThe map\, the finder chart and the path as KML: https://occult.alokm.com
- /asteroid?e=2026-11-20-1209-pumma-768640
-URL:https://occult.alokm.com/asteroid?e=2026-11-20-1209-pumma-768640
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:(1209) Pumma hides a mag 14.4 star (just outside the path) · 1
- 6% chance
-TRIGGER:-PT105M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:ast-2026-11-23-586-thekla-085184-dhaka-bd@occult.alokm.com
-DTSTAMP:20260916T023050Z
-DTSTART:20261123T182205Z
-DTEND:20261123T183205Z
-SUMMARY:(586) Thekla hides a mag 12.0 star · 76% chance
-DESCRIPTION:(586) Thekla hides a magnitude 12.0 star\, seen from Dhaka\, BD
- .\nYou're inside the path\, 37 km from the centre line. The star vanishes 
- for up to 5.1 s.\nChance of an occultation here: 76%\, allowing for the pa
- th's 1σ of 16 km.\nClosest approach 00:27:05 +06\, give or take 3 s. The 
- star is 64° up in the W · dark sky.\nIt fades 2.0 magnitudes for up to 8
- .2 s on the centre line\, and the path is 95 km wide\, give or take 16 km.
- \nThe map\, the finder chart and the path as KML: https://occult.alokm.com
- /asteroid?e=2026-11-23-586-thekla-085184
-URL:https://occult.alokm.com/asteroid?e=2026-11-23-586-thekla-085184
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:(586) Thekla hides a mag 12.0 star · 76% chance
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:star-686784ed1d5a-dhaka-bd@occult.alokm.com
 DTSTAMP:20261101T000000Z
 DTSTART:20261127T164614Z
@@ -896,6 +850,71 @@ DESCRIPTION:48 Gem (magnitude 5.8) reappears at 01:47:29 at the dark limb +
  noculars show it.\nEvery occultation this month\, for anywhere: https://oc
  cult.alokm.com/moon-stars-2027-10
 URL:https://occult.alokm.com/moon-stars-2027-10
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-6e0a67e44848-dhaka-bd@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271102T132720Z
+DTEND:20271102T132920Z
+SUMMARY:The Moon hides HR 6621 · mag 6.3
+DESCRIPTION:HR 6621 (magnitude 6.3) disappears at 19:27:20 at the dark limb
+  +06\, seen from Dhaka\, BD.\nThe Moon is 8° up in the SW · dark sky. Bi
+ noculars show it.\nEvery occultation this month\, for anywhere: https://oc
+ cult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-da7bfeb2337e-dhaka-bd@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271106T160824Z
+DTEND:20271106T161024Z
+SUMMARY:The Moon hides 29 Cap · mag 5.3
+DESCRIPTION:29 Cap (magnitude 5.3) disappears at 22:08:24 at the dark limb 
+ +06\, seen from Dhaka\, BD.\nThe Moon is 20° up in the WSW · dark sky. B
+ inoculars show it.\nEvery occultation this month\, for anywhere: https://o
+ ccult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-1e3d5f022b61-dhaka-bd@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271114T185349Z
+DTEND:20271114T185549Z
+SUMMARY:The Moon hides Taygeta (19 Tau) · mag 4.3
+DESCRIPTION:Taygeta (19 Tau) (magnitude 4.3) reappears at 00:53:49 at the d
+ ark limb +06\, seen from Dhaka\, BD.\nThe Moon is 80° up in the W · dark
+  sky. Binoculars show it.\nEvery occultation this month\, for anywhere: ht
+ tps://occult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-042c325ed361-dhaka-bd@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271114T185853Z
+DTEND:20271114T190053Z
+SUMMARY:The Moon hides Maia (20 Tau) · mag 3.9
+DESCRIPTION:Maia (20 Tau) (magnitude 3.9) reappears at 00:58:53 at the dark
+  limb +06\, seen from Dhaka\, BD.\nThe Moon is 79° up in the W · dark sk
+ y. Binoculars show it.\nEvery occultation this month\, for anywhere: https
+ ://occult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-c31b43357ee6-dhaka-bd@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271121T210647Z
+DTEND:20271121T210847Z
+SUMMARY:The Moon hides 35 Sex · mag 6.1
+DESCRIPTION:35 Sex (magnitude 6.1) reappears at 03:06:47 at the dark limb +
+ 06\, seen from Dhaka\, BD.\nThe Moon is 35° up in the ESE · dark sky. Bi
+ noculars show it.\nEvery occultation this month\, for anywhere: https://oc
+ cult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

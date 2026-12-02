@@ -10,32 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Asia/Shanghai
 BEGIN:VEVENT
-UID:star-db943af6037b-taian-cn@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261124T094551Z
-DTEND:20261124T094751Z
-SUMMARY:The Moon hides Maia (20 Tau) · mag 3.9
-DESCRIPTION:Maia (20 Tau) (magnitude 3.9) disappears at 17:45:51 at the dar
- k limb CST\, seen from Tai’an\, CN.\nThe Moon is 14° up in the ENE · d
- usk. Binoculars show it.\nEvery occultation this month\, for anywhere: htt
- ps://occult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:star-db90bc87e44c-taian-cn@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261124T100808Z
-DTEND:20261124T101008Z
-SUMMARY:The Moon hides Electra (17 Tau) · mag 3.7
-DESCRIPTION:Electra (17 Tau) (magnitude 3.7) reappears at 18:08:08 at the d
- ark limb CST\, seen from Tai’an\, CN.\nThe Moon is 18° up in the ENE ·
-  dark sky. Binoculars show it.\nEvery occultation this month\, for anywher
- e: https://occult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:star-87ff404a0e96-taian-cn@occult.alokm.com
 DTSTAMP:20261101T000000Z
 DTSTART:20261127T171224Z
@@ -387,6 +361,58 @@ DESCRIPTION:48 Gem (magnitude 5.8) reappears at 04:41:11 at the dark limb C
  Binoculars show it.\nEvery occultation this month\, for anywhere: https://
  occult.alokm.com/moon-stars-2027-10
 URL:https://occult.alokm.com/moon-stars-2027-10
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-8e2ab463530d-taian-cn@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271114T191442Z
+DTEND:20271114T191642Z
+SUMMARY:The Moon hides Electra (17 Tau) · mag 3.7
+DESCRIPTION:Electra (17 Tau) (magnitude 3.7) reappears at 03:14:42 at the d
+ ark limb CST\, seen from Tai’an\, CN.\nThe Moon is 52° up in the W · d
+ ark sky. Binoculars show it.\nEvery occultation this month\, for anywhere:
+  https://occult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-c9c01a3c412b-taian-cn@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271114T194040Z
+DTEND:20271114T194240Z
+SUMMARY:The Moon hides Taygeta (19 Tau) · mag 4.3
+DESCRIPTION:Taygeta (19 Tau) (magnitude 4.3) reappears at 03:40:40 at the d
+ ark limb CST\, seen from Tai’an\, CN.\nThe Moon is 47° up in the W · d
+ ark sky. Binoculars show it.\nEvery occultation this month\, for anywhere:
+  https://occult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-69e1e8ff17d5-taian-cn@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271114T200236Z
+DTEND:20271114T200436Z
+SUMMARY:The Moon hides Maia (20 Tau) · mag 3.9
+DESCRIPTION:Maia (20 Tau) (magnitude 3.9) reappears at 04:02:36 at the dark
+  limb CST\, seen from Tai’an\, CN.\nThe Moon is 42° up in the W · dark
+  sky. Binoculars show it.\nEvery occultation this month\, for anywhere: ht
+ tps://occult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-bb6815013263-taian-cn@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271121T212836Z
+DTEND:20271121T213036Z
+SUMMARY:The Moon hides 35 Sex · mag 6.1
+DESCRIPTION:35 Sex (magnitude 6.1) reappears at 05:28:36 at the dark limb C
+ ST\, seen from Tai’an\, CN.\nThe Moon is 53° up in the SE · dark sky. 
+ Binoculars show it.\nEvery occultation this month\, for anywhere: https://
+ occult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

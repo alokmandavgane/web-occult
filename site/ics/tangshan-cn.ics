@@ -10,32 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Asia/Shanghai
 BEGIN:VEVENT
-UID:star-10420ebf747d-tangshan-cn@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261124T092323Z
-DTEND:20261124T092523Z
-SUMMARY:The Moon hides Electra (17 Tau) · mag 3.7
-DESCRIPTION:Electra (17 Tau) (magnitude 3.7) disappears at 17:23:23 at the 
- dark limb CST\, seen from Tangshan\, CN.\nThe Moon is 12° up in the ENE 
- · dusk. Binoculars show it.\nEvery occultation this month\, for anywhere:
-  https://occult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:star-c874ad0839c4-tangshan-cn@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261124T095106Z
-DTEND:20261124T095306Z
-SUMMARY:The Moon hides Maia (20 Tau) · mag 3.9
-DESCRIPTION:Maia (20 Tau) (magnitude 3.9) disappears at 17:51:06 at the dar
- k limb CST\, seen from Tangshan\, CN.\nThe Moon is 17° up in the ENE · d
- ark sky. Binoculars show it.\nEvery occultation this month\, for anywhere:
-  https://occult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:star-9f4fca9e12b9-tangshan-cn@occult.alokm.com
 DTSTAMP:20261201T000000Z
 DTSTART:20261216T103544Z
@@ -347,6 +321,72 @@ DESCRIPTION:48 Gem (magnitude 5.8) reappears at 04:37:52 at the dark limb C
  Binoculars show it.\nEvery occultation this month\, for anywhere: https://
  occult.alokm.com/moon-stars-2027-10
 URL:https://occult.alokm.com/moon-stars-2027-10
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-2dad8254e439-tangshan-cn@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271114T192124Z
+DTEND:20271114T192324Z
+SUMMARY:The Moon hides Electra (17 Tau) · mag 3.7
+DESCRIPTION:Electra (17 Tau) (magnitude 3.7) reappears at 03:21:24 at the d
+ ark limb CST\, seen from Tangshan\, CN.\nThe Moon is 49° up in the W · d
+ ark sky. Binoculars show it.\nEvery occultation this month\, for anywhere:
+  https://occult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-4668c8ef9d4f-tangshan-cn@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271114T193307Z
+DTEND:20271114T193507Z
+SUMMARY:The Moon hides Taygeta (19 Tau) · mag 4.3
+DESCRIPTION:Taygeta (19 Tau) (magnitude 4.3) reappears at 03:33:07 at the d
+ ark limb CST\, seen from Tangshan\, CN.\nThe Moon is 47° up in the W · d
+ ark sky. Binoculars show it.\nEvery occultation this month\, for anywhere:
+  https://occult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-36fd6f7ad0d2-tangshan-cn@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271114T195211Z
+DTEND:20271114T203057Z
+SUMMARY:The Moon hides Alcyone (η Tau) · mag 2.8
+DESCRIPTION:Alcyone (η Tau) (magnitude 2.8) disappears at 03:52:11 at the 
+ dark limb and reappears at 04:30:57 at the dark limb CST\, seen from Tangs
+ han\, CN.\nThe Moon is 43° up in the W · dark sky. Binoculars show it.\n
+ Every occultation this month\, for anywhere: https://occult.alokm.com/moon
+ -stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-878947f2cdf3-tangshan-cn@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271114T195911Z
+DTEND:20271114T200111Z
+SUMMARY:The Moon hides Maia (20 Tau) · mag 3.9
+DESCRIPTION:Maia (20 Tau) (magnitude 3.9) reappears at 03:59:11 at the dark
+  limb CST\, seen from Tangshan\, CN.\nThe Moon is 42° up in the W · dark
+  sky. Binoculars show it.\nEvery occultation this month\, for anywhere: ht
+ tps://occult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-bb44b01b7bf2-tangshan-cn@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271121T211345Z
+DTEND:20271121T211545Z
+SUMMARY:The Moon hides 35 Sex · mag 6.1
+DESCRIPTION:35 Sex (magnitude 6.1) reappears at 05:13:45 at the dark limb C
+ ST\, seen from Tangshan\, CN.\nThe Moon is 49° up in the SE · dark sky. 
+ Binoculars show it.\nEvery occultation this month\, for anywhere: https://
+ occult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

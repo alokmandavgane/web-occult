@@ -10,32 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:America/Argentina/Buenos_Aires
 BEGIN:VEVENT
-UID:star-e9dd63d4d99e-buenos-aires-ar@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261119T235036Z
-DTEND:20261119T235236Z
-SUMMARY:The Moon hides λ Psc · mag 4.5
-DESCRIPTION:λ Psc (magnitude 4.5) disappears at 20:50:36 at the dark limb 
- -03\, seen from Buenos Aires\, AR.\nThe Moon is 54° up in the N · dark s
- ky. Binoculars show it.\nEvery occultation this month\, for anywhere: http
- s://occult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:star-3f81231e2f10-buenos-aires-ar@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261122T054737Z
-DTEND:20261122T054937Z
-SUMMARY:The Moon hides η Psc · mag 3.8
-DESCRIPTION:η Psc (magnitude 3.8) disappears at 02:47:37 at the dark limb 
- -03\, seen from Buenos Aires\, AR.\nThe Moon is 9° up in the WNW · dark 
- sky. Binoculars show it.\nEvery occultation this month\, for anywhere: htt
- ps://occult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:star-85fbc23b6f8e-buenos-aires-ar@occult.alokm.com
 DTSTAMP:20261201T000000Z
 DTSTART:20261220T034634Z
@@ -414,6 +388,32 @@ DESCRIPTION:76 Leo (magnitude 5.9) reappears at 04:37:06 at the dark limb -
  . Binoculars show it.\nEvery occultation this month\, for anywhere: https:
  //occult.alokm.com/moon-stars-2027-10
 URL:https://occult.alokm.com/moon-stars-2027-10
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-0344005cb19c-buenos-aires-ar@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271108T000909Z
+DTEND:20271108T001109Z
+SUMMARY:The Moon hides θ Aqr · mag 4.3
+DESCRIPTION:θ Aqr (magnitude 4.3) disappears at 21:09:09 at the dark limb 
+ -03\, seen from Buenos Aires\, AR.\nThe Moon is 59° up in the NNW · dark
+  sky. Binoculars show it.\nEvery occultation this month\, for anywhere: ht
+ tps://occult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-7d92c69c1dcb-buenos-aires-ar@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271110T013035Z
+DTEND:20271110T013235Z
+SUMMARY:The Moon hides 19 Psc · mag 5.0
+DESCRIPTION:19 Psc (magnitude 5.0) disappears at 22:30:35 at the dark limb 
+ -03\, seen from Buenos Aires\, AR.\nThe Moon is 49° up in the NNW · dark
+  sky. Binoculars show it.\nEvery occultation this month\, for anywhere: ht
+ tps://occult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

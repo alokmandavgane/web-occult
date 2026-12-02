@@ -10,32 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Asia/Shanghai
 BEGIN:VEVENT
-UID:star-13f74412a43f-minhang-cn@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261124T093740Z
-DTEND:20261124T093940Z
-SUMMARY:The Moon hides Maia (20 Tau) · mag 3.9
-DESCRIPTION:Maia (20 Tau) (magnitude 3.9) disappears at 17:37:40 at the dar
- k limb CST\, seen from Minhang\, CN.\nThe Moon is 14° up in the ENE · du
- sk. Binoculars show it.\nEvery occultation this month\, for anywhere: http
- s://occult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:star-32717a0811b2-minhang-cn@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261124T095730Z
-DTEND:20261124T095930Z
-SUMMARY:The Moon hides Electra (17 Tau) · mag 3.7
-DESCRIPTION:Electra (17 Tau) (magnitude 3.7) reappears at 17:57:30 at the d
- ark limb CST\, seen from Minhang\, CN.\nThe Moon is 18° up in the ENE · 
- dark sky. Binoculars show it.\nEvery occultation this month\, for anywhere
- : https://occult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:star-1d2b89da8091-minhang-cn@occult.alokm.com
 DTSTAMP:20261101T000000Z
 DTSTART:20261127T173506Z
@@ -362,6 +336,59 @@ DESCRIPTION:48 Gem (magnitude 5.8) reappears at 04:55:13 at the dark limb C
  Binoculars show it.\nEvery occultation this month\, for anywhere: https://
  occult.alokm.com/moon-stars-2027-10
 URL:https://occult.alokm.com/moon-stars-2027-10
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-5d7fa7a65725-minhang-cn@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271101T020022Z
+DTEND:20271101T020222Z
+SUMMARY:The Moon hides Antares (α Sco) · mag 1.0
+DESCRIPTION:Antares (α Sco) (magnitude 1.0) reappears at 10:00:22 at the b
+ right limb CST\, seen from Minhang\, CN.\nThe Moon is 11° up in the SE ·
+  daylight\, Sun +39°. Binoculars show it.\nEvery occultation this month\,
+  for anywhere: https://occult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-638cbc758792-minhang-cn@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271114T195320Z
+DTEND:20271114T195520Z
+SUMMARY:The Moon hides Taygeta (19 Tau) · mag 4.3
+DESCRIPTION:Taygeta (19 Tau) (magnitude 4.3) reappears at 03:53:20 at the d
+ ark limb CST\, seen from Minhang\, CN.\nThe Moon is 40° up in the W · da
+ rk sky. Binoculars show it.\nEvery occultation this month\, for anywhere: 
+ https://occult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-062aa3655dda-minhang-cn@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271114T201103Z
+DTEND:20271114T201303Z
+SUMMARY:The Moon hides Maia (20 Tau) · mag 3.9
+DESCRIPTION:Maia (20 Tau) (magnitude 3.9) reappears at 04:11:03 at the dark
+  limb CST\, seen from Minhang\, CN.\nThe Moon is 37° up in the W · dark 
+ sky. Binoculars show it.\nEvery occultation this month\, for anywhere: htt
+ ps://occult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-a2057605176d-minhang-cn@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271117T132833Z
+DTEND:20271117T140327Z
+SUMMARY:The Moon hides ε Gem · mag 3.2
+DESCRIPTION:ε Gem (magnitude 3.2) disappears at 21:28:33 at the bright lim
+ b and reappears at 22:03:27 at the dark limb CST\, seen from Minhang\, CN.
+ \nThe Moon is 20° up in the ENE · dark sky. Binoculars show it.\nEvery o
+ ccultation this month\, for anywhere: https://occult.alokm.com/moon-stars-
+ 2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

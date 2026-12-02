@@ -10,50 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Asia/Kathmandu
 BEGIN:VEVENT
-UID:ast-2026-11-20-1574-meyer-317888-kathmandu-np@occult.alokm.com
-DTSTAMP:20260916T023050Z
-DTSTART:20261120T184022Z
-DTEND:20261120T185022Z
-SUMMARY:(1574) Meyer hides a mag 12.6 star · 79% chance
-DESCRIPTION:(1574) Meyer hides a magnitude 12.6 star\, seen from Kathmandu\
- , NP.\nYou're inside the path\, 13 km from the centre line. The star vanis
- hes for up to 3.3 s.\nChance of an occultation here: 79%\, allowing for th
- e path's 1σ of 18 km.\nClosest approach 00:30:22 +0545\, give or take 2 s
- . The star is 80° up in the WSW · dark sky.\nIt fades 2.4 magnitudes for
-  up to 3.8 s on the centre line\, and the path is 58 km wide\, give or tak
- e 18 km.\nThe map\, the finder chart and the path as KML: https://occult.a
- lokm.com/asteroid?e=2026-11-20-1574-meyer-317888
-URL:https://occult.alokm.com/asteroid?e=2026-11-20-1574-meyer-317888
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:(1574) Meyer hides a mag 12.6 star · 79% chance
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:ast-2026-11-23-762-pulcova-301888-kathmandu-np@occult.alokm.com
-DTSTAMP:20260916T023050Z
-DTSTART:20261123T164447Z
-DTEND:20261123T165447Z
-SUMMARY:(762) Pulcova hides a mag 12.1 star · >99% chance
-DESCRIPTION:(762) Pulcova hides a magnitude 12.1 star\, seen from Kathmandu
- \, NP.\nYou're inside the path\, 15 km from the centre line. The star vani
- shes for up to 10.9 s.\nChance of an occultation here: >99%\, allowing for
-  the path's 1σ of 15 km.\nClosest approach 22:34:47 +0545\, give or take 
- 1 s. The star is 81° up in the NNE · dark sky.\nIt fades 1.2 magnitudes 
- for up to 11.4 s on the centre line\, and the path is 147 km wide\, give o
- r take 15 km.\nThe map\, the finder chart and the path as KML: https://occ
- ult.alokm.com/asteroid?e=2026-11-23-762-pulcova-301888
-URL:https://occult.alokm.com/asteroid?e=2026-11-23-762-pulcova-301888
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:(762) Pulcova hides a mag 12.1 star · >99% chance
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:star-8935a9a9e12f-kathmandu-np@occult.alokm.com
 DTSTAMP:20261101T000000Z
 DTSTART:20261127T163417Z
@@ -935,6 +891,84 @@ DESCRIPTION:π2 Cnc (magnitude 5.4) reappears at 05:28:23 at the dark limb
   Binoculars show it.\nEvery occultation this month\, for anywhere: https:/
  /occult.alokm.com/moon-stars-2027-10
 URL:https://occult.alokm.com/moon-stars-2027-10
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-305c661590db-kathmandu-np@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271102T132250Z
+DTEND:20271102T132450Z
+SUMMARY:The Moon hides HR 6621 · mag 6.3
+DESCRIPTION:HR 6621 (magnitude 6.3) disappears at 19:07:50 at the dark limb
+  +0545\, seen from Kathmandu\, NP.\nThe Moon is 10° up in the SW · dark 
+ sky. Binoculars show it.\nEvery occultation this month\, for anywhere: htt
+ ps://occult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-9c3ef504f3e1-kathmandu-np@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271106T155932Z
+DTEND:20271106T160132Z
+SUMMARY:The Moon hides 29 Cap · mag 5.3
+DESCRIPTION:29 Cap (magnitude 5.3) disappears at 21:44:32 at the dark limb 
+ +0545\, seen from Kathmandu\, NP.\nThe Moon is 24° up in the SW · dark s
+ ky. Binoculars show it.\nEvery occultation this month\, for anywhere: http
+ s://occult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-3a285230a91b-kathmandu-np@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271114T184437Z
+DTEND:20271114T184637Z
+SUMMARY:The Moon hides Taygeta (19 Tau) · mag 4.3
+DESCRIPTION:Taygeta (19 Tau) (magnitude 4.3) reappears at 00:29:37 at the d
+ ark limb +0545\, seen from Kathmandu\, NP.\nThe Moon is 86° up in the SW 
+ · dark sky. Binoculars show it.\nEvery occultation this month\, for anywh
+ ere: https://occult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-042c325ed361-kathmandu-np@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271114T185833Z
+DTEND:20271114T190033Z
+SUMMARY:The Moon hides Maia (20 Tau) · mag 3.9
+DESCRIPTION:Maia (20 Tau) (magnitude 3.9) reappears at 00:43:33 at the dark
+  limb +0545\, seen from Kathmandu\, NP.\nThe Moon is 83° up in the WSW ·
+  dark sky. Binoculars show it.\nEvery occultation this month\, for anywher
+ e: https://occult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-4cd7fb77f19e-kathmandu-np@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271117T233350Z
+DTEND:20271117T233550Z
+SUMMARY:The Moon hides ω Gem · mag 5.2
+DESCRIPTION:ω Gem (magnitude 5.2) reappears at 05:18:50 at the dark limb +
+ 0545\, seen from Kathmandu\, NP.\nThe Moon is 64° up in the W · dark sky
+ . Binoculars show it.\nEvery occultation this month\, for anywhere: https:
+ //occult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-d7ece0f57256-kathmandu-np@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271121T210259Z
+DTEND:20271121T210459Z
+SUMMARY:The Moon hides 35 Sex · mag 6.1
+DESCRIPTION:35 Sex (magnitude 6.1) reappears at 02:47:59 at the dark limb +
+ 0545\, seen from Kathmandu\, NP.\nThe Moon is 29° up in the E · dark sky
+ . Binoculars show it.\nEvery occultation this month\, for anywhere: https:
+ //occult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

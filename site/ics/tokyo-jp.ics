@@ -10,47 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Asia/Tokyo
 BEGIN:VEVENT
-UID:star-cb3af1ff460c-tokyo-jp@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261124T092825Z
-DTEND:20261124T095839Z
-SUMMARY:The Moon hides Electra (17 Tau) · mag 3.7
-DESCRIPTION:Electra (17 Tau) (magnitude 3.7) disappears at 18:28:25 at the 
- dark limb and reappears at 18:58:39 at the dark limb JST\, seen from Tokyo
- \, JP.\nThe Moon is 29° up in the E · dark sky. Binoculars show it.\nEve
- ry occultation this month\, for anywhere: https://occult.alokm.com/moon-st
- ars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:star-da4579a5baaf-tokyo-jp@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261124T093621Z
-DTEND:20261124T093821Z
-SUMMARY:The Moon hides Taygeta (19 Tau) · mag 4.3
-DESCRIPTION:Taygeta (19 Tau) (magnitude 4.3) disappears at 18:36:21 at the 
- dark limb JST\, seen from Tokyo\, JP.\nThe Moon is 30° up in the E · dar
- k sky. Binoculars show it.\nEvery occultation this month\, for anywhere: h
- ttps://occult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:star-0b0361b04210-tokyo-jp@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261124T094639Z
-DTEND:20261124T104439Z
-SUMMARY:The Moon hides Maia (20 Tau) · mag 3.9
-DESCRIPTION:Maia (20 Tau) (magnitude 3.9) disappears at 18:46:39 at the dar
- k limb and reappears at 19:44:39 at the dark limb JST\, seen from Tokyo\, 
- JP.\nThe Moon is 32° up in the E · dark sky. Binoculars show it.\nEvery 
- occultation this month\, for anywhere: https://occult.alokm.com/moon-stars
- -2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:star-afff402629f6-tokyo-jp@occult.alokm.com
 DTSTAMP:20261201T000000Z
 DTSTART:20261229T172740Z
@@ -348,6 +307,59 @@ DESCRIPTION:ω Gem (magnitude 5.2) reappears at 00:40:45 at the dark limb J
  culars show it.\nEvery occultation this month\, for anywhere: https://occu
  lt.alokm.com/moon-stars-2027-10
 URL:https://occult.alokm.com/moon-stars-2027-10
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-d740a0e8c58c-tokyo-jp@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271114T194729Z
+DTEND:20271114T194929Z
+SUMMARY:The Moon hides Electra (17 Tau) · mag 3.7
+DESCRIPTION:Electra (17 Tau) (magnitude 3.7) reappears at 04:47:29 at the d
+ ark limb JST\, seen from Tokyo\, JP.\nThe Moon is 27° up in the WNW · da
+ rk sky. Binoculars show it.\nEvery occultation this month\, for anywhere: 
+ https://occult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-ae987fa93373-tokyo-jp@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271114T200612Z
+DTEND:20271114T200812Z
+SUMMARY:The Moon hides Alcyone (η Tau) · mag 2.8
+DESCRIPTION:Alcyone (η Tau) (magnitude 2.8) disappears at 05:06:12 at the 
+ bright limb JST\, seen from Tokyo\, JP.\nThe Moon is 23° up in the WNW ·
+  dark sky. Binoculars show it.\nEvery occultation this month\, for anywher
+ e: https://occult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-5098b288230a-tokyo-jp@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271114T201526Z
+DTEND:20271114T201726Z
+SUMMARY:The Moon hides Maia (20 Tau) · mag 3.9
+DESCRIPTION:Maia (20 Tau) (magnitude 3.9) reappears at 05:15:26 at the dark
+  limb JST\, seen from Tokyo\, JP.\nThe Moon is 22° up in the WNW · dark 
+ sky. Binoculars show it.\nEvery occultation this month\, for anywhere: htt
+ ps://occult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-4f682afb3bbc-tokyo-jp@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271117T133803Z
+DTEND:20271117T142740Z
+SUMMARY:The Moon hides ε Gem · mag 3.2
+DESCRIPTION:ε Gem (magnitude 3.2) disappears at 22:38:03 at the bright lim
+ b and reappears at 23:27:40 at the dark limb JST\, seen from Tokyo\, JP.\n
+ The Moon is 37° up in the E · dark sky. Binoculars show it.\nEvery occul
+ tation this month\, for anywhere: https://occult.alokm.com/moon-stars-2027
+ -11
+URL:https://occult.alokm.com/moon-stars-2027-11
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

@@ -10,20 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Asia/Shanghai
 BEGIN:VEVENT
-UID:star-73ecbeb6c800-luliang-cn@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261124T102755Z
-DTEND:20261124T104836Z
-SUMMARY:The Moon hides Alcyone (η Tau) · mag 2.8
-DESCRIPTION:Alcyone (η Tau) (magnitude 2.8) disappears at 18:27:55 at the 
- dark limb and reappears at 18:48:36 at the dark limb CST\, seen from Lüli
- ang\, CN.\nThe Moon is 18° up in the ENE · dark sky. Binoculars show it.
- \nEvery occultation this month\, for anywhere: https://occult.alokm.com/mo
- on-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:star-c50d08724716-luliang-cn@occult.alokm.com
 DTSTAMP:20261201T000000Z
 DTSTART:20261229T170558Z
@@ -348,6 +334,58 @@ DESCRIPTION:48 Gem (magnitude 5.8) reappears at 04:28:02 at the dark limb C
   Binoculars show it.\nEvery occultation this month\, for anywhere: https:/
  /occult.alokm.com/moon-stars-2027-10
 URL:https://occult.alokm.com/moon-stars-2027-10
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-794250570755-luliang-cn@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271114T190553Z
+DTEND:20271114T190753Z
+SUMMARY:The Moon hides Electra (17 Tau) · mag 3.7
+DESCRIPTION:Electra (17 Tau) (magnitude 3.7) reappears at 03:05:53 at the d
+ ark limb CST\, seen from Lüliang\, CN.\nThe Moon is 58° up in the WSW ·
+  dark sky. Binoculars show it.\nEvery occultation this month\, for anywher
+ e: https://occult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-44a91e73e4da-luliang-cn@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271114T193054Z
+DTEND:20271114T193254Z
+SUMMARY:The Moon hides Taygeta (19 Tau) · mag 4.3
+DESCRIPTION:Taygeta (19 Tau) (magnitude 4.3) reappears at 03:30:54 at the d
+ ark limb CST\, seen from Lüliang\, CN.\nThe Moon is 53° up in the W · d
+ ark sky. Binoculars show it.\nEvery occultation this month\, for anywhere:
+  https://occult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-aaa5ed65f2ca-luliang-cn@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271114T195403Z
+DTEND:20271114T195603Z
+SUMMARY:The Moon hides Maia (20 Tau) · mag 3.9
+DESCRIPTION:Maia (20 Tau) (magnitude 3.9) reappears at 03:54:03 at the dark
+  limb CST\, seen from Lüliang\, CN.\nThe Moon is 49° up in the W · dark
+  sky. Binoculars show it.\nEvery occultation this month\, for anywhere: ht
+ tps://occult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-406fd5302017-luliang-cn@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271121T212212Z
+DTEND:20271121T212412Z
+SUMMARY:The Moon hides 35 Sex · mag 6.1
+DESCRIPTION:35 Sex (magnitude 6.1) reappears at 05:22:12 at the dark limb C
+ ST\, seen from Lüliang\, CN.\nThe Moon is 48° up in the SE · dark sky. 
+ Binoculars show it.\nEvery occultation this month\, for anywhere: https://
+ occult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

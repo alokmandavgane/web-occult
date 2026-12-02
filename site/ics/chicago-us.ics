@@ -10,19 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:America/Chicago
 BEGIN:VEVENT
-UID:star-874858ed8a82-chicago-us@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261124T121357Z
-DTEND:20261124T121557Z
-SUMMARY:The Moon hides Maia (20 Tau) · mag 3.9
-DESCRIPTION:Maia (20 Tau) (magnitude 3.9) disappears at 06:13:57 at the dar
- k limb CST\, seen from Chicago\, US.\nThe Moon is 7° up in the WNW · dus
- k. Binoculars show it.\nEvery occultation this month\, for anywhere: https
- ://occult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:star-1b72b95390c0-chicago-us@occult.alokm.com
 DTSTAMP:20261201T000000Z
 DTSTART:20261216T010159Z
@@ -363,6 +350,45 @@ DESCRIPTION:ε Gem (magnitude 3.2) disappears at 02:59:03 at the bright lim
  ccultation this month\, for anywhere: https://occult.alokm.com/moon-stars-
  2027-10
 URL:https://occult.alokm.com/moon-stars-2027-10
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-66baa9b03b70-chicago-us@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271106T012716Z
+DTEND:20271106T012916Z
+SUMMARY:The Moon hides HR 7964 · mag 6.2
+DESCRIPTION:HR 7964 (magnitude 6.2) disappears at 20:27:16 at the dark limb
+  CDT\, seen from Chicago\, US.\nThe Moon is 25° up in the SSW · dark sky
+ . Binoculars show it.\nEvery occultation this month\, for anywhere: https:
+ //occult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-52a30f8eb76e-chicago-us@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271119T110844Z
+DTEND:20271119T111044Z
+SUMMARY:The Moon hides θ Cnc · mag 5.3
+DESCRIPTION:θ Cnc (magnitude 5.3) reappears at 05:08:44 at the dark limb C
+ ST\, seen from Chicago\, US.\nThe Moon is 65° up in the SSW · dark sky. 
+ Binoculars show it.\nEvery occultation this month\, for anywhere: https://
+ occult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-4baf0eca37e8-chicago-us@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271122T074229Z
+DTEND:20271122T074429Z
+SUMMARY:The Moon hides 65 Leo · mag 5.5
+DESCRIPTION:65 Leo (magnitude 5.5) reappears at 01:42:29 at the dark limb C
+ ST\, seen from Chicago\, US.\nThe Moon is 10° up in the E · dark sky. Bi
+ noculars show it.\nEvery occultation this month\, for anywhere: https://oc
+ cult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

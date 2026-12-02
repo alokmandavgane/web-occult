@@ -10,19 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Asia/Manila
 BEGIN:VEVENT
-UID:star-4a7008cbf147-taguig-ph@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261124T100419Z
-DTEND:20261124T100619Z
-SUMMARY:The Moon hides Maia (20 Tau) · mag 3.9
-DESCRIPTION:Maia (20 Tau) (magnitude 3.9) reappears at 18:04:19 at the dark
-  limb PST\, seen from Taguig\, PH.\nThe Moon is 14° up in the ENE · dusk
- . Binoculars show it.\nEvery occultation this month\, for anywhere: https:
- //occult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:star-0f4784742879-taguig-ph@occult.alokm.com
 DTSTAMP:20261101T000000Z
 DTSTART:20261127T174157Z
@@ -400,6 +387,61 @@ DESCRIPTION:λ Psc (magnitude 4.5) disappears at 21:57:39 at the dark limb
  Binoculars show it.\nEvery occultation this month\, for anywhere: https://
  occult.alokm.com/moon-stars-2027-10
 URL:https://occult.alokm.com/moon-stars-2027-10
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-fa4b9d0995d6-taguig-ph@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271101T005705Z
+DTEND:20271101T015906Z
+SUMMARY:The Moon hides Antares (α Sco) · mag 1.0
+DESCRIPTION:Antares (α Sco) (magnitude 1.0) disappears at 08:57:05 at the 
+ dark limb and reappears at 09:59:06 at the bright limb PST\, seen from Tag
+ uig\, PH.\nThe Moon is 9° up in the ESE · daylight\, Sun +41°. Binocula
+ rs show it.\nEvery occultation this month\, for anywhere: https://occult.a
+ lokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-0a26d59a74ab-taguig-ph@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271114T190137Z
+DTEND:20271114T194941Z
+SUMMARY:The Moon hides Taygeta (19 Tau) · mag 4.3
+DESCRIPTION:Taygeta (19 Tau) (magnitude 4.3) disappears at 03:01:37 at the 
+ dark limb and reappears at 03:49:41 at the dark limb PST\, seen from Tagui
+ g\, PH.\nThe Moon is 48° up in the WNW · dark sky. Binoculars show it.\n
+ Every occultation this month\, for anywhere: https://occult.alokm.com/moon
+ -stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-f1b5acbc12d5-taguig-ph@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271117T130454Z
+DTEND:20271117T140411Z
+SUMMARY:The Moon hides ε Gem · mag 3.2
+DESCRIPTION:ε Gem (magnitude 3.2) disappears at 21:04:54 at the bright lim
+ b and reappears at 22:04:11 at the dark limb PST\, seen from Taguig\, PH.\
+ nThe Moon is 8° up in the ENE · dark sky. Binoculars show it.\nEvery occ
+ ultation this month\, for anywhere: https://occult.alokm.com/moon-stars-20
+ 27-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-54df7632c1f1-taguig-ph@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271120T182918Z
+DTEND:20271120T183118Z
+SUMMARY:The Moon hides 18 Leo · mag 5.7
+DESCRIPTION:18 Leo (magnitude 5.7) reappears at 02:29:18 at the dark limb P
+ ST\, seen from Taguig\, PH.\nThe Moon is 42° up in the E · dark sky. Bin
+ oculars show it.\nEvery occultation this month\, for anywhere: https://occ
+ ult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

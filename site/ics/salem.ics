@@ -10,28 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Asia/Kolkata
 BEGIN:VEVENT
-UID:ast-2026-11-21-59-elpis-158080-salem@occult.alokm.com
-DTSTAMP:20260916T023050Z
-DTSTART:20261121T201341Z
-DTEND:20261121T202341Z
-SUMMARY:(59) Elpis hides a mag 12.6 star · 68% chance
-DESCRIPTION:(59) Elpis hides a magnitude 12.6 star\, seen from Salem.\nYou'
- re inside the path\, 70 km from the centre line. The star vanishes for up 
- to 12.0 s.\nChance of an occultation here: 68%\, allowing for the path's 1
- σ of 29 km.\nClosest approach 01:48:41 IST\, give or take 2 s. The star i
- s 79° up in the E · dark sky.\nIt fades 0.5 magnitudes for up to 23.4 s 
- on the centre line\, and the path is 165 km wide\, give or take 29 km.\nTh
- e map\, the finder chart and the path as KML: https://occult.alokm.com/ast
- eroid?e=2026-11-21-59-elpis-158080
-URL:https://occult.alokm.com/asteroid?e=2026-11-21-59-elpis-158080
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:(59) Elpis hides a mag 12.6 star · 68% chance
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:star-d0fbd8debe71-salem@occult.alokm.com
 DTSTAMP:20261101T000000Z
 DTSTART:20261127T163639Z
@@ -1041,6 +1019,45 @@ DESCRIPTION:48 Gem (magnitude 5.8) reappears at 00:48:49 at the dark limb I
  ars show it.\nEvery occultation this month\, for anywhere: https://occult.
  alokm.com/moon-stars-2027-10
 URL:https://occult.alokm.com/moon-stars-2027-10
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-6b701e402a03-salem@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271102T132032Z
+DTEND:20271102T132232Z
+SUMMARY:The Moon hides HR 6621 · mag 6.3
+DESCRIPTION:HR 6621 (magnitude 6.3) disappears at 18:50:32 at the dark limb
+  IST\, seen from Salem.\nThe Moon is 26° up in the SW · dark sky. Binocu
+ lars show it.\nEvery occultation this month\, for anywhere: https://occult
+ .alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-5f4ecb3f9ef6-salem@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271106T160024Z
+DTEND:20271106T160224Z
+SUMMARY:The Moon hides 29 Cap · mag 5.3
+DESCRIPTION:29 Cap (magnitude 5.3) disappears at 21:30:24 at the dark limb 
+ IST\, seen from Salem.\nThe Moon is 38° up in the WSW · dark sky. Binocu
+ lars show it.\nEvery occultation this month\, for anywhere: https://occult
+ .alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-2a2916a787b4-salem@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271114T175924Z
+DTEND:20271114T180124Z
+SUMMARY:The Moon hides Taygeta (19 Tau) · mag 4.3
+DESCRIPTION:Taygeta (19 Tau) (magnitude 4.3) reappears at 23:29:24 at the d
+ ark limb IST\, seen from Salem.\nThe Moon is 70° up in the NE · dark sky
+ . Binoculars show it.\nEvery occultation this month\, for anywhere: https:
+ //occult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

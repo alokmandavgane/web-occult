@@ -10,28 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Asia/Kolkata
 BEGIN:VEVENT
-UID:ast-2026-11-22-529-preziosa-127424-haridwar@occult.alokm.com
-DTSTAMP:20260916T023050Z
-DTSTART:20261122T134312Z
-DTEND:20261122T135312Z
-SUMMARY:(529) Preziosa hides a mag 12.0 star · 43% chance
-DESCRIPTION:(529) Preziosa hides a magnitude 12.0 star\, seen from Haridwar
- .\nYou're inside the path\, 6 km from the centre line. The star vanishes f
- or up to 0.9 s.\nChance of an occultation here: 43%\, allowing for the pat
- h's 1σ of 28 km.\nClosest approach 19:18:12 IST\, give or take 1 s. The s
- tar is 18° up in the SW · dark sky.\nIt fades 3.8 magnitudes for up to 1
- .0 s on the centre line\, and the path is 32 km wide\, give or take 28 km.
- \nThe map\, the finder chart and the path as KML: https://occult.alokm.com
- /asteroid?e=2026-11-22-529-preziosa-127424
-URL:https://occult.alokm.com/asteroid?e=2026-11-22-529-preziosa-127424
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:(529) Preziosa hides a mag 12.0 star · 43% chance
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:star-c3ea22ab57a4-haridwar@occult.alokm.com
 DTSTAMP:20261101T000000Z
 DTSTART:20261128T202834Z
@@ -997,6 +975,110 @@ DESCRIPTION:π2 Cnc (magnitude 5.4) reappears at 04:59:09 at the dark limb
  oculars show it.\nEvery occultation this month\, for anywhere: https://occ
  ult.alokm.com/moon-stars-2027-10
 URL:https://occult.alokm.com/moon-stars-2027-10
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-3109bb5b023a-haridwar@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271102T131952Z
+DTEND:20271102T132152Z
+SUMMARY:The Moon hides HR 6621 · mag 6.3
+DESCRIPTION:HR 6621 (magnitude 6.3) disappears at 18:49:52 at the dark limb
+  IST\, seen from Haridwar.\nThe Moon is 14° up in the SW · dark sky. Bin
+ oculars show it.\nEvery occultation this month\, for anywhere: https://occ
+ ult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-18ecda1f20f8-haridwar@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271106T155218Z
+DTEND:20271106T155418Z
+SUMMARY:The Moon hides 29 Cap · mag 5.3
+DESCRIPTION:29 Cap (magnitude 5.3) disappears at 21:22:18 at the dark limb 
+ IST\, seen from Haridwar.\nThe Moon is 29° up in the SW · dark sky. Bino
+ culars show it.\nEvery occultation this month\, for anywhere: https://occu
+ lt.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-036380842d72-haridwar@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271114T174619Z
+DTEND:20271114T174819Z
+SUMMARY:The Moon hides Electra (17 Tau) · mag 3.7
+DESCRIPTION:Electra (17 Tau) (magnitude 3.7) reappears at 23:16:19 at the d
+ ark limb IST\, seen from Haridwar.\nThe Moon is 73° up in the ESE · dark
+  sky. Binoculars show it.\nEvery occultation this month\, for anywhere: ht
+ tps://occult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-b088892aa4de-haridwar@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271114T182657Z
+DTEND:20271114T182857Z
+SUMMARY:The Moon hides Taygeta (19 Tau) · mag 4.3
+DESCRIPTION:Taygeta (19 Tau) (magnitude 4.3) reappears at 23:56:57 at the d
+ ark limb IST\, seen from Haridwar.\nThe Moon is 81° up in the ESE · dark
+  sky. Binoculars show it.\nEvery occultation this month\, for anywhere: ht
+ tps://occult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-93721db6d62b-haridwar@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271114T184626Z
+DTEND:20271114T184826Z
+SUMMARY:The Moon hides Maia (20 Tau) · mag 3.9
+DESCRIPTION:Maia (20 Tau) (magnitude 3.9) reappears at 00:16:26 at the dark
+  limb IST\, seen from Haridwar.\nThe Moon is 84° up in the SSE · dark sk
+ y. Binoculars show it.\nEvery occultation this month\, for anywhere: https
+ ://occult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-306ea31779cb-haridwar@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271117T231703Z
+DTEND:20271117T231903Z
+SUMMARY:The Moon hides ω Gem · mag 5.2
+DESCRIPTION:ω Gem (magnitude 5.2) reappears at 04:47:03 at the dark limb I
+ ST\, seen from Haridwar.\nThe Moon is 73° up in the WSW · dark sky. Bino
+ culars show it.\nEvery occultation this month\, for anywhere: https://occu
+ lt.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-2781d82cd818-haridwar@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271121T205749Z
+DTEND:20271121T205949Z
+SUMMARY:The Moon hides 35 Sex · mag 6.1
+DESCRIPTION:35 Sex (magnitude 6.1) reappears at 02:27:49 at the dark limb I
+ ST\, seen from Haridwar.\nThe Moon is 21° up in the E · dark sky. Binocu
+ lars show it.\nEvery occultation this month\, for anywhere: https://occult
+ .alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-315d1ca449d2-haridwar@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271122T235330Z
+DTEND:20271122T235530Z
+SUMMARY:The Moon hides HR 4484 · mag 6.3
+DESCRIPTION:HR 4484 (magnitude 6.3) reappears at 05:23:30 at the dark limb 
+ IST\, seen from Haridwar.\nThe Moon is 42° up in the SE · dark sky. Bino
+ culars show it.\nEvery occultation this month\, for anywhere: https://occu
+ lt.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

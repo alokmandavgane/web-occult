@@ -10,19 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Asia/Shanghai
 BEGIN:VEVENT
-UID:star-858e61ca104d-putian-cn@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261124T094705Z
-DTEND:20261124T094905Z
-SUMMARY:The Moon hides Electra (17 Tau) · mag 3.7
-DESCRIPTION:Electra (17 Tau) (magnitude 3.7) reappears at 17:47:05 at the d
- ark limb CST\, seen from Putian\, CN.\nThe Moon is 12° up in the ENE · d
- usk. Binoculars show it.\nEvery occultation this month\, for anywhere: htt
- ps://occult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:star-dafd2d1e2c64-putian-cn@occult.alokm.com
 DTSTAMP:20261101T000000Z
 DTSTART:20261127T173731Z
@@ -348,6 +335,72 @@ DESCRIPTION:48 Gem (magnitude 5.8) reappears at 04:50:23 at the dark limb C
  oculars show it.\nEvery occultation this month\, for anywhere: https://occ
  ult.alokm.com/moon-stars-2027-10
 URL:https://occult.alokm.com/moon-stars-2027-10
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-5d7fa7a65725-putian-cn@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271101T020024Z
+DTEND:20271101T020224Z
+SUMMARY:The Moon hides Antares (α Sco) · mag 1.0
+DESCRIPTION:Antares (α Sco) (magnitude 1.0) reappears at 10:00:24 at the b
+ right limb CST\, seen from Putian\, CN.\nThe Moon is 13° up in the SE · 
+ daylight\, Sun +42°. Binoculars show it.\nEvery occultation this month\, 
+ for anywhere: https://occult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-451c80619203-putian-cn@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271114T195511Z
+DTEND:20271114T195711Z
+SUMMARY:The Moon hides Taygeta (19 Tau) · mag 4.3
+DESCRIPTION:Taygeta (19 Tau) (magnitude 4.3) reappears at 03:55:11 at the d
+ ark limb CST\, seen from Putian\, CN.\nThe Moon is 41° up in the WNW · d
+ ark sky. Binoculars show it.\nEvery occultation this month\, for anywhere:
+  https://occult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-b6ff70dcfde6-putian-cn@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271114T200722Z
+DTEND:20271114T200922Z
+SUMMARY:The Moon hides Maia (20 Tau) · mag 3.9
+DESCRIPTION:Maia (20 Tau) (magnitude 3.9) reappears at 04:07:22 at the dark
+  limb CST\, seen from Putian\, CN.\nThe Moon is 38° up in the WNW · dark
+  sky. Binoculars show it.\nEvery occultation this month\, for anywhere: ht
+ tps://occult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-623882cf62b3-putian-cn@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271117T131630Z
+DTEND:20271117T140458Z
+SUMMARY:The Moon hides ε Gem · mag 3.2
+DESCRIPTION:ε Gem (magnitude 3.2) disappears at 21:16:30 at the bright lim
+ b and reappears at 22:04:58 at the dark limb CST\, seen from Putian\, CN.\
+ nThe Moon is 13° up in the ENE · dark sky. Binoculars show it.\nEvery oc
+ cultation this month\, for anywhere: https://occult.alokm.com/moon-stars-2
+ 027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-b984bbb36eb3-putian-cn@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271120T180501Z
+DTEND:20271120T180701Z
+SUMMARY:The Moon hides 18 Leo · mag 5.7
+DESCRIPTION:18 Leo (magnitude 5.7) reappears at 02:05:01 at the dark limb C
+ ST\, seen from Putian\, CN.\nThe Moon is 34° up in the E · dark sky. Bin
+ oculars show it.\nEvery occultation this month\, for anywhere: https://occ
+ ult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

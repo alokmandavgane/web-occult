@@ -10,19 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Asia/Shanghai
 BEGIN:VEVENT
-UID:star-a615471d1560-nanyang-cn@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261124T100425Z
-DTEND:20261124T100625Z
-SUMMARY:The Moon hides Electra (17 Tau) · mag 3.7
-DESCRIPTION:Electra (17 Tau) (magnitude 3.7) reappears at 18:04:25 at the d
- ark limb CST\, seen from Nanyang\, CN.\nThe Moon is 13° up in the ENE · 
- dusk. Binoculars show it.\nEvery occultation this month\, for anywhere: ht
- tps://occult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:star-4a771da56f81-nanyang-cn@occult.alokm.com
 DTSTAMP:20261101T000000Z
 DTSTART:20261127T171351Z
@@ -360,6 +347,45 @@ DESCRIPTION:48 Gem (magnitude 5.8) reappears at 04:34:15 at the dark limb C
  Binoculars show it.\nEvery occultation this month\, for anywhere: https://
  occult.alokm.com/moon-stars-2027-10
 URL:https://occult.alokm.com/moon-stars-2027-10
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-c9c01a3c412b-nanyang-cn@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271114T194018Z
+DTEND:20271114T194218Z
+SUMMARY:The Moon hides Taygeta (19 Tau) · mag 4.3
+DESCRIPTION:Taygeta (19 Tau) (magnitude 4.3) reappears at 03:40:18 at the d
+ ark limb CST\, seen from Nanyang\, CN.\nThe Moon is 51° up in the W · da
+ rk sky. Binoculars show it.\nEvery occultation this month\, for anywhere: 
+ https://occult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-df681b368e4e-nanyang-cn@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271114T195859Z
+DTEND:20271114T200059Z
+SUMMARY:The Moon hides Maia (20 Tau) · mag 3.9
+DESCRIPTION:Maia (20 Tau) (magnitude 3.9) reappears at 03:58:59 at the dark
+  limb CST\, seen from Nanyang\, CN.\nThe Moon is 47° up in the W · dark 
+ sky. Binoculars show it.\nEvery occultation this month\, for anywhere: htt
+ ps://occult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-640a7bf8c738-nanyang-cn@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271121T213257Z
+DTEND:20271121T213457Z
+SUMMARY:The Moon hides 35 Sex · mag 6.1
+DESCRIPTION:35 Sex (magnitude 6.1) reappears at 05:32:57 at the dark limb C
+ ST\, seen from Nanyang\, CN.\nThe Moon is 53° up in the SE · dark sky. B
+ inoculars show it.\nEvery occultation this month\, for anywhere: https://o
+ ccult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

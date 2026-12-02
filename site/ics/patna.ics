@@ -10,52 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Asia/Kolkata
 BEGIN:VEVENT
-UID:ast-2026-11-21-1409-isko-322560-patna@occult.alokm.com
-DTSTAMP:20260916T023050Z
-DTSTART:20261121T133702Z
-DTEND:20261121T134702Z
-SUMMARY:(1409) Isko hides a mag 12.4 star (just outside the path) · 24% ch
- ance
-DESCRIPTION:(1409) Isko hides a magnitude 12.4 star\, seen from Patna.\nThe
-  edge is 18 km to the NNW. A miss is likely\, but an edge timing is very v
- aluable.\nChance of an occultation here: 24%\, allowing for the path's 1σ
-  of 23 km.\nClosest approach 19:12:02 IST\, give or take 1 s. The star is 
- 18° up in the WSW · dark sky.\nIt fades 4.2 magnitudes for up to 1.0 s o
- n the centre line\, and the path is 36 km wide\, give or take 23 km.\nThe 
- map\, the finder chart and the path as KML: https://occult.alokm.com/aster
- oid?e=2026-11-21-1409-isko-322560
-URL:https://occult.alokm.com/asteroid?e=2026-11-21-1409-isko-322560
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:(1409) Isko hides a mag 12.4 star (just outside the path) · 24
- % chance
-TRIGGER:-PT105M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:ast-2026-11-24-427-galene-062720-patna@occult.alokm.com
-DTSTAMP:20260916T023050Z
-DTSTART:20261124T171638Z
-DTEND:20261124T172638Z
-SUMMARY:(427) Galene hides a mag 11.7 star · 63% chance
-DESCRIPTION:(427) Galene hides a magnitude 11.7 star\, seen from Patna.\nYo
- u're inside the path\, 3 km from the centre line. The star vanishes for up
-  to 2.3 s.\nChance of an occultation here: 63%\, allowing for the path's 1
- σ of 18 km.\nClosest approach 22:51:38 IST\, give or take 1 s. The star i
- s 87° up in the E · dark sky.\nIt fades 2.8 magnitudes for up to 2.4 s o
- n the centre line\, and the path is 32 km wide\, give or take 18 km.\nThe 
- map\, the finder chart and the path as KML: https://occult.alokm.com/aster
- oid?e=2026-11-24-427-galene-062720
-URL:https://occult.alokm.com/asteroid?e=2026-11-24-427-galene-062720
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:(427) Galene hides a mag 11.7 star · 63% chance
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:star-45ce274ab539-patna@occult.alokm.com
 DTSTAMP:20261101T000000Z
 DTSTART:20261127T163727Z
@@ -861,6 +815,84 @@ DESCRIPTION:π2 Cnc (magnitude 5.4) reappears at 05:12:29 at the dark limb
   show it.\nEvery occultation this month\, for anywhere: https://occult.alo
  km.com/moon-stars-2027-10
 URL:https://occult.alokm.com/moon-stars-2027-10
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-09dba8ea7dcf-patna@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271102T132301Z
+DTEND:20271102T132501Z
+SUMMARY:The Moon hides HR 6621 · mag 6.3
+DESCRIPTION:HR 6621 (magnitude 6.3) disappears at 18:53:01 at the dark limb
+  IST\, seen from Patna.\nThe Moon is 12° up in the SW · dark sky. Binocu
+ lars show it.\nEvery occultation this month\, for anywhere: https://occult
+ .alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-9c3ef504f3e1-patna@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271106T155953Z
+DTEND:20271106T160153Z
+SUMMARY:The Moon hides 29 Cap · mag 5.3
+DESCRIPTION:29 Cap (magnitude 5.3) disappears at 21:29:53 at the dark limb 
+ IST\, seen from Patna.\nThe Moon is 25° up in the WSW · dark sky. Binocu
+ lars show it.\nEvery occultation this month\, for anywhere: https://occult
+ .alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-9af6a07ea2a6-patna@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271114T184244Z
+DTEND:20271114T184444Z
+SUMMARY:The Moon hides Taygeta (19 Tau) · mag 4.3
+DESCRIPTION:Taygeta (19 Tau) (magnitude 4.3) reappears at 00:12:44 at the d
+ ark limb IST\, seen from Patna.\nThe Moon is 88° up in the WSW · dark sk
+ y. Binoculars show it.\nEvery occultation this month\, for anywhere: https
+ ://occult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-f301cd6b9e9d-patna@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271114T185330Z
+DTEND:20271114T185530Z
+SUMMARY:The Moon hides Maia (20 Tau) · mag 3.9
+DESCRIPTION:Maia (20 Tau) (magnitude 3.9) reappears at 00:23:30 at the dark
+  limb IST\, seen from Patna.\nThe Moon is 85° up in the W · dark sky. Bi
+ noculars show it.\nEvery occultation this month\, for anywhere: https://oc
+ cult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-533a778f3cfb-patna@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271117T233500Z
+DTEND:20271117T233700Z
+SUMMARY:The Moon hides ω Gem · mag 5.2
+DESCRIPTION:ω Gem (magnitude 5.2) reappears at 05:05:00 at the dark limb I
+ ST\, seen from Patna.\nThe Moon is 63° up in the W · dark sky. Binocular
+ s show it.\nEvery occultation this month\, for anywhere: https://occult.al
+ okm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-0ee6a776ecdc-patna@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271121T210134Z
+DTEND:20271121T210334Z
+SUMMARY:The Moon hides 35 Sex · mag 6.1
+DESCRIPTION:35 Sex (magnitude 6.1) reappears at 02:31:34 at the dark limb I
+ ST\, seen from Patna.\nThe Moon is 29° up in the E · dark sky. Binocular
+ s show it.\nEvery occultation this month\, for anywhere: https://occult.al
+ okm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

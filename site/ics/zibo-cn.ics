@@ -10,32 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Asia/Shanghai
 BEGIN:VEVENT
-UID:star-0b0361b04210-zibo-cn@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261124T094630Z
-DTEND:20261124T094830Z
-SUMMARY:The Moon hides Maia (20 Tau) · mag 3.9
-DESCRIPTION:Maia (20 Tau) (magnitude 3.9) disappears at 17:46:30 at the dar
- k limb CST\, seen from Zibo\, CN.\nThe Moon is 15° up in the ENE · dusk.
-  Binoculars show it.\nEvery occultation this month\, for anywhere: https:/
- /occult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:star-db90bc87e44c-zibo-cn@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261124T100855Z
-DTEND:20261124T101055Z
-SUMMARY:The Moon hides Electra (17 Tau) · mag 3.7
-DESCRIPTION:Electra (17 Tau) (magnitude 3.7) reappears at 18:08:55 at the d
- ark limb CST\, seen from Zibo\, CN.\nThe Moon is 19° up in the ENE · dar
- k sky. Binoculars show it.\nEvery occultation this month\, for anywhere: h
- ttps://occult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:star-61c5bcf98f37-zibo-cn@occult.alokm.com
 DTSTAMP:20261101T000000Z
 DTSTART:20261127T171054Z
@@ -400,6 +374,72 @@ DESCRIPTION:48 Gem (magnitude 5.8) reappears at 04:42:15 at the dark limb C
  culars show it.\nEvery occultation this month\, for anywhere: https://occu
  lt.alokm.com/moon-stars-2027-10
 URL:https://occult.alokm.com/moon-stars-2027-10
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-40ba652e8658-zibo-cn@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271114T191746Z
+DTEND:20271114T191946Z
+SUMMARY:The Moon hides Electra (17 Tau) · mag 3.7
+DESCRIPTION:Electra (17 Tau) (magnitude 3.7) reappears at 03:17:46 at the d
+ ark limb CST\, seen from Zibo\, CN.\nThe Moon is 50° up in the W · dark 
+ sky. Binoculars show it.\nEvery occultation this month\, for anywhere: htt
+ ps://occult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-c9c01a3c412b-zibo-cn@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271114T194020Z
+DTEND:20271114T194220Z
+SUMMARY:The Moon hides Taygeta (19 Tau) · mag 4.3
+DESCRIPTION:Taygeta (19 Tau) (magnitude 4.3) reappears at 03:40:20 at the d
+ ark limb CST\, seen from Zibo\, CN.\nThe Moon is 46° up in the W · dark 
+ sky. Binoculars show it.\nEvery occultation this month\, for anywhere: htt
+ ps://occult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-69e1e8ff17d5-zibo-cn@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271114T200256Z
+DTEND:20271114T200456Z
+SUMMARY:The Moon hides Maia (20 Tau) · mag 3.9
+DESCRIPTION:Maia (20 Tau) (magnitude 3.9) reappears at 04:02:56 at the dark
+  limb CST\, seen from Zibo\, CN.\nThe Moon is 42° up in the W · dark sky
+ . Binoculars show it.\nEvery occultation this month\, for anywhere: https:
+ //occult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-f9f22d9cc697-zibo-cn@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271114T201040Z
+DTEND:20271114T201901Z
+SUMMARY:The Moon hides Alcyone (η Tau) · mag 2.8
+DESCRIPTION:Alcyone (η Tau) (magnitude 2.8) disappears at 04:10:40 at the 
+ dark limb and reappears at 04:19:01 at the dark limb CST\, seen from Zibo\
+ , CN.\nThe Moon is 40° up in the W · dark sky. Binoculars show it.\nEver
+ y occultation this month\, for anywhere: https://occult.alokm.com/moon-sta
+ rs-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-5bb038213715-zibo-cn@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271121T212651Z
+DTEND:20271121T212851Z
+SUMMARY:The Moon hides 35 Sex · mag 6.1
+DESCRIPTION:35 Sex (magnitude 6.1) reappears at 05:26:51 at the dark limb C
+ ST\, seen from Zibo\, CN.\nThe Moon is 52° up in the SE · dark sky. Bino
+ culars show it.\nEvery occultation this month\, for anywhere: https://occu
+ lt.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

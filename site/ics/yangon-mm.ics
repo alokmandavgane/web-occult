@@ -10,28 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Asia/Yangon
 BEGIN:VEVENT
-UID:ast-2026-11-21-59-elpis-158080-yangon-mm@occult.alokm.com
-DTSTAMP:20260916T023050Z
-DTSTART:20261121T200912Z
-DTEND:20261121T201912Z
-SUMMARY:(59) Elpis hides a mag 12.6 star · 88% chance
-DESCRIPTION:(59) Elpis hides a magnitude 12.6 star\, seen from Yangon\, MM.
- \nYou're inside the path\, 50 km from the centre line. The star vanishes f
- or up to 17.7 s.\nChance of an occultation here: 88%\, allowing for the pa
- th's 1σ of 29 km.\nClosest approach 02:44:12 +0630\, give or take 2 s. Th
- e star is 81° up in the SW · dark sky.\nIt fades 0.5 magnitudes for up t
- o 23.4 s on the centre line\, and the path is 165 km wide\, give or take 2
- 9 km.\nThe map\, the finder chart and the path as KML: https://occult.alok
- m.com/asteroid?e=2026-11-21-59-elpis-158080
-URL:https://occult.alokm.com/asteroid?e=2026-11-21-59-elpis-158080
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:(59) Elpis hides a mag 12.6 star · 88% chance
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:ast-2026-11-26-2342-lebedev-909248-yangon-mm@occult.alokm.com
 DTSTAMP:20260916T023050Z
 DTSTART:20261126T215209Z
@@ -921,6 +899,45 @@ DESCRIPTION:48 Gem (magnitude 5.8) reappears at 02:10:52 at the dark limb +
   Binoculars show it.\nEvery occultation this month\, for anywhere: https:/
  /occult.alokm.com/moon-stars-2027-10
 URL:https://occult.alokm.com/moon-stars-2027-10
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-cf17330015dd-yangon-mm@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271114T185204Z
+DTEND:20271114T185404Z
+SUMMARY:The Moon hides Taygeta (19 Tau) · mag 4.3
+DESCRIPTION:Taygeta (19 Tau) (magnitude 4.3) reappears at 01:22:04 at the d
+ ark limb +0630\, seen from Yangon\, MM.\nThe Moon is 73° up in the WNW ·
+  dark sky. Binoculars show it.\nEvery occultation this month\, for anywher
+ e: https://occult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-918c0ae8c7b7-yangon-mm@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271120T180307Z
+DTEND:20271120T180507Z
+SUMMARY:The Moon hides 18 Leo · mag 5.7
+DESCRIPTION:18 Leo (magnitude 5.7) reappears at 00:33:07 at the dark limb +
+ 0630\, seen from Yangon\, MM.\nThe Moon is 12° up in the E · dark sky. B
+ inoculars show it.\nEvery occultation this month\, for anywhere: https://o
+ ccult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-ca9141d31f64-yangon-mm@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271121T210724Z
+DTEND:20271121T210924Z
+SUMMARY:The Moon hides 35 Sex · mag 6.1
+DESCRIPTION:35 Sex (magnitude 6.1) reappears at 03:37:24 at the dark limb +
+ 0630\, seen from Yangon\, MM.\nThe Moon is 42° up in the E · dark sky. B
+ inoculars show it.\nEvery occultation this month\, for anywhere: https://o
+ ccult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

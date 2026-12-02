@@ -10,19 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Asia/Shanghai
 BEGIN:VEVENT
-UID:star-21507c0c115f-nanchang-cn@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261124T095541Z
-DTEND:20261124T095741Z
-SUMMARY:The Moon hides Electra (17 Tau) · mag 3.7
-DESCRIPTION:Electra (17 Tau) (magnitude 3.7) reappears at 17:55:41 at the d
- ark limb CST\, seen from Nanchang\, CN.\nThe Moon is 13° up in the ENE ·
-  dusk. Binoculars show it.\nEvery occultation this month\, for anywhere: h
- ttps://occult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:star-c30d919346b0-nanchang-cn@occult.alokm.com
 DTSTAMP:20261101T000000Z
 DTSTART:20261127T172733Z
@@ -348,6 +335,72 @@ DESCRIPTION:48 Gem (magnitude 5.8) reappears at 04:42:49 at the dark limb C
   Binoculars show it.\nEvery occultation this month\, for anywhere: https:/
  /occult.alokm.com/moon-stars-2027-10
 URL:https://occult.alokm.com/moon-stars-2027-10
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-9e462a8b90f0-nanchang-cn@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271101T015857Z
+DTEND:20271101T020057Z
+SUMMARY:The Moon hides Antares (α Sco) · mag 1.0
+DESCRIPTION:Antares (α Sco) (magnitude 1.0) reappears at 09:58:57 at the b
+ right limb CST\, seen from Nanchang\, CN.\nThe Moon is 9° up in the SE ·
+  daylight\, Sun +38°. Binoculars show it.\nEvery occultation this month\,
+  for anywhere: https://occult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-ff0c4b12cf6b-nanchang-cn@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271114T194910Z
+DTEND:20271114T195110Z
+SUMMARY:The Moon hides Taygeta (19 Tau) · mag 4.3
+DESCRIPTION:Taygeta (19 Tau) (magnitude 4.3) reappears at 03:49:10 at the d
+ ark limb CST\, seen from Nanchang\, CN.\nThe Moon is 46° up in the W · d
+ ark sky. Binoculars show it.\nEvery occultation this month\, for anywhere:
+  https://occult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-0962e30498a6-nanchang-cn@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271114T200406Z
+DTEND:20271114T200606Z
+SUMMARY:The Moon hides Maia (20 Tau) · mag 3.9
+DESCRIPTION:Maia (20 Tau) (magnitude 3.9) reappears at 04:04:06 at the dark
+  limb CST\, seen from Nanchang\, CN.\nThe Moon is 42° up in the W · dark
+  sky. Binoculars show it.\nEvery occultation this month\, for anywhere: ht
+ tps://occult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-9ec5ab3df42b-nanchang-cn@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271117T132545Z
+DTEND:20271117T135905Z
+SUMMARY:The Moon hides ε Gem · mag 3.2
+DESCRIPTION:ε Gem (magnitude 3.2) disappears at 21:25:45 at the bright lim
+ b and reappears at 21:59:05 at the dark limb CST\, seen from Nanchang\, CN
+ .\nThe Moon is 14° up in the ENE · dark sky. Binoculars show it.\nEvery 
+ occultation this month\, for anywhere: https://occult.alokm.com/moon-stars
+ -2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-775fb592da13-nanchang-cn@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271121T214443Z
+DTEND:20271121T214643Z
+SUMMARY:The Moon hides 35 Sex · mag 6.1
+DESCRIPTION:35 Sex (magnitude 6.1) reappears at 05:44:43 at the dark limb C
+ ST\, seen from Nanchang\, CN.\nThe Moon is 60° up in the SE · dark sky. 
+ Binoculars show it.\nEvery occultation this month\, for anywhere: https://
+ occult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

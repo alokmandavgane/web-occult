@@ -10,19 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:America/La_Paz
 BEGIN:VEVENT
-UID:star-aed92038005e-la-paz-bo@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261122T062456Z
-DTEND:20261122T062656Z
-SUMMARY:The Moon hides η Psc · mag 3.8
-DESCRIPTION:η Psc (magnitude 3.8) disappears at 02:24:56 at the dark limb 
- -04\, seen from La Paz\, BO.\nThe Moon is 17° up in the WNW · dark sky. 
- Binoculars show it.\nEvery occultation this month\, for anywhere: https://
- occult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:star-f965adbd26f9-la-paz-bo@occult.alokm.com
 DTSTAMP:20261201T000000Z
 DTSTART:20261208T100249Z
@@ -413,6 +400,32 @@ DESCRIPTION:χ3 Sgr (magnitude 5.4) disappears at 19:35:53 at the dark limb
  Binoculars show it.\nEvery occultation this month\, for anywhere: https://
  occult.alokm.com/moon-stars-2027-10
 URL:https://occult.alokm.com/moon-stars-2027-10
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-a5b5932062da-la-paz-bo@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271108T002443Z
+DTEND:20271108T002643Z
+SUMMARY:The Moon hides θ Aqr · mag 4.3
+DESCRIPTION:θ Aqr (magnitude 4.3) disappears at 20:24:43 at the dark limb 
+ -04\, seen from La Paz\, BO.\nThe Moon is 77° up in the NW · dark sky. B
+ inoculars show it.\nEvery occultation this month\, for anywhere: https://o
+ ccult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-c35f9284c3dd-la-paz-bo@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271110T014842Z
+DTEND:20271110T015042Z
+SUMMARY:The Moon hides 19 Psc · mag 5.0
+DESCRIPTION:19 Psc (magnitude 5.0) disappears at 21:48:42 at the dark limb 
+ -04\, seen from La Paz\, BO.\nThe Moon is 67° up in the NNW · dark sky. 
+ Binoculars show it.\nEvery occultation this month\, for anywhere: https://
+ occult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

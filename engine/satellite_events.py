@@ -143,44 +143,51 @@ class Geometry:
         return np.where(d > 0, margin, np.abs(margin) + JUP_A), d > 0
 
     # ---- the moon's shadow on the visible disc ----------------------------------------
-    def shadow_transit(self, t, key):
-        """Signed margin (km) of the moon's shadow centre from the edge of the part of the disc
-        that is BOTH sunlit and Earth-facing (negative = shadow on the visible disc), and the
-        umbra radius of that shadow. The shadow enters at the limb and leaves at the terminator
-        (or the reverse), so the margin is the larger of the two: the limb margin in the Earth
-        sky plane and the terminator margin in the Sun view."""
+    SHADOW_RIM = 24         # points round the umbra's edge that are followed, besides its centre
+
+    def shadow_cover(self, t, key):
+        """How much of the moon's umbra lies on the part of the disc that is BOTH sunlit and
+        Earth-facing: 0 none of it, 1 part, 2 all of it. The umbra is followed as its centre and
+        SHADOW_RIM points round its edge, each a ray from the Sun that either lands on ground we
+        can see or does not.
+
+        Each ray is asked one yes-or-no question, so nothing has to be measured across the strip
+        of ground the Sun lights but we do not see (it is some 10 degrees wide at quadrature).
+        A shadow coming on at our limb first falls on that strip for a few minutes: measuring
+        its distance from "the disc" there, once against the Sun's outline and once against ours,
+        used to list those minutes as a short shadow transit of their own before the real one,
+        and put the real one's beginning minutes late."""
         e = self.earth.at(t)
         te = self.ts.tt_jd(t.tt - e.observe(self.jupiter).light_time)
         S, J, M = self.sun.at(te).position.km, self.jupiter.at(te).position.km, self.moon[key].at(te).position.km
-        E = self.earth.at(t).position.km
+        E = e.position.km
         p = jupiter_pole(te)                      # (3,) or (3, N): jupiter_pole follows the Time's shape
-        v = _unit(M - S)                          # the shadow ray
+        if p.ndim < S.ndim:
+            p = p.reshape(3, *([1] * (S.ndim - 1)))
+        v = _unit(M - S)                          # the shadow's axis
         rel = M - J
-        # Sun view: where the shadow axis crosses Jupiter's Sun-facing silhouette
-        d_along = np.sum(rel * v, axis=0)         # moon is on the Sun side: d_along < 0
-        s_sun = rel - d_along * v
-        m_sun = np.linalg.norm(s_sun, axis=0) - silhouette_radius(s_sun, v, p)
-        # the shadow point on the ellipsoid (first intersection from the Sun side)
-        vp, rp = np.sum(v * p, axis=0), np.sum(rel * p, axis=0)
-        v_eq, r_eq = v - vp * p, rel - rp * p
-        A = np.sum(v_eq * v_eq, axis=0) / JUP_A ** 2 + vp ** 2 / JUP_C ** 2
-        B = 2 * (np.sum(v_eq * r_eq, axis=0) / JUP_A ** 2 + vp * rp / JUP_C ** 2)
-        C = np.sum(r_eq * r_eq, axis=0) / JUP_A ** 2 + rp ** 2 / JUP_C ** 2 - 1
-        disc = B * B - 4 * A * C
-        hit = (disc > 0) & (d_along < 0)
-        lam = np.where(hit, (-B - np.sqrt(np.where(hit, disc, 0))) / (2 * A), 0.0)
-        q = rel + lam * v
-        # Earth view: margin of that point inside the sky silhouette
-        l = _unit(J - E)
-        s_sky = q - np.sum(q * l, axis=0) * l
-        m_sky = np.linalg.norm(s_sky, axis=0) - silhouette_radius(s_sky, l, p)
-        qp = np.sum(q * p, axis=0)
-        n = (q - qp * p) / JUP_A ** 2 + qp * p / JUP_C ** 2
-        facing = np.sum(n * (E - (J + q)), axis=0) > 0
-        m_sky = np.where(facing, m_sky, np.abs(m_sky) + JUP_A)     # far side: push outside
-        margin = np.where(hit, np.maximum(m_sky, m_sun), np.abs(m_sun) + JUP_A * (d_along >= 0))
-        r_umbra = MOONS[key] - np.abs(lam) * (R_SUN - MOONS[key]) / np.linalg.norm(M - S, axis=0)
-        return margin, np.maximum(r_umbra, 0.0)
+        d_along = np.sum(rel * v, axis=0)         # the moon is on the Sun's side of the planet: negative
+        r_umbra = np.maximum(MOONS[key] - np.abs(d_along) * (R_SUN - MOONS[key]) / np.linalg.norm(M - S, axis=0), 0.0)
+        e1 = _unit(p - np.sum(p * v, axis=0) * v)     # across the axis: toward the pole, and at right angles to it
+        e2 = np.cross(v, e1, axis=0)
+        seen = 0
+        for k in range(self.SHADOW_RIM + 1):
+            a = 2 * np.pi * k / self.SHADOW_RIM
+            r0 = rel if k == self.SHADOW_RIM else rel + r_umbra * (np.cos(a) * e1 + np.sin(a) * e2)
+            # where this ray first meets the ellipsoid, coming from the Sun
+            vp, rp = np.sum(v * p, axis=0), np.sum(r0 * p, axis=0)
+            v_eq, r_eq = v - vp * p, r0 - rp * p
+            A = np.sum(v_eq * v_eq, axis=0) / JUP_A ** 2 + vp ** 2 / JUP_C ** 2
+            B = 2 * (np.sum(v_eq * r_eq, axis=0) / JUP_A ** 2 + vp * rp / JUP_C ** 2)
+            C = np.sum(r_eq * r_eq, axis=0) / JUP_A ** 2 + rp ** 2 / JUP_C ** 2 - 1
+            disc = B * B - 4 * A * C
+            hit = (disc > 0) & (d_along < 0)
+            lam = np.where(hit, (-B - np.sqrt(np.where(hit, disc, 0))) / (2 * A), 0.0)
+            q = r0 + lam * v
+            qp = np.sum(q * p, axis=0)
+            n = (q - qp * p) / JUP_A ** 2 + qp * p / JUP_C ** 2      # the ground's outward normal there
+            seen = seen + (hit & (np.sum(n * (E - (J + q)), axis=0) > 0))
+        return np.where(seen == self.SHADOW_RIM + 1, 2, np.where(seen > 0, 1, 0))
 
     # ---- mutual events ----------------------------------------------------------------
     def mutual_sky(self, t, a, b):
@@ -241,19 +248,19 @@ def scan_phenomenon(g, kind, key, t0, t1, log):
         m, _ = g.shadow(grid, key)
         fn = lambda t: g.shadow(t, key)[0]
         rin, rout = r, r
-    elif kind == "shadow":
-        m, ru = g.shadow_transit(grid, key)
-        fn = lambda t: g.shadow_transit(t, key)[0]
-        rin, rout = None, None      # contact radii vary along the disc: taken per event below
-    state = np.where(m < -(rin if rin is not None else r), 2, np.where(m < (rout if rout is not None else r), 1, 0))
+    if kind == "shadow":
+        # no margin to measure: the umbra is none, part or all on the disc we see (shadow_cover), and a
+        # contact is where that changes. As a number for _bisect: below zero once the change has come.
+        state = g.shadow_cover(grid, key)
+        fn = lambda t: 0.5 - int(g.shadow_cover(t, key))       # D1 / R2 at 0 (any of it on), D2 / R1 at -1 (all of it on)
+        rin, rout = 1.0, 0.0
+    else:
+        state = np.where(m < -rin, 2, np.where(m < rout, 1, 0))
     events, cur = [], None
     for i in range(1, n):
         if state[i] == state[i - 1]:
             continue
         prev, now = int(state[i - 1]), int(state[i])
-        if kind == "shadow":
-            ru_i = float(g.shadow_transit(grid[i], key)[1])
-            rin = rout = ru_i
         # which threshold was crossed
         crossings = []
         if prev == 0 and now >= 1: crossings.append(("D1", +rout))

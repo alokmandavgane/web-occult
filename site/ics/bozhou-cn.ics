@@ -10,32 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Asia/Shanghai
 BEGIN:VEVENT
-UID:star-b5b15148f4c9-bozhou-cn@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261124T094252Z
-DTEND:20261124T094452Z
-SUMMARY:The Moon hides Maia (20 Tau) · mag 3.9
-DESCRIPTION:Maia (20 Tau) (magnitude 3.9) disappears at 17:42:52 at the dar
- k limb CST\, seen from Bozhou\, CN.\nThe Moon is 12° up in the ENE · dus
- k. Binoculars show it.\nEvery occultation this month\, for anywhere: https
- ://occult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:star-a615471d1560-bozhou-cn@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261124T100442Z
-DTEND:20261124T100642Z
-SUMMARY:The Moon hides Electra (17 Tau) · mag 3.7
-DESCRIPTION:Electra (17 Tau) (magnitude 3.7) reappears at 18:04:42 at the d
- ark limb CST\, seen from Bozhou\, CN.\nThe Moon is 16° up in the ENE · d
- usk. Binoculars show it.\nEvery occultation this month\, for anywhere: htt
- ps://occult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:star-8adbb8bbfab0-bozhou-cn@occult.alokm.com
 DTSTAMP:20261101T000000Z
 DTSTART:20261127T171758Z
@@ -360,6 +334,72 @@ DESCRIPTION:48 Gem (magnitude 5.8) reappears at 04:40:41 at the dark limb C
  noculars show it.\nEvery occultation this month\, for anywhere: https://oc
  cult.alokm.com/moon-stars-2027-10
 URL:https://occult.alokm.com/moon-stars-2027-10
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-9e462a8b90f0-bozhou-cn@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271101T015830Z
+DTEND:20271101T020030Z
+SUMMARY:The Moon hides Antares (α Sco) · mag 1.0
+DESCRIPTION:Antares (α Sco) (magnitude 1.0) reappears at 09:58:30 at the b
+ right limb CST\, seen from Bozhou\, CN.\nThe Moon is 5° up in the SE · d
+ aylight\, Sun +34°. Binoculars show it.\nEvery occultation this month\, f
+ or anywhere: https://occult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-dd5a18dea100-bozhou-cn@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271114T183446Z
+DTEND:20271114T190308Z
+SUMMARY:The Moon hides Electra (17 Tau) · mag 3.7
+DESCRIPTION:Electra (17 Tau) (magnitude 3.7) disappears at 02:34:46 at the 
+ dark limb and reappears at 03:03:08 at the dark limb CST\, seen from Bozho
+ u\, CN.\nThe Moon is 61° up in the W · dark sky. Binoculars show it.\nEv
+ ery occultation this month\, for anywhere: https://occult.alokm.com/moon-s
+ tars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-ea7bc2d01fba-bozhou-cn@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271114T194317Z
+DTEND:20271114T194517Z
+SUMMARY:The Moon hides Taygeta (19 Tau) · mag 4.3
+DESCRIPTION:Taygeta (19 Tau) (magnitude 4.3) reappears at 03:43:17 at the d
+ ark limb CST\, seen from Bozhou\, CN.\nThe Moon is 47° up in the W · dar
+ k sky. Binoculars show it.\nEvery occultation this month\, for anywhere: h
+ ttps://occult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-69e1e8ff17d5-bozhou-cn@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271114T200257Z
+DTEND:20271114T200457Z
+SUMMARY:The Moon hides Maia (20 Tau) · mag 3.9
+DESCRIPTION:Maia (20 Tau) (magnitude 3.9) reappears at 04:02:57 at the dark
+  limb CST\, seen from Bozhou\, CN.\nThe Moon is 43° up in the W · dark s
+ ky. Binoculars show it.\nEvery occultation this month\, for anywhere: http
+ s://occult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-0885b8b338df-bozhou-cn@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271121T213359Z
+DTEND:20271121T213559Z
+SUMMARY:The Moon hides 35 Sex · mag 6.1
+DESCRIPTION:35 Sex (magnitude 6.1) reappears at 05:33:59 at the dark limb C
+ ST\, seen from Bozhou\, CN.\nThe Moon is 54° up in the SE · dark sky. Bi
+ noculars show it.\nEvery occultation this month\, for anywhere: https://oc
+ cult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

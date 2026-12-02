@@ -10,30 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Asia/Kolkata
 BEGIN:VEVENT
-UID:ast-2026-11-23-3565-ojima-690624-kavalur@occult.alokm.com
-DTSTAMP:20260916T023050Z
-DTSTART:20261123T160708Z
-DTEND:20261123T161708Z
-SUMMARY:(3565) Ojima hides a mag 11.9 star (just outside the path) · 34% c
- hance
-DESCRIPTION:(3565) Ojima hides a magnitude 11.9 star\, seen from Kavalur.\n
- The edge is 6 km to the S. A miss is likely\, but an edge timing is very v
- aluable.\nChance of an occultation here: 34%\, allowing for the path's 1σ
-  of 21 km.\nClosest approach 21:42:08 IST\, give or take 1 s. The star is 
- 64° up in the E · dark sky.\nIt fades 4.1 magnitudes for up to 2.5 s on 
- the centre line\, and the path is 28 km wide\, give or take 21 km.\nThe ma
- p\, the finder chart and the path as KML: https://occult.alokm.com/asteroi
- d?e=2026-11-23-3565-ojima-690624
-URL:https://occult.alokm.com/asteroid?e=2026-11-23-3565-ojima-690624
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:(3565) Ojima hides a mag 11.9 star (just outside the path) · 3
- 4% chance
-TRIGGER:-PT90M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:star-45ce274ab539-kavalur@occult.alokm.com
 DTSTAMP:20261101T000000Z
 DTSTART:20261127T163707Z
@@ -1078,6 +1054,45 @@ DESCRIPTION:48 Gem (magnitude 5.8) reappears at 00:50:50 at the dark limb I
  ulars show it.\nEvery occultation this month\, for anywhere: https://occul
  t.alokm.com/moon-stars-2027-10
 URL:https://occult.alokm.com/moon-stars-2027-10
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-12fe5f5acdc4-kavalur@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271102T132104Z
+DTEND:20271102T132304Z
+SUMMARY:The Moon hides HR 6621 · mag 6.3
+DESCRIPTION:HR 6621 (magnitude 6.3) disappears at 18:51:04 at the dark limb
+  IST\, seen from Kavalur.\nThe Moon is 25° up in the SW · dark sky. Bino
+ culars show it.\nEvery occultation this month\, for anywhere: https://occu
+ lt.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-5f4ecb3f9ef6-kavalur@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271106T160026Z
+DTEND:20271106T160226Z
+SUMMARY:The Moon hides 29 Cap · mag 5.3
+DESCRIPTION:29 Cap (magnitude 5.3) disappears at 21:30:26 at the dark limb 
+ IST\, seen from Kavalur.\nThe Moon is 37° up in the WSW · dark sky. Bino
+ culars show it.\nEvery occultation this month\, for anywhere: https://occu
+ lt.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-c03c9f9c393b-kavalur@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271114T180315Z
+DTEND:20271114T180515Z
+SUMMARY:The Moon hides Taygeta (19 Tau) · mag 4.3
+DESCRIPTION:Taygeta (19 Tau) (magnitude 4.3) reappears at 23:33:15 at the d
+ ark limb IST\, seen from Kavalur.\nThe Moon is 72° up in the NE · dark s
+ ky. Binoculars show it.\nEvery occultation this month\, for anywhere: http
+ s://occult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

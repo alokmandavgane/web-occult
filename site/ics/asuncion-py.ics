@@ -10,19 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:America/Asuncion
 BEGIN:VEVENT
-UID:star-fa8050e3be92-asuncion-py@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261122T060745Z
-DTEND:20261122T060945Z
-SUMMARY:The Moon hides η Psc · mag 3.8
-DESCRIPTION:η Psc (magnitude 3.8) disappears at 03:07:45 at the dark limb 
- -03\, seen from Asunción\, PY.\nThe Moon is 9° up in the WNW · dark sky
- . Binoculars show it.\nEvery occultation this month\, for anywhere: https:
- //occult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:star-e1ba5406f596-asuncion-py@occult.alokm.com
 DTSTAMP:20261201T000000Z
 DTSTART:20261208T092423Z
@@ -416,6 +403,32 @@ DESCRIPTION:76 Leo (magnitude 5.9) reappears at 04:21:45 at the dark limb -
  inoculars show it.\nEvery occultation this month\, for anywhere: https://o
  ccult.alokm.com/moon-stars-2027-10
 URL:https://occult.alokm.com/moon-stars-2027-10
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-072a99f70cea-asuncion-py@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271108T002210Z
+DTEND:20271108T002410Z
+SUMMARY:The Moon hides θ Aqr · mag 4.3
+DESCRIPTION:θ Aqr (magnitude 4.3) disappears at 21:22:10 at the dark limb 
+ -03\, seen from Asunción\, PY.\nThe Moon is 64° up in the NW · dark sky
+ . Binoculars show it.\nEvery occultation this month\, for anywhere: https:
+ //occult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-8f5ee9a10be2-asuncion-py@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271110T014502Z
+DTEND:20271110T014702Z
+SUMMARY:The Moon hides 19 Psc · mag 5.0
+DESCRIPTION:19 Psc (magnitude 5.0) disappears at 22:45:02 at the dark limb 
+ -03\, seen from Asunción\, PY.\nThe Moon is 55° up in the NW · dark sky
+ . Binoculars show it.\nEvery occultation this month\, for anywhere: https:
+ //occult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

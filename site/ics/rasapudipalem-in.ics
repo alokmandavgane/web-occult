@@ -10,28 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Asia/Kolkata
 BEGIN:VEVENT
-UID:ast-2026-11-24-2220-hicks-669568-rasapudipalem-in@occult.alokm.com
-DTSTAMP:20260916T023050Z
-DTSTART:20261124T193233Z
-DTEND:20261124T194233Z
-SUMMARY:(2220) Hicks hides a mag 12.4 star · 37% chance
-DESCRIPTION:(2220) Hicks hides a magnitude 12.4 star\, seen from Rasapūdip
- alem\, IN.\nYou're inside the path\, 6 km from the centre line. The star v
- anishes for up to 1.9 s.\nChance of an occultation here: 37%\, allowing fo
- r the path's 1σ of 16 km.\nClosest approach 01:07:33 IST\, give or take 3
-  s. The star is 64° up in the ENE · dark sky.\nIt fades 5.0 magnitudes f
- or up to 3.1 s on the centre line\, and the path is 16 km wide\, give or t
- ake 16 km.\nThe map\, the finder chart and the path as KML: https://occult
- .alokm.com/asteroid?e=2026-11-24-2220-hicks-669568
-URL:https://occult.alokm.com/asteroid?e=2026-11-24-2220-hicks-669568
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:(2220) Hicks hides a mag 12.4 star · 37% chance
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:star-f2af40b53f19-rasapudipalem-in@occult.alokm.com
 DTSTAMP:20261101T000000Z
 DTSTART:20261127T164016Z
@@ -897,6 +875,85 @@ DESCRIPTION:π2 Cnc (magnitude 5.4) reappears at 04:50:08 at the dark limb
   sky. Binoculars show it.\nEvery occultation this month\, for anywhere: ht
  tps://occult.alokm.com/moon-stars-2027-10
 URL:https://occult.alokm.com/moon-stars-2027-10
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-031e27292009-rasapudipalem-in@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271102T132413Z
+DTEND:20271102T132613Z
+SUMMARY:The Moon hides HR 6621 · mag 6.3
+DESCRIPTION:HR 6621 (magnitude 6.3) disappears at 18:54:13 at the dark limb
+  IST\, seen from Rasapūdipalem\, IN.\nThe Moon is 18° up in the SW · da
+ rk sky. Binoculars show it.\nEvery occultation this month\, for anywhere: 
+ https://occult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-2778570c821e-rasapudipalem-in@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271106T160315Z
+DTEND:20271106T160515Z
+SUMMARY:The Moon hides 29 Cap · mag 5.3
+DESCRIPTION:29 Cap (magnitude 5.3) disappears at 21:33:15 at the dark limb 
+ IST\, seen from Rasapūdipalem\, IN.\nThe Moon is 30° up in the WSW · da
+ rk sky. Binoculars show it.\nEvery occultation this month\, for anywhere: 
+ https://occult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-a52bd3f2a8d4-rasapudipalem-in@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271114T174633Z
+DTEND:20271114T181427Z
+SUMMARY:The Moon hides Maia (20 Tau) · mag 3.9
+DESCRIPTION:Maia (20 Tau) (magnitude 3.9) disappears at 23:16:33 at the dar
+ k limb and reappears at 23:44:27 at the dark limb IST\, seen from Rasapūd
+ ipalem\, IN.\nThe Moon is 76° up in the ENE · dark sky. Binoculars show 
+ it.\nEvery occultation this month\, for anywhere: https://occult.alokm.com
+ /moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-a3c4c69e62db-rasapudipalem-in@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271114T182547Z
+DTEND:20271114T182747Z
+SUMMARY:The Moon hides Taygeta (19 Tau) · mag 4.3
+DESCRIPTION:Taygeta (19 Tau) (magnitude 4.3) reappears at 23:55:47 at the d
+ ark limb IST\, seen from Rasapūdipalem\, IN.\nThe Moon is 82° up in the 
+ NNE · dark sky. Binoculars show it.\nEvery occultation this month\, for a
+ nywhere: https://occult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-a8f201093fb8-rasapudipalem-in@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271117T232525Z
+DTEND:20271117T232725Z
+SUMMARY:The Moon hides ω Gem · mag 5.2
+DESCRIPTION:ω Gem (magnitude 5.2) reappears at 04:55:25 at the dark limb I
+ ST\, seen from Rasapūdipalem\, IN.\nThe Moon is 66° up in the WNW · dar
+ k sky. Binoculars show it.\nEvery occultation this month\, for anywhere: h
+ ttps://occult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-25976e9bee7a-rasapudipalem-in@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271121T204404Z
+DTEND:20271121T204604Z
+SUMMARY:The Moon hides 35 Sex · mag 6.1
+DESCRIPTION:35 Sex (magnitude 6.1) reappears at 02:14:04 at the dark limb I
+ ST\, seen from Rasapūdipalem\, IN.\nThe Moon is 24° up in the E · dark 
+ sky. Binoculars show it.\nEvery occultation this month\, for anywhere: htt
+ ps://occult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

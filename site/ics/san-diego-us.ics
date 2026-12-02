@@ -10,20 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:America/Los_Angeles
 BEGIN:VEVENT
-UID:star-c9a93060b7f7-san-diego-us@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261124T121808Z
-DTEND:20261124T125200Z
-SUMMARY:The Moon hides Taygeta (19 Tau) · mag 4.3
-DESCRIPTION:Taygeta (19 Tau) (magnitude 4.3) disappears at 04:18:08 at the 
- dark limb and reappears at 04:52:00 at the dark limb PST\, seen from San D
- iego\, US.\nThe Moon is 26° up in the WNW · dark sky. Binoculars show it
- .\nEvery occultation this month\, for anywhere: https://occult.alokm.com/m
- oon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:star-2a669d97212b-san-diego-us@occult.alokm.com
 DTSTAMP:20261101T000000Z
 DTSTART:20261126T093042Z
@@ -585,6 +571,19 @@ DESCRIPTION:ε Gem (magnitude 3.2) disappears at 00:23:27 at the bright lim
   occultation this month\, for anywhere: https://occult.alokm.com/moon-star
  s-2027-10
 URL:https://occult.alokm.com/moon-stars-2027-10
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-73be3df38f68-san-diego-us@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271104T042735Z
+DTEND:20271104T042935Z
+SUMMARY:The Moon hides HR 7291 · mag 6.2
+DESCRIPTION:HR 7291 (magnitude 6.2) disappears at 21:27:35 at the dark limb
+  PDT\, seen from San Diego\, US.\nThe Moon is 7° up in the SW · dark sky
+ . Binoculars show it.\nEvery occultation this month\, for anywhere: https:
+ //occult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

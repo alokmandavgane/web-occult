@@ -10,20 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Asia/Shanghai
 BEGIN:VEVENT
-UID:star-2b714033f7e2-datong-cn@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261124T102931Z
-DTEND:20261124T105427Z
-SUMMARY:The Moon hides Alcyone (η Tau) · mag 2.8
-DESCRIPTION:Alcyone (η Tau) (magnitude 2.8) disappears at 18:29:31 at the 
- dark limb and reappears at 18:54:27 at the dark limb CST\, seen from Daton
- g\, CN.\nThe Moon is 21° up in the ENE · dark sky. Binoculars show it.\n
- Every occultation this month\, for anywhere: https://occult.alokm.com/moon
- -stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:star-59397dfe8703-datong-cn@occult.alokm.com
 DTSTAMP:20261201T000000Z
 DTSTART:20261216T102437Z
@@ -387,6 +373,72 @@ DESCRIPTION:48 Gem (magnitude 5.8) reappears at 04:28:30 at the dark limb C
  noculars show it.\nEvery occultation this month\, for anywhere: https://oc
  cult.alokm.com/moon-stars-2027-10
 URL:https://occult.alokm.com/moon-stars-2027-10
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-785d25f11ae3-datong-cn@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271114T191339Z
+DTEND:20271114T191539Z
+SUMMARY:The Moon hides Electra (17 Tau) · mag 3.7
+DESCRIPTION:Electra (17 Tau) (magnitude 3.7) reappears at 03:13:39 at the d
+ ark limb CST\, seen from Datong\, CN.\nThe Moon is 54° up in the WSW · d
+ ark sky. Binoculars show it.\nEvery occultation this month\, for anywhere:
+  https://occult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-473ca6a8723c-datong-cn@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271114T192707Z
+DTEND:20271114T192907Z
+SUMMARY:The Moon hides Taygeta (19 Tau) · mag 4.3
+DESCRIPTION:Taygeta (19 Tau) (magnitude 4.3) reappears at 03:27:07 at the d
+ ark limb CST\, seen from Datong\, CN.\nThe Moon is 52° up in the WSW · d
+ ark sky. Binoculars show it.\nEvery occultation this month\, for anywhere:
+  https://occult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-3e267a3a3fa3-datong-cn@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271114T194756Z
+DTEND:20271114T202314Z
+SUMMARY:The Moon hides Alcyone (η Tau) · mag 2.8
+DESCRIPTION:Alcyone (η Tau) (magnitude 2.8) disappears at 03:47:56 at the 
+ dark limb and reappears at 04:23:14 at the dark limb CST\, seen from Daton
+ g\, CN.\nThe Moon is 48° up in the W · dark sky. Binoculars show it.\nEv
+ ery occultation this month\, for anywhere: https://occult.alokm.com/moon-s
+ tars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-ecd72e1574f0-datong-cn@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271114T195333Z
+DTEND:20271114T195533Z
+SUMMARY:The Moon hides Maia (20 Tau) · mag 3.9
+DESCRIPTION:Maia (20 Tau) (magnitude 3.9) reappears at 03:53:33 at the dark
+  limb CST\, seen from Datong\, CN.\nThe Moon is 47° up in the W · dark s
+ ky. Binoculars show it.\nEvery occultation this month\, for anywhere: http
+ s://occult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-dd46eee7a83d-datong-cn@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271121T211456Z
+DTEND:20271121T211656Z
+SUMMARY:The Moon hides 35 Sex · mag 6.1
+DESCRIPTION:35 Sex (magnitude 6.1) reappears at 05:14:56 at the dark limb C
+ ST\, seen from Datong\, CN.\nThe Moon is 46° up in the SE · dark sky. Bi
+ noculars show it.\nEvery occultation this month\, for anywhere: https://oc
+ cult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

@@ -10,19 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:America/Sao_Paulo
 BEGIN:VEVENT
-UID:star-ced5cae1fbb9-sao-paulo-br@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261120T002750Z
-DTEND:20261120T002950Z
-SUMMARY:The Moon hides λ Psc · mag 4.5
-DESCRIPTION:λ Psc (magnitude 4.5) disappears at 21:27:50 at the dark limb 
- -03\, seen from São Paulo\, BR.\nThe Moon is 56° up in the NW · dark sk
- y. Binoculars show it.\nEvery occultation this month\, for anywhere: https
- ://occult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:star-c665d1a2db57-sao-paulo-br@occult.alokm.com
 DTSTAMP:20261201T000000Z
 DTSTART:20261208T091556Z
@@ -375,6 +362,58 @@ DESCRIPTION:76 Leo (magnitude 5.9) reappears at 04:21:49 at the dark limb -
   Binoculars show it.\nEvery occultation this month\, for anywhere: https:/
  /occult.alokm.com/moon-stars-2027-10
 URL:https://occult.alokm.com/moon-stars-2027-10
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-1a65cbd0080a-sao-paulo-br@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271108T005001Z
+DTEND:20271108T005201Z
+SUMMARY:The Moon hides θ Aqr · mag 4.3
+DESCRIPTION:θ Aqr (magnitude 4.3) disappears at 21:50:01 at the dark limb 
+ -03\, seen from São Paulo\, BR.\nThe Moon is 50° up in the WNW · dark s
+ ky. Binoculars show it.\nEvery occultation this month\, for anywhere: http
+ s://occult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-fb53d511877d-sao-paulo-br@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271110T021059Z
+DTEND:20271110T021259Z
+SUMMARY:The Moon hides 19 Psc · mag 5.0
+DESCRIPTION:19 Psc (magnitude 5.0) disappears at 23:10:59 at the dark limb 
+ -03\, seen from São Paulo\, BR.\nThe Moon is 44° up in the WNW · dark s
+ ky. Binoculars show it.\nEvery occultation this month\, for anywhere: http
+ s://occult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-821814d54b5c-sao-paulo-br@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271121T040424Z
+DTEND:20271121T040624Z
+SUMMARY:The Moon hides 31 Leo · mag 4.5
+DESCRIPTION:31 Leo (magnitude 4.5) reappears at 01:04:24 at the dark limb -
+ 03\, seen from São Paulo\, BR.\nThe Moon is 7° up in the ENE · dark sky
+ . Binoculars show it.\nEvery occultation this month\, for anywhere: https:
+ //occult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-e1e9e1e1aab5-sao-paulo-br@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271122T045540Z
+DTEND:20271122T045740Z
+SUMMARY:The Moon hides 58 Leo · mag 4.8
+DESCRIPTION:58 Leo (magnitude 4.8) reappears at 01:55:40 at the dark limb -
+ 03\, seen from São Paulo\, BR.\nThe Moon is 10° up in the E · dark sky.
+  Binoculars show it.\nEvery occultation this month\, for anywhere: https:/
+ /occult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

@@ -10,19 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Australia/Perth
 BEGIN:VEVENT
-UID:star-934c101869d8-perth-au@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261122T163753Z
-DTEND:20261122T163953Z
-SUMMARY:The Moon hides ι Ari · mag 5.1
-DESCRIPTION:ι Ari (magnitude 5.1) disappears at 00:37:53 at the dark limb 
- AWST\, seen from Perth\, AU.\nThe Moon is 28° up in the NW · dark sky. B
- inoculars show it.\nEvery occultation this month\, for anywhere: https://o
- ccult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:star-f06aa202dc1b-perth-au@occult.alokm.com
 DTSTAMP:20261201T000000Z
 DTSTART:20261213T133740Z
@@ -477,6 +464,19 @@ DESCRIPTION:χ Vir (magnitude 4.7) reappears at 04:39:28 at the dark limb A
  rs show it.\nEvery occultation this month\, for anywhere: https://occult.a
  lokm.com/moon-stars-2027-10
 URL:https://occult.alokm.com/moon-stars-2027-10
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-14d1b4132e7a-perth-au@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271109T154734Z
+DTEND:20271109T154934Z
+SUMMARY:The Moon hides κ Psc · mag 4.9
+DESCRIPTION:κ Psc (magnitude 4.9) disappears at 23:47:34 at the dark limb 
+ AWST\, seen from Perth\, AU.\nThe Moon is 33° up in the WNW · dark sky. 
+ Binoculars show it.\nEvery occultation this month\, for anywhere: https://
+ occult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

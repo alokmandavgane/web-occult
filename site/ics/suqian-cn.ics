@@ -10,32 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Asia/Shanghai
 BEGIN:VEVENT
-UID:star-b5b15148f4c9-suqian-cn@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261124T094210Z
-DTEND:20261124T094410Z
-SUMMARY:The Moon hides Maia (20 Tau) · mag 3.9
-DESCRIPTION:Maia (20 Tau) (magnitude 3.9) disappears at 17:42:10 at the dar
- k limb CST\, seen from Suqian\, CN.\nThe Moon is 14° up in the ENE · dus
- k. Binoculars show it.\nEvery occultation this month\, for anywhere: https
- ://occult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:star-6f2a7849a2ee-suqian-cn@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261124T100359Z
-DTEND:20261124T100559Z
-SUMMARY:The Moon hides Electra (17 Tau) · mag 3.7
-DESCRIPTION:Electra (17 Tau) (magnitude 3.7) reappears at 18:03:59 at the d
- ark limb CST\, seen from Suqian\, CN.\nThe Moon is 18° up in the ENE · d
- ark sky. Binoculars show it.\nEvery occultation this month\, for anywhere:
-  https://occult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:star-ccbeed3a2971-suqian-cn@occult.alokm.com
 DTSTAMP:20261101T000000Z
 DTSTART:20261127T172235Z
@@ -362,6 +336,72 @@ DESCRIPTION:48 Gem (magnitude 5.8) reappears at 04:46:00 at the dark limb C
  noculars show it.\nEvery occultation this month\, for anywhere: https://oc
  cult.alokm.com/moon-stars-2027-10
 URL:https://occult.alokm.com/moon-stars-2027-10
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-9e462a8b90f0-suqian-cn@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271101T015840Z
+DTEND:20271101T020040Z
+SUMMARY:The Moon hides Antares (α Sco) · mag 1.0
+DESCRIPTION:Antares (α Sco) (magnitude 1.0) reappears at 09:58:40 at the b
+ right limb CST\, seen from Suqian\, CN.\nThe Moon is 7° up in the SE · d
+ aylight\, Sun +35°. Binoculars show it.\nEvery occultation this month\, f
+ or anywhere: https://occult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-3221c03ec5f6-suqian-cn@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271114T183738Z
+DTEND:20271114T190957Z
+SUMMARY:The Moon hides Electra (17 Tau) · mag 3.7
+DESCRIPTION:Electra (17 Tau) (magnitude 3.7) disappears at 02:37:38 at the 
+ dark limb and reappears at 03:09:57 at the dark limb CST\, seen from Suqia
+ n\, CN.\nThe Moon is 58° up in the W · dark sky. Binoculars show it.\nEv
+ ery occultation this month\, for anywhere: https://occult.alokm.com/moon-s
+ tars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-65400fa3bf37-suqian-cn@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271114T194601Z
+DTEND:20271114T194801Z
+SUMMARY:The Moon hides Taygeta (19 Tau) · mag 4.3
+DESCRIPTION:Taygeta (19 Tau) (magnitude 4.3) reappears at 03:46:01 at the d
+ ark limb CST\, seen from Suqian\, CN.\nThe Moon is 45° up in the W · dar
+ k sky. Binoculars show it.\nEvery occultation this month\, for anywhere: h
+ ttps://occult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-dfa9d88c9376-suqian-cn@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271114T200554Z
+DTEND:20271114T200754Z
+SUMMARY:The Moon hides Maia (20 Tau) · mag 3.9
+DESCRIPTION:Maia (20 Tau) (magnitude 3.9) reappears at 04:05:54 at the dark
+  limb CST\, seen from Suqian\, CN.\nThe Moon is 41° up in the W · dark s
+ ky. Binoculars show it.\nEvery occultation this month\, for anywhere: http
+ s://occult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-e5f0d3604320-suqian-cn@occult.alokm.com
+DTSTAMP:20271101T000000Z
+DTSTART:20271121T213530Z
+DTEND:20271121T213730Z
+SUMMARY:The Moon hides 35 Sex · mag 6.1
+DESCRIPTION:35 Sex (magnitude 6.1) reappears at 05:35:30 at the dark limb C
+ ST\, seen from Suqian\, CN.\nThe Moon is 56° up in the SE · dark sky. Bi
+ noculars show it.\nEvery occultation this month\, for anywhere: https://oc
+ cult.alokm.com/moon-stars-2027-11
+URL:https://occult.alokm.com/moon-stars-2027-11
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
