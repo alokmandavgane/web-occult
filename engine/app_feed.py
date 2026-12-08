@@ -3,6 +3,7 @@
 
   .venv/bin/python engine/app_feed.py build [--start 2026-12] [--months 120]   -> data/app/v1/
   .venv/bin/python engine/app_feed.py check 2036-11 [--samples 12]             a month against Skyfield
+  .venv/bin/python engine/app_feed.py vectors <dir>                            test cases for the app's solver
 
 The app bundles these and solves any latitude and longitude on the phone with a port of `MonthModel` /
 `visible` (engine/star_occultations.py), so a month here is the portal's own month file with two cuts and
@@ -99,14 +100,50 @@ def check(ym, samples):
     return worst
 
 
+# The app's Kotlin solver is held to this engine by the same months and places: two months with planets in them
+# (Mercury and Venus in 2027-08, Mars in 2027-12), five places from 70 N to 34 S. Reads data/app/v1 only.
+VECTOR_MONTHS = ("2027-08", "2027-12")
+VECTOR_PLACES = (("New Delhi", 28.6139, 77.2090), ("Kinshasa", -4.3276, 15.3136), ("Tromso", 69.6492, 18.9553),
+                 ("Sydney", -33.8688, 151.2093), ("Mexico City", 19.4326, -99.1332))
+
+
+def vectors(out_dir):
+    """<dir>/occult-months.json (the two months, in a year file's shape) and <dir>/occult-expected.json: every event
+    `MonthModel.events` finds at each place, unrounded, and which contacts `visible()` keeps per instrument."""
+    from star_occultations import MonthModel, visible
+    year = json.load(open(os.path.join(OUT_DIR, f"{LAYER}-{VECTOR_MONTHS[0][:4]}.json")))
+    year["months"] = [m for m in year["months"] if m["month"] in VECTOR_MONTHS]
+    assert len(year["months"]) == len(VECTOR_MONTHS)
+    cases = []
+    for d in year["months"]:
+        model = MonthModel(d)
+        targets = MonthModel.star_list(d) + MonthModel.planet_list(d)
+        for name, lat, lon in VECTOR_PLACES:
+            evs = model.events(targets, lat, lon)
+            for e in evs:
+                e["visible"] = {k: sorted(visible(e, k)) for k in INSTRUMENTS}
+            cases.append({"month": d["month"], "place": name, "lat": lat, "lon": lon, "events": evs})
+    os.makedirs(out_dir, exist_ok=True)
+    with open(os.path.join(out_dir, "occult-months.json"), "w") as f:
+        json.dump(year, f, ensure_ascii=False, separators=(",", ":"))
+    with open(os.path.join(out_dir, "occult-expected.json"), "w") as f:
+        json.dump(cases, f, ensure_ascii=False, separators=(",", ":"))
+    n = sum(len(c["events"]) for c in cases)
+    print(f"wrote {out_dir}: {len(cases)} place-months, {n} events, "
+          f"{sum(1 for c in cases for e in c['events'] if e.get('planet'))} of planets")
+
+
 def main():
     ap = argparse.ArgumentParser()
     sub = ap.add_subparsers(dest="cmd", required=True)
     b = sub.add_parser("build"); b.add_argument("--start", default=START); b.add_argument("--months", type=int, default=MONTHS)
     c = sub.add_parser("check"); c.add_argument("ym"); c.add_argument("--samples", type=int, default=12)
+    v = sub.add_parser("vectors"); v.add_argument("dir")
     args = ap.parse_args()
     if args.cmd == "build":
         build(args.start, args.months)
+    elif args.cmd == "vectors":
+        vectors(args.dir)
     else:
         assert check(args.ym, args.samples) <= 0.5
 
