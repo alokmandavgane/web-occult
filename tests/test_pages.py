@@ -237,3 +237,40 @@ def test_location_pages_load_the_shared_helpers_first():
         at = tail.index("/js/site.js?v=")
         for mine in re.finditer(r'<script src="/js/(?:occultation|moons|moonstars|asteroid-month)\.js|<script>', tail):
             assert at < mine.start(), f"{name} runs its own script before site.js"
+
+
+def test_moons_first_view_is_written_by_the_pages_own_script():
+    """The Jupiter and Saturn pages' first view (New Delhi, what it can see) comes from RENDER_JS under node — there is
+    no Python renderer. The rows must be the events with the planet over 10 degrees up and the Sun 6 down, worked out
+    here from the page's own data with plain trigonometry, in time order; and the built page must carry them."""
+    import math
+    import shutil
+    if not shutil.which("node"):
+        pytest.skip("node not installed")
+    import build_jupiter as bj
+    name, lat, lon, _ = bj.DEFAULT_PLACE
+
+    def alt(s, ra, dec):
+        dd = s / 86400 + 2440587.5 - 2451545
+        gmst = (280.46061837 + 360.98564736629 * dd + 0.000387933 * (dd / 36525) ** 2) % 360
+        ha = math.radians(gmst + lon - ra)
+        return math.degrees(math.asin(math.sin(math.radians(lat)) * math.sin(math.radians(dec))
+                                      + math.cos(math.radians(lat)) * math.cos(math.radians(dec)) * math.cos(ha)))
+
+    good = lambda s, it: alt(s, it["ra"], it["dec"]) > 10 and alt(s, it["sra"], it["sdec"]) < -6
+    site = os.path.join(HERE, "..", "site")
+    rows = 0
+    for planet in ("jupiter", "saturn"):
+        pages = sorted(glob.glob(os.path.join(site, f"{planet}-moons-*.html")))
+        assert pages
+        for path in pages[:: max(1, len(pages) // 4)]:
+            page = open(path).read()
+            meta = json.loads(re.search(r'<script type="application/json" id="jmeta">(.*?)</script>', page, re.S).group(1).replace("<\\/", "</"))
+            want = [it["t"] for it in sorted(meta["items"], key=lambda it: it["t"])
+                    if (good(it["t"], it) if it["kind"] in ("mutual", "grs")
+                        else any(h and h["seen"] and good(h["t"], it) for h in (it["start"], it["end"])))]
+            pre = bj.prerender(meta)
+            assert [int(t) for t in re.findall(r'<li class="jev [^"]*" data-t="(\d+)"', pre["nights"])] == want, path
+            assert pre["n"] == len(want) and pre["nights"] in page and pre["cal"] in page and pre["count"] in page, path
+            rows += len(want)
+    assert rows > 50

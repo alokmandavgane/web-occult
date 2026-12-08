@@ -9,8 +9,9 @@ map of the path, the finder chart, the chord you would time, the fade, the whole
      shares: site/js/asteroid.js, site/js/asteroid-month.js, site/js/cities-<audience>.js, site/img/map-<audience>-thumb.svg
 
 `LIB_JS` (site/js/asteroid.js, shared by both pages) holds the twins: `solve()` / `toCentre()` mirror `local()` /
-`to_centre()` in the engine, and `you()` mirrors `you_html()` here, with the same rounding (floor(x + 0.5)) — change
-them TOGETHER. The month page prerenders New Delhi; the browser recomputes for the chosen place.
+`to_centre()` in the engine — change them TOGETHER. The verdict (`you()`) and the month list exist once, in the JS:
+the build runs LIB_JS + MONTH_JS under node (`prerender`, scripts/prerender.js) for New Delhi's first view, and the
+browser recomputes for the chosen place. tests/test_asteroid_pages.py holds `you()` to its own statement of the verdict.
 
 The event page is the site's only third-party request: Leaflet from cdnjs (with integrity hashes) and OpenStreetMap
 tiles. Everything else it draws itself, and the month pages fetch nothing from anyone else.
@@ -19,8 +20,6 @@ tiles. Everything else it draws itself, and the month pages fetch nothing from a
 import json
 import math
 import sys
-import zoneinfo
-from datetime import datetime, timedelta, timezone
 
 from build_pages import FOOTER, OUT, ROOT, SITE_NAME, Proj, asset, cities_js, esc, head, site_js_url
 
@@ -29,8 +28,6 @@ sys.path.insert(0, str(ROOT / "engine"))
 MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August",
           "September", "October", "November", "December"]
 DEFAULT_PLACE = ("New Delhi", 28.6139, 77.2090, "Asia/Kolkata")
-COMPASS = ["N", "NNE", "NE", "ENE", "E", "ESE", "SE", "SSE", "S", "SSW", "SW", "WSW", "W", "WNW", "NW", "NNW"]
-WEEKDAYS = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"]
 MAP_W = 400
 
 # What you can watch an event with, as a rule of thumb — NOT a computed number, and the page says so. The limit is the
@@ -62,14 +59,6 @@ def r1(x):
     return f"{math.floor(x * 10 + 0.5) / 10:.1f}"
 
 
-def compass(az):
-    return COMPASS[int((az + 11.25) // 22.5) % 16]
-
-
-def sky_text(sun_alt):
-    return "daylight" if sun_alt > 0 else "twilight" if sun_alt > -6 else "dusk" if sun_alt > -12 else "dark sky"
-
-
 def star_label(st):
     return "Gaia DR3 …" + st["gaia"][-7:]
 
@@ -97,30 +86,6 @@ def pct(p):
     """A probability as the page shows it: whole percent, never a flat 0 or 100. Twin of JS pct()."""
     r = r0(p * 100)
     return ">99%" if r >= 100 else "<1%" if r <= 0 else f"{r}%"
-
-
-def you_html(ev, s, tc):
-    """The place-dependent lines of a card: (verdict class, what you see, where to look, the chance of an occultation
-    there, how far you would have to travel to stand in the path — whole km, 0 inside it and -1 with the star down, so
-    the list can sort on it). Twin of JS you()."""
-    R, sig = ev["el"]["R"], ev["sigma_km"] or 0.0
-    d = abs(s["d"])
-    ground, brg = tc
-    look = f"Star {r0(s['star_alt'])}° up in the {compass(s['star_az'])} · {sky_text(s['sun_alt'])}"
-    if s["star_alt"] < 0:
-        return "below", "The star is below your horizon then", f"Star {r0(-s['star_alt'])}° below the horizon", "", -1
-    edge = ground * (d - R) / d if d > 0 else 0.0
-    p = pct(chance(ev, s))
-    if d <= R:
-        return "in", (f"You're inside the path, {r0(ground)} km from the centre line. "
-                      f"The star vanishes for up to {r1(s['dur'])} s"), look, p, 0
-    if d <= R + sig:
-        return "near", (f"The edge is {r0(edge)} km to the {compass(brg)}, within 1σ ({r0(sig)} km). "
-                        f"Worth watching"), look, p, r0(edge)
-    if d <= R + 2 * sig:
-        return "chance", (f"The edge is {r0(edge)} km to the {compass(brg)}, outside 1σ ({r0(sig)} km) but "
-                          f"inside 2σ. A long shot"), look, p, r0(edge)
-    return "out", f"The path passes {r0(edge)} km to the {compass(brg)}", look, p, r0(edge)
 
 
 def path_d(proj, runs, close=False, tol=0.14):
@@ -219,21 +184,12 @@ def card_static(ev, proj, land=""):
 
 def tile(value, label, title="", cls=""):
     """One figure and what it means, as a boxed tile — the card's facts were one long line, and a long line is read, not
-    scanned. Twin of JS tile()."""
+    scanned."""
     at = f' title="{title}"' if title else ""
     return f'<span class="st {cls}"{at}><b>{value}</b><span class="k">{label}</span></span>'.replace('class="st "', 'class="st"')
 
 
-def travel_tile(y):
-    """The one tile that depends on where the reader stands: how far to drive to be in the path. Twin of JS travelTile()."""
-    if y[4] < 0:
-        return "—", "star is down"
-    if y[4] == 0:
-        return "inside", "the path"
-    return f"{y[4]:,} km", "to the path"
-
-
-def stats_html(ev, y=None):
+def stats_html(ev, travel=None):
     """The card's numbers as separate tiles, one figure each: a night's events are meant to be scanned, not read. Every
     tile but the last is the same wherever you stand; the page's JS rewrites that one (and only that one) per place."""
     a, st = ev["asteroid"], ev["star"]
@@ -253,30 +209,40 @@ def stats_html(ev, y=None):
                    "The shadow is exactly as wide as the asteroid" + (f'; the path sits within {r0(ev["sigma_km"])} km of where it is drawn (1σ)'
                                                                      if ev["sigma_km"] is not None else ""))
             + tile(f'{r0(ev["moon_illum"] * 100)}%', f'moon, {r0(ev["moon_sep"])}° off', "How much of the Moon is lit and how far it sits from the star")
-            + tile(*(travel_tile(y) if y else ("—", "to the path")),
+            + tile(*(travel or ("—", "to the path")),
                    title="How far to the path's nearest edge: the drive that puts you inside the shadow", cls="st-travel")
             + "</div>")
 
 
-def card_html(ev, proj, s, tc, tz, land=""):
+def card_html(ev, proj, c, land=""):
+    """One card: the event's own facts from here, and what depends on the place — `c`, the page script's own place()
+    for this event (verdict, local time, where to look, the drive, the pin), which the browser rewrites per reader."""
     svg, title, _ = card_static(ev, proj, land)
-    y = you_html(ev, s, tc)
-    cls, what, look, p = y[0], y[1], y[2], y[3]
-    stats = stats_html(ev, y)
-    t = datetime.strptime(ev["el"]["t0"], "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc) + timedelta(seconds=s["tau"])
-    lt = t.astimezone(tz)
+    svg = svg.replace('cx="-20" cy="-20"', f'cx="{c["pin"][0]}" cy="{c["pin"][1]}"')
     more = f'<a class="ast-more" href="/asteroid?e={esc(ev["id"])}">Map, finder chart &amp; download →</a>'
-    return (f'<article class="ast v-{cls}" id="{esc(ev["id"])}" data-id="{esc(ev["id"])}" data-mag="{ev["combined_mag"]}">{svg}<div class="ast-body">'
-            f'<div class="ast-top"><span class="ast-day">{lt.strftime("%a %-d %b")}</span>'
-            f'<span class="ast-time">{lt.strftime("%H:%M:%S")}</span> {title}</div>'
-            f'<div class="ast-you"><b class="ast-p" title="The chance the shadow covers this place, allowing for the path\'s 1σ">{p + " chance" if p else ""}</b>'
-            f'<span class="ast-say">{what}</span></div><div class="ast-look">{look}</div>'
-            f'{stats}{more}</div></article>')
+    return (f'<article class="ast v-{c["cls"]}" id="{esc(ev["id"])}" data-id="{esc(ev["id"])}" data-mag="{ev["combined_mag"]}">{svg}<div class="ast-body">'
+            f'<div class="ast-top"><span class="ast-day">{esc(c["day"])}</span>'
+            f'<span class="ast-time">{esc(c["time"])}</span> {title}</div>'
+            f'<div class="ast-you"><b class="ast-p" title="The chance the shadow covers this place, allowing for the path\'s 1σ">{esc(c["p"])}</b>'
+            f'<span class="ast-say">{esc(c["say"])}</span></div><div class="ast-look">{esc(c["look"])}</div>'
+            f'{stats_html(ev, c["travel"])}{more}</div></article>')
 
 
-def night_key(ev, tz):
-    t = datetime.strptime(ev["t_geo"], "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)
-    return (t.astimezone(tz) - timedelta(hours=12)).date()
+def prerender(meta, events):
+    """A month's first view (New Delhi, every event, by time) from the page's own scripts under node: each card's
+    place-dependent words, the nights with a slot per card, the calendar and the count line. MONTH_JS is the only
+    renderer; `meta` is what the page carries in #ast-meta."""
+    import shutil
+    import subprocess
+    if not shutil.which("node"):
+        sys.exit("build_asteroids: node is needed to prerender the asteroid pages (the page's own script writes them)")
+    name, lat, lon, tz = DEFAULT_PLACE
+    job = {"src": LIB_JS + "\n" + MONTH_JS, "global": "OccultAsteroidMonth", "meta": meta,
+           "args": [events, {"lat": lat, "lon": lon, "label": name}, tz, {"filter": "all", "sort": "time", "inst": "any"}]}
+    run = subprocess.run(["node", str(ROOT / "scripts" / "prerender.js")], input=json.dumps(job), capture_output=True, text=True)
+    if run.returncode:
+        sys.exit("build_asteroids: prerender failed\n" + run.stderr)
+    return json.loads(run.stdout)
 
 
 AST_CSS = """
@@ -461,8 +427,8 @@ EVENT_CSS = """
 
 LIB_JS = r"""
 /* occult.alokm.com — asteroid occultations: the solver both pages run, and the drawings they show.
-   solve() / toCentre() / you() are twins of local() / to_centre() / you_html() in the engine and its builder;
-   tests/test_asteroid_pages.py runs them against each other. Keep the rounding (floor(x + 0.5)) identical. */
+   solve() / toCentre() are twins of local() / to_centre() in the engine; tests/test_asteroid_pages.py runs them
+   against each other, and you() against the verdict the engine's numbers call for. Keep the rounding (floor(x + 0.5)) identical. */
 (function () {
   var C = 299792.458, AE = 6378.137, FE = 1 / 298.257223563, RAD = Math.PI / 180, WE = 360.98564736629 * RAD / 86400;
   var COMPASS = ['N','NNE','NE','ENE','E','ESE','SE','SSE','S','SSW','SW','WSW','W','WNW','NW','NNW'];
@@ -569,7 +535,7 @@ LIB_JS = r"""
     return (erf((R - d) / (sig * Math.SQRT2)) - erf((-R - d) / (sig * Math.SQRT2))) / 2;
   }
   function pct(p) { var r = r0(p * 100); return r >= 100 ? '>99%' : r <= 0 ? '<1%' : r + '%'; }   // twin of pct()
-  function you(ev, s, tc) {   // twin of you_html()
+  function you(ev, s, tc) {   // the verdict for a place; the test file states what it must say
     var R = ev.el.R, sig = ev.sigma_km || 0, d = Math.abs(s.d), ground = tc[0], brg = tc[1];
     var look = 'Star ' + r0(s.star_alt) + '° up in the ' + compass(s.star_az) + ' · ' + sky(s.sun_alt);
     if (s.star_alt < 0) return ['below', 'The star is below your horizon then', 'Star ' + r0(-s.star_alt) + '° below the horizon', '', -1];
@@ -816,29 +782,98 @@ LIB_JS = r"""
 
 MONTH_JS = r"""
 (function () {
-  var A = window.OccultAsteroids, META = JSON.parse(document.getElementById('ast-meta').textContent);
-  META.cities = window.OccultCities || {};      // js/cities-<audience>.js, loaded just before this file
-  var RAD = Math.PI / 180, F = A.fmt;
+  // The build runs this under node (scripts/prerender.js, after js/asteroid.js) to write each page's first view, so
+  // everything down to "in the browser only" must work without a document.
+  var A = window.OccultAsteroids, META = null, RAD = Math.PI / 180, F = A.fmt, B, K, SC, LIM = {};
+  function setup(meta) {
+    META = meta; B = META.bbox; K = Math.cos(META.lat0 * RAD); SC = META.mapW / ((B[2] - B[0]) * K);
+    META.instruments.forEach(function (i) { LIM[i[0]] = i[2]; });
+  }
   function tzLabel(tz) { try { return new Intl.DateTimeFormat('en-GB', { timeZone: tz, timeZoneName: 'short' }).formatToParts(new Date(Date.parse(META.t0) + 864e6)).filter(function (p) { return p.type === 'timeZoneName'; })[0].value; } catch (e) { return tz; } }
   function dateKey(ms, tz) { try { return new Intl.DateTimeFormat('en-CA', { timeZone: tz, year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date(ms)); } catch (e) { return new Date(ms).toISOString().slice(0, 10); } }
-  function keyLabel(k) { var p = k.split('-'); return new Date(Date.UTC(+p[0], +p[1] - 1, +p[2], 12)).toLocaleDateString('en-GB', { timeZone: 'UTC', weekday: 'short', day: 'numeric', month: 'short' }).replace(',', ''); }
-  var B = META.bbox, K = Math.cos(META.lat0 * RAD), SC = META.mapW / ((B[2] - B[0]) * K);
+  // own names, not the browser's: Chrome writes "Sept" where Safari and the build's node may not
+  function keyLabel(k) { var p = k.split('-'), dt = new Date(Date.UTC(+p[0], +p[1] - 1, +p[2], 12));
+    return ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'][dt.getUTCDay()] + ' ' + (+p[2]) + ' ' + ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'][+p[1] - 1]; }
   function xy(lat, lon) { return [(lon - B[0]) * K * SC, (B[3] - lat) * SC]; }
+  function travelTile(y) {   // the one tile that depends on where the reader stands: how far to drive to be in the path
+    if (y[4] < 0) return ['—', 'star is down'];
+    if (y[4] === 0) return ['inside', 'the path'];
+    return [y[4].toLocaleString('en-GB') + ' km', 'to the path'];
+  }
+  // What a card says that depends on the place: the verdict, the local time, where to look, the drive, the pin.
+  function place(ev, loc, tz) {
+    var s = A.solve(ev.el, loc.lat, loc.lon), tc = A.toCentre(ev.el, loc.lat, loc.lon), y = A.you(ev, s, tc);
+    var t = Date.parse(ev.el.t0) + s.tau * 1000, p = xy(loc.lat, loc.lon);
+    return { cls: y[0], time: F.t(t, tz), day: keyLabel(dateKey(t, tz)), p: y[3] ? y[3] + ' chance' : '', say: y[1], look: y[2],
+             travel: travelTile(y), pin: [p[0].toFixed(1), p[1].toFixed(1)], near: y[0] === 'in' || y[0] === 'near', t: t, km: y[4] };
+  }
+  // The month for one place: every card's place-dependent words (`cards`, by event id), and the page around them as
+  // HTML — the nights with a slot (<i data-card>) where each card goes, the calendar, the count line. The ONE
+  // renderer: the build calls it under node for the page's first view, the browser for every other place and setting.
+  function compose(events, loc, tz, o) {
+    var groups = {}, order = [], mine = 0, lim = LIM[o.inst], rows = [], cards = {};
+    function slot(id) { return '<i data-card="' + id + '"></i>'; }
+    events.forEach(function (ev) {
+      var c = cards[ev.id] = place(ev, loc, tz);
+      if (c.near) mine++;
+      c.show = (o.filter !== 'near' || c.near) && ev.combined_mag <= lim;
+      var k = dateKey(Date.parse(ev.t_geo) - 432e5, tz);
+      if (!groups[k]) { groups[k] = { list: [], mine: 0, shown: 0 }; order.push(k); }
+      groups[k].list.push(ev.id); if (c.near) groups[k].mine++;
+      if (c.show) { groups[k].shown++; rows.push({ id: ev.id, k: k, t: c.t, travel: c.km < 0 ? Infinity : c.km, mag: ev.combined_mag }); }
+    });
+    order.sort();
+    var nights = '';
+    if (o.sort === 'time') {
+      order.forEach(function (k) {
+        var g = groups[k];
+        var cnt = g.shown < g.list.length ? g.shown + ' of ' + g.list.length + ' events'      // a filter is hiding some of the night
+                                          : g.list.length + (g.list.length === 1 ? ' event' : ' events');
+        nights += '<section class="night" id="night-' + k + '"' + (g.shown ? '' : ' hidden') + '><header class="night-head"><h3>Night of ' + keyLabel(k)
+          + '</h3><span class="hint">' + cnt + (g.mine ? ' · ' + g.mine + ' near you' : '') + '</span></header>' + g.list.map(slot).join('') + '</section>';
+      });
+    } else {
+      // out of date order the night sections mean nothing, so the list runs flat and every card carries its own date.
+      // The calendar still links into it: an empty anchor marks where each night's first card has landed.
+      rows.sort(o.sort === 'travel' ? function (a, b) { return a.travel - b.travel || a.t - b.t; }
+                                    : function (a, b) { return a.mag - b.mag || a.t - b.t; });
+      var seen = {};
+      nights += '<section class="night"' + (rows.length ? '' : ' hidden') + '><header class="night-head"><h3>' + (o.sort === 'travel' ? 'Nearest to you first' : 'Brightest first')
+        + '</h3><span class="hint">' + rows.length + (rows.length === 1 ? ' event' : ' events') + '</span></header>'
+        + rows.map(function (r) { var an = seen[r.k] ? '' : '<span class="night-anchor" id="night-' + r.k + '"></span>'; seen[r.k] = 1; return an + slot(r.id); }).join('') + '</section>';
+    }
+    if (!rows.length) {                    // every event filtered away: say which setting did it, or the page just goes blank
+      nights += '<p class="hint">' + (!events.length ? 'No asteroid shadows cross India at night this month.'
+        : o.inst !== 'any' && o.filter === 'near' ? 'Nothing this month is both over you and bright enough for that aperture.'
+        : o.inst !== 'any' ? 'Nothing this month is bright enough for that aperture. A camera or a bigger telescope would show these.'
+        : 'No path crosses your place this month. Turn off “Only paths over me” to see every path across India.') + '</p>';
+    }
+    var YM = META.t0.slice(0, 7).split('-'), y = +YM[0], mo = +YM[1], ndays = new Date(Date.UTC(y, mo, 0)).getUTCDate(), first = (new Date(Date.UTC(y, mo - 1, 1)).getUTCDay() + 6) % 7, cal = '';
+    ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'].forEach(function (w) { cal += '<div class="cal-wd">' + w + '</div>'; });
+    for (var e = 0; e < first; e++) cal += '<div class="cal-cell empty"></div>';
+    for (var d = 1; d <= ndays; d++) {
+      var ck = y + '-' + String(mo).padStart(2, '0') + '-' + String(d).padStart(2, '0'), g = groups[ck];
+      var n = g ? g.shown : 0, inner = '<span class="cal-d">' + d + '</span><span class="cal-n">' + (n || '') + '</span>';
+      cal += n ? '<a class="cal-cell has' + (g.mine ? ' mine' : '') + '" href="#night-' + ck + '">' + inner + '</a>' : '<div class="cal-cell">' + inner + '</div>';
+    }
+    // plain text: the label is a place name the reader may have typed
+    var count = events.length + ' asteroid occultations cross India at night this month · ' + mine + ' pass over ' + loc.label
+      + ' (inside the path or within its 1σ margin)' + (rows.length < events.length ? ' · showing ' + rows.length : '');
+    return { cards: cards, nights: nights, cal: cal, count: count, flat: o.sort !== 'time', mine: mine, nights_n: order.length };
+  }
+  window.OccultAsteroidMonth = { setup: setup, compose: compose };
+  if (typeof document === 'undefined') return;
 
-  var data = null, LOC = null, FILTER = 'all', SORT = 'time', INST = 'any', LIM = {};
-  META.instruments.forEach(function (i) { LIM[i[0]] = i[2]; });
+  // ---------- in the browser only ----------
+  setup(JSON.parse(document.getElementById('ast-meta').textContent));
+  META.cities = window.OccultCities || {};      // js/cities-<audience>.js, loaded just before this file
+  var data = null, LOC = null, FILTER = 'all', SORT = 'time', INST = 'any';
   try { var sl = JSON.parse(localStorage.getItem('occult-loc')); if (sl && isFinite(sl.lat)) LOC = sl; } catch (e) {}
   if (!LOC) LOC = { lat: META.defaultPlace[1], lon: META.defaultPlace[2], label: META.defaultPlace[0] };
   function keep(k, v, ok) { try { var s = localStorage.getItem(k); return ok(s) ? s : v; } catch (e) { return v; } }
   FILTER = keep('occult-ast-filter', FILTER, function (s) { return s === 'near'; });
   SORT = keep('occult-ast-sort', SORT, function (s) { return s === 'travel' || s === 'mag'; });
   INST = keep('occult-ast-inst', INST, function (s) { return s && LIM[s] !== undefined; });
-  function travelTile(y) {   // twin of travel_tile()
-    if (y[4] < 0) return ['—', 'star is down'];
-    if (y[4] === 0) return ['inside', 'the path'];
-    return [y[4].toLocaleString('en-GB') + ' km', 'to the path'];
-  }
-  function dayLabel(ms, tz) { try { return new Date(ms).toLocaleDateString('en-GB', { timeZone: tz, weekday: 'short', day: 'numeric', month: 'short' }).replace(',', ''); } catch (e) { return ''; } }
   function tzOf(loc) { var c = META.cities[loc.label]; return (c && c[2]) || (loc.label === META.defaultPlace[0] ? META.defaultPlace[3] : Intl.DateTimeFormat().resolvedOptions().timeZone); }
   var countLine = document.getElementById('count-line'), nightsEl = document.getElementById('ast-nights'), calEl = document.getElementById('ast-cal');
   var cards = {}; document.querySelectorAll('article.ast').forEach(function (a) { cards[a.dataset.id] = a; });
@@ -859,76 +894,29 @@ MONTH_JS = r"""
   wire('ast-inst', 'occult-ast-inst', INST, function (v) { INST = v; });
   function render() {
     if (!data) return;
-    var tz = tzOf(LOC), groups = {}, order = [], mine = 0, lim = LIM[INST], rows = [];
-    data.events.forEach(function (ev) {
-      var s = A.solve(ev.el, LOC.lat, LOC.lon), tc = A.toCentre(ev.el, LOC.lat, LOC.lon), y = A.you(ev, s, tc), a = cards[ev.id];
-      if (!a) return;
-      var t = Date.parse(ev.el.t0) + s.tau * 1000, tv = travelTile(y), tb = a.querySelector('.st-travel');
-      a.className = 'ast v-' + y[0];
-      a.querySelector('.ast-time').textContent = F.t(t, tz);
-      a.querySelector('.ast-day').textContent = dayLabel(t, tz);
-      a.querySelector('.ast-p').textContent = y[3] ? y[3] + ' chance' : '';
-      a.querySelector('.ast-say').textContent = y[1];
-      a.querySelector('.ast-look').textContent = y[2];
-      tb.querySelector('b').textContent = tv[0]; tb.querySelector('.k').textContent = tv[1];
-      var p = xy(LOC.lat, LOC.lon), pin = a.querySelector('.ast-pin'); pin.setAttribute('cx', p[0].toFixed(1)); pin.setAttribute('cy', p[1].toFixed(1));
-      var near = y[0] === 'in' || y[0] === 'near'; if (near) mine++;
-      var show = (FILTER !== 'near' || near) && ev.combined_mag <= lim;
-      a.hidden = !show;
-      var k = dateKey(Date.parse(ev.t_geo) - 432e5, tz);
-      if (!groups[k]) { groups[k] = { list: [], mine: 0, shown: 0 }; order.push(k); }
-      groups[k].list.push(a); if (near) groups[k].mine++;
-      if (show) { groups[k].shown++; rows.push({ a: a, k: k, t: t, travel: y[4] < 0 ? Infinity : y[4], mag: ev.combined_mag }); }
+    var tz = tzOf(LOC), R = compose(data.events.filter(function (ev) { return cards[ev.id]; }), LOC, tz, { filter: FILTER, sort: SORT, inst: INST });
+    Object.keys(R.cards).forEach(function (id) {       // the cards are the page's own: only their place-dependent words change
+      var a = cards[id], c = R.cards[id], tb = a.querySelector('.st-travel'), pin = a.querySelector('.ast-pin');
+      a.className = 'ast v-' + c.cls;
+      a.querySelector('.ast-time').textContent = c.time;
+      a.querySelector('.ast-day').textContent = c.day;
+      a.querySelector('.ast-p').textContent = c.p;
+      a.querySelector('.ast-say').textContent = c.say;
+      a.querySelector('.ast-look').textContent = c.look;
+      tb.querySelector('b').textContent = c.travel[0]; tb.querySelector('.k').textContent = c.travel[1];
+      pin.setAttribute('cx', c.pin[0]); pin.setAttribute('cy', c.pin[1]);
+      a.hidden = !c.show;
     });
-    order.sort();
-    var frag = document.createDocumentFragment();
-    nightsEl.className = SORT === 'time' ? '' : 'flat';
-    if (SORT === 'time') {
-      order.forEach(function (k) {
-        var g = groups[k];
-        var sec = document.createElement('section'); sec.className = 'night'; sec.id = 'night-' + k; sec.hidden = !g.shown;
-        var cnt = g.shown < g.list.length ? g.shown + ' of ' + g.list.length + ' events'      // a filter is hiding some of the night
-                                          : g.list.length + (g.list.length === 1 ? ' event' : ' events');
-        sec.innerHTML = '<header class="night-head"><h3>Night of ' + keyLabel(k) + '</h3><span class="hint">' + cnt + (g.mine ? ' · ' + g.mine + ' near you' : '') + '</span></header>';
-        g.list.forEach(function (a) { sec.appendChild(a); });
-        frag.appendChild(sec);
-      });
-    } else {
-      // out of date order the night sections mean nothing, so the list runs flat and every card carries its own date.
-      // The calendar still links into it: an empty anchor marks where each night's first card has landed.
-      rows.sort(SORT === 'travel' ? function (a, b) { return a.travel - b.travel || a.t - b.t; }
-                                  : function (a, b) { return a.mag - b.mag || a.t - b.t; });
-      var sec = document.createElement('section'); sec.className = 'night'; sec.hidden = !rows.length;
-      sec.innerHTML = '<header class="night-head"><h3>' + (SORT === 'travel' ? 'Nearest to you first' : 'Brightest first')
-        + '</h3><span class="hint">' + rows.length + (rows.length === 1 ? ' event' : ' events') + '</span></header>';
-      var seen = {};
-      rows.forEach(function (r) {
-        if (!seen[r.k]) { seen[r.k] = 1; var an = document.createElement('span'); an.className = 'night-anchor'; an.id = 'night-' + r.k; sec.appendChild(an); }
-        sec.appendChild(r.a);
-      });
-      frag.appendChild(sec);
-    }
-    if (!rows.length) {                    // every event filtered away: say which setting did it, or the page just goes blank
-      var none = document.createElement('p'); none.className = 'hint';
-      none.textContent = INST !== 'any' && FILTER === 'near' ? 'Nothing this month is both over you and bright enough for that aperture.'
-        : INST !== 'any' ? 'Nothing this month is bright enough for that aperture. A camera or a bigger telescope would show these.'
-        : 'No path crosses your place this month. Turn off “Only paths over me” to see every path across India.';
-      frag.appendChild(none);
-    }
-    nightsEl.innerHTML = ''; nightsEl.appendChild(frag);
-    var YM = META.t0.slice(0, 7).split('-'), y = +YM[0], mo = +YM[1], ndays = new Date(Date.UTC(y, mo, 0)).getUTCDate(), first = (new Date(Date.UTC(y, mo - 1, 1)).getUTCDay() + 6) % 7, html = '';
-    ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'].forEach(function (w) { html += '<div class="cal-wd">' + w + '</div>'; });
-    for (var e = 0; e < first; e++) html += '<div class="cal-cell empty"></div>';
-    for (var d = 1; d <= ndays; d++) {
-      var ck = y + '-' + String(mo).padStart(2, '0') + '-' + String(d).padStart(2, '0'), g = groups[ck];
-      var n = g ? g.shown : 0, inner = '<span class="cal-d">' + d + '</span><span class="cal-n">' + (n || '') + '</span>';
-      html += n ? '<a class="cal-cell has' + (g.mine ? ' mine' : '') + '" href="#night-' + ck + '">' + inner + '</a>' : '<div class="cal-cell">' + inner + '</div>';
-    }
-    calEl.innerHTML = html;
+    var box = document.createElement('div');
+    box.innerHTML = R.nights;
+    box.querySelectorAll('i[data-card]').forEach(function (sl) { sl.parentNode.replaceChild(cards[sl.getAttribute('data-card')], sl); });
+    nightsEl.className = R.flat ? 'flat' : '';
+    nightsEl.innerHTML = '';
+    while (box.firstChild) nightsEl.appendChild(box.firstChild);
+    calEl.innerHTML = R.cal;
     document.getElementById('tz-label').textContent = tzLabel(tz);
     document.getElementById('chip-name').textContent = LOC.label;
-    countLine.textContent = data.events.length + ' asteroid occultations cross India at night this month · ' + mine + ' pass over ' + LOC.label
-      + ' (inside the path or within its 1σ margin)' + (rows.length < data.events.length ? ' · showing ' + rows.length : '');
+    countLine.textContent = R.count;
   }
   var sheet = document.getElementById('loc-sheet'), latI = document.getElementById('loc-lat'), lonI = document.getElementById('loc-lon'), sel = document.getElementById('loc-city');
   Object.keys(META.cities).forEach(function (n) { sel.add(new Option(n, n)); });
@@ -1517,7 +1505,7 @@ def event_page(months, audience, geo):
 
 
 def month_page(ym, d, cities_all, nav):
-    from asteroid_occultations import local, to_centre
+    import re
     y, mo = (int(x) for x in ym.split("-"))
     label = f"{MONTHS[mo - 1]} {y}"
     slug = f"asteroids-{ym}"
@@ -1527,36 +1515,14 @@ def month_page(ym, d, cities_all, nav):
     geo = json.loads((ROOT / "geo" / f"{d['audience']}.json").read_text())
     proj = Proj(geo["bbox"], aud["lat0"], MAP_W)
     land = land_svg(proj, geo, d["audience"])
-    name, lat, lon, tzname = DEFAULT_PLACE
-    tz = zoneinfo.ZoneInfo(tzname)
-    groups, mine = {}, 0
-    for ev in d["events"]:
-        s = local(ev["el"], lat, lon)
-        tc = to_centre(ev["el"], lat, lon)
-        cls = you_html(ev, s, tc)[0]
-        mine += cls in ("in", "near")
-        html = card_html(ev, proj, s, tc, tz, land)
-        x, yy = proj.xy(lat, lon)
-        html = html.replace('cx="-20" cy="-20"', f'cx="{x:.1f}" cy="{yy:.1f}"')
-        g = groups.setdefault(night_key(ev, tz), {"cards": [], "mine": 0})
-        g["cards"].append(html)
-        g["mine"] += cls in ("in", "near")
-    nights = []
-    for key in sorted(groups):
-        g = groups[key]
-        n = len(g["cards"])
-        count = f'{n} {"event" if n == 1 else "events"}' + (f' · {g["mine"]} near you' if g["mine"] else "")
-        nights.append(f'<section class="night" id="night-{key.isoformat()}"><header class="night-head"><h3>Night of {key.strftime("%a %-d %b")}</h3>'
-                      f'<span class="hint">{count}</span></header>{"".join(g["cards"])}</section>')
-    import calendar
-    first_wd, ndays = calendar.monthrange(y, mo)
-    cells = [f'<div class="cal-wd">{w}</div>' for w in WEEKDAYS] + ['<div class="cal-cell empty"></div>'] * first_wd
-    for day in range(1, ndays + 1):
-        key = datetime(y, mo, day).date()
-        g = groups.get(key)
-        inner = f'<span class="cal-d">{day}</span><span class="cal-n">{len(g["cards"]) if g else ""}</span>'
-        cells.append(f'<a class="cal-cell has{" mine" if g["mine"] else ""}" href="#night-{key.isoformat()}">{inner}</a>' if g
-                     else f'<div class="cal-cell">{inner}</div>')
+    name = DEFAULT_PLACE[0]
+    meta = {"t0": f"{ym}-01T00:00:00Z", "defaultPlace": list(DEFAULT_PLACE),
+            "bbox": geo["bbox"], "lat0": aud["lat0"], "mapW": MAP_W,
+            "instruments": [[k, label, lim] for k, label, lim in INSTRUMENTS]}
+    pre = prerender(meta, d["events"])
+    mine = pre["mine"]
+    by_id = {ev["id"]: ev for ev in d["events"]}
+    nights = re.sub(r'<i data-card="([^"]*)"></i>', lambda m: card_html(by_id[m.group(1)], proj, pre["cards"][m.group(1)], land), pre["nights"])
     rules = d["engine"]["rules"]
     rules_html = "".join(f"<tr><td>{a}</td><td>{b}</td></tr>" for a, b in (
         ("Asteroids", f"the {d['engine']['asteroids']:,} with a diameter of {d['engine']['d_min_km']:g} km or more"),
@@ -1569,9 +1535,7 @@ def month_page(ym, d, cities_all, nav):
         ("This month", f"{d['engine']['shadows_on_earth']:,} shadows touch the Earth somewhere; {len(d['events'])} are listed")))
     data_json = json.dumps(d, ensure_ascii=False, separators=(",", ":"))
     src = f"/data/{slug}.json?v={_hash(data_json)}"
-    meta = {"src": src, "t0": f"{ym}-01T00:00:00Z", "defaultPlace": list(DEFAULT_PLACE),
-            "bbox": geo["bbox"], "lat0": aud["lat0"], "mapW": MAP_W,
-            "instruments": [[k, label, lim] for k, label, lim in INSTRUMENTS]}
+    meta = dict({"src": src}, **meta)
     sorts_html = "".join(f'<option value="{k}">{esc(label)}</option>' for k, label in SORTS)
     insts_html = "".join(f'<option value="{k}">{esc(label)}{"" if k == "any" else f" — V ≤ {lim:g}"}</option>'
                          for k, label, lim in INSTRUMENTS)
@@ -1583,8 +1547,7 @@ def month_page(ym, d, cities_all, nav):
     body = TEMPLATE
     for k, v in {"__PREV__": prev_link, "__NEXT__": next_link, "__PLACE__": esc(name), "__TITLE__": esc(title),
                  "__TZL__": "IST", "__SORTS__": sorts_html, "__INSTS__": insts_html,
-                 "__COUNT__": f"{len(d['events'])} asteroid occultations cross India at night this month · {mine} pass over {esc(name)} (inside the path or within its 1σ margin)",
-                 "__CAL__": "".join(cells), "__NIGHTS__": "".join(nights) or '<p class="hint">No asteroid shadows cross India at night this month.</p>',
+                 "__COUNT__": esc(pre["count"]), "__CAL__": pre["cal"], "__NIGHTS__": nights,
                  "__RULES__": rules_html, "__ORBITS__": esc(d["engine"]["orbits"]),
                  "__META__": json.dumps(meta, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/"),
                  "__FOOTER__": FOOTER, "__LIBV__": lib_url(),
@@ -1596,7 +1559,7 @@ def month_page(ym, d, cities_all, nav):
     print(f"wrote site/{slug}.html: {len(d['events'])} events, {mine} over {name}")
     nxt = d["events"][0] if d["events"] else None
     return {"slug": slug, "label": label, "year": y, "month": mo, "n": len(d["events"]), "mine": mine, "planet": "asteroids",
-            "nights": len(groups), "first": nxt["asteroid"]["name"] if nxt else None, "src": src,
+            "nights": pre["nights_n"], "first": nxt["asteroid"]["name"] if nxt else None, "src": src,
             "ids": [e["id"] for e in d["events"]]}
 
 

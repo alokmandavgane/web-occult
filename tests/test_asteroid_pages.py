@@ -1,6 +1,7 @@
-"""The asteroid pages' JS against its Python twins, run under node: `solve()` / `toCentre()` against the engine's
-`local()` / `to_centre()` number for number, and `you()` against `you_html()` text for text — for every event of every
-month file at a handful of places, inside and far outside the paths. The drawings that solve their own geometry are
+"""The asteroid pages' JS against the engine, run under node: `solve()` / `toCentre()` against the engine's
+`local()` / `to_centre()` number for number, and `you()` against `_you_expected()` below text for text — for every
+event of every month file at a handful of places, inside and far outside the paths. The pages have one renderer (the
+build prerenders with the page's own script), so `_you_expected` is this file's own statement of the verdict. The drawings that solve their own geometry are
 checked against the engine's lines too: the centre line and both edges the page traces from the elements against the
 ones the engine wrote, and the spots `toOffset()` walks to against the offset they were asked for. Where an event has a
 DAMIT outline, the chord the page draws across it is checked against an independent clip of the same line. Data files
@@ -22,6 +23,36 @@ sys.path.insert(0, os.path.join(REPO, "engine"))
 
 import build_asteroids as ba  # noqa: E402
 from asteroid_occultations import local, to_centre  # noqa: E402
+
+COMPASS = ["N", "NNE", "NE", "ENE", "E", "ESE", "SE", "SSE", "S", "SSW", "SW", "WSW", "W", "WNW", "NW", "NNW"]
+
+
+def _you_expected(ev, s, tc):
+    """What a card must say for a place, from the engine's numbers: (verdict class, what you see, where to look, the
+    chance of an occultation there, whole km to the path — 0 inside it, -1 with the star down). Rounding is
+    floor(x + 0.5), as on the page."""
+    compass = lambda az: COMPASS[int((az + 11.25) // 22.5) % 16]
+    sky = lambda a: "daylight" if a > 0 else "twilight" if a > -6 else "dusk" if a > -12 else "dark sky"
+    r0, r1 = ba.r0, ba.r1
+    R, sig = ev["el"]["R"], ev["sigma_km"] or 0.0
+    d = abs(s["d"])
+    ground, brg = tc
+    look = f"Star {r0(s['star_alt'])}° up in the {compass(s['star_az'])} · {sky(s['sun_alt'])}"
+    if s["star_alt"] < 0:
+        return "below", "The star is below your horizon then", f"Star {r0(-s['star_alt'])}° below the horizon", "", -1
+    edge = ground * (d - R) / d if d > 0 else 0.0
+    p = ba.pct(ba.chance(ev, s))
+    if d <= R:
+        return "in", (f"You're inside the path, {r0(ground)} km from the centre line. "
+                      f"The star vanishes for up to {r1(s['dur'])} s"), look, p, 0
+    if d <= R + sig:
+        return "near", (f"The edge is {r0(edge)} km to the {compass(brg)}, within 1σ ({r0(sig)} km). "
+                        f"Worth watching"), look, p, r0(edge)
+    if d <= R + 2 * sig:
+        return "chance", (f"The edge is {r0(edge)} km to the {compass(brg)}, outside 1σ ({r0(sig)} km) but "
+                          f"inside 2σ. A long shot"), look, p, r0(edge)
+    return "out", f"The path passes {r0(edge)} km to the {compass(brg)}", look, p, r0(edge)
+
 
 PLACES = [(28.6139, 77.2090), (19.0760, 72.8777), (12.9716, 77.5946), (22.5726, 88.3639), (34.0837, 74.7973), (51.5072, -0.1276)]
 
@@ -119,7 +150,7 @@ def test_js_twins_match_python(path):
             if abs(s["tau"]) < ev["el"]["W"] - 1e-6:
                 assert abs((s["q"][0] * -s["v"][1] + s["q"][1] * s["v"][0]) / vn - s["d"]) < 1e-3 * max(1.0, abs(s["d"])), (ev["id"], lat, lon)
             assert abs(j["tc"][0] - tc[0]) < 1e-6 * max(1.0, tc[0]) and abs(((j["tc"][1] - tc[1] + 180) % 360) - 180) < 1e-6, (ev["id"], j["tc"], tc)
-            assert list(ba.you_html(ev, s, tc)) == j["you"], (ev["id"], lat, lon)
+            assert list(_you_expected(ev, s, tc)) == j["you"], (ev["id"], lat, lon)
             # every suggested station stands where it says it does: 50 m, even walked from 5,000 km away
             assert max(abs(v) for v in j["off"]) < 0.2, (ev["id"], lat, lon, j["off"])
 
@@ -171,7 +202,7 @@ def _check_bands(d, bands):
     for b in bands:
         ev = by_id[b["id"]]
         s, tc = local(ev["el"], b["lat"], b["lon"]), to_centre(ev["el"], b["lat"], b["lon"])
-        py = list(ba.you_html(ev, s, tc))
+        py = list(_you_expected(ev, s, tc))
         assert py == b["you"], (b["id"], b["k"], py, b["you"])
         if s["star_alt"] >= 0:
             assert py[0] == want[b["k"]], (b["id"], b["k"], py[0])
@@ -284,3 +315,33 @@ def test_chance_reads_a_1_sigma_path():
     # which side of the path does not matter, and without a σ the path is taken as exact
     assert ba.chance(ev(10, 5), {"d": 7}) == ba.chance(ev(10, 5), {"d": -7})
     assert ba.chance(ev(10, 0), {"d": 9.9}) == 1.0 and ba.chance(ev(10, None), {"d": 10.1}) == 0.0
+
+
+@pytest.mark.skipif(not shutil.which("node"), reason="node not installed")
+def test_first_view_is_written_by_the_pages_own_script():
+    """The month pages' first view (New Delhi) comes from the page's scripts under node — there is no Python renderer.
+    Each card must say what the engine's numbers say, at the engine's second, and the built page must carry it."""
+    import datetime as dt
+    import html
+    import zoneinfo
+    paths = sorted(glob.glob(os.path.join(REPO, "data", "asteroids-*.json")))
+    if not paths:
+        pytest.skip("no asteroid month files")
+    d = json.load(open(paths[0]))
+    name, lat, lon, tzname = ba.DEFAULT_PLACE
+    meta = {"t0": d["month"] + "-01T00:00:00Z", "defaultPlace": list(ba.DEFAULT_PLACE), "bbox": d["bbox"], "lat0": 22, "mapW": ba.MAP_W,
+            "instruments": [list(i) for i in ba.INSTRUMENTS]}
+    pre = ba.prerender(meta, d["events"])
+    page = open(os.path.join(REPO, "site", f"asteroids-{d['month']}.html")).read()
+    assert set(pre["cards"]) == {ev["id"] for ev in d["events"]} and len(pre["cards"]) > 20
+    mine = 0
+    for ev in d["events"]:
+        s, tc = local(ev["el"], lat, lon), to_centre(ev["el"], lat, lon)
+        y, c = _you_expected(ev, s, tc), pre["cards"][ev["id"]]
+        assert (c["cls"], c["say"], c["look"], c["p"], c["km"]) == (y[0], y[1], y[2], y[3] + " chance" if y[3] else "", y[4]), ev["id"]
+        t = dt.datetime.strptime(ev["el"]["t0"], "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=dt.timezone.utc) + dt.timedelta(seconds=s["tau"])
+        clock = lambda x: x.astimezone(zoneinfo.ZoneInfo(tzname)).strftime("%H:%M:%S")
+        assert c["time"] in (clock(t - dt.timedelta(milliseconds=1)), clock(t + dt.timedelta(milliseconds=1))), ev["id"]
+        mine += y[0] in ("in", "near")
+        assert f'<span class="ast-say">{html.escape(c["say"])}</span>' in page and pre["nights"].count(f'data-card="{ev["id"]}"') == 1
+    assert pre["mine"] == mine and pre["cal"] in page and html.escape(pre["count"]) in page

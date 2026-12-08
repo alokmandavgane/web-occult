@@ -1,7 +1,7 @@
 
 /* occult.alokm.com — asteroid occultations: the solver both pages run, and the drawings they show.
-   solve() / toCentre() / you() are twins of local() / to_centre() / you_html() in the engine and its builder;
-   tests/test_asteroid_pages.py runs them against each other. Keep the rounding (floor(x + 0.5)) identical. */
+   solve() / toCentre() are twins of local() / to_centre() in the engine; tests/test_asteroid_pages.py runs them
+   against each other, and you() against the verdict the engine's numbers call for. Keep the rounding (floor(x + 0.5)) identical. */
 (function () {
   var C = 299792.458, AE = 6378.137, FE = 1 / 298.257223563, RAD = Math.PI / 180, WE = 360.98564736629 * RAD / 86400;
   var COMPASS = ['N','NNE','NE','ENE','E','ESE','SE','SSE','S','SSW','SW','WSW','W','WNW','NW','NNW'];
@@ -108,7 +108,7 @@
     return (erf((R - d) / (sig * Math.SQRT2)) - erf((-R - d) / (sig * Math.SQRT2))) / 2;
   }
   function pct(p) { var r = r0(p * 100); return r >= 100 ? '>99%' : r <= 0 ? '<1%' : r + '%'; }   // twin of pct()
-  function you(ev, s, tc) {   // twin of you_html()
+  function you(ev, s, tc) {   // the verdict for a place; the test file states what it must say
     var R = ev.el.R, sig = ev.sigma_km || 0, d = Math.abs(s.d), ground = tc[0], brg = tc[1];
     var look = 'Star ' + r0(s.star_alt) + '° up in the ' + compass(s.star_az) + ' · ' + sky(s.sun_alt);
     if (s.star_alt < 0) return ['below', 'The star is below your horizon then', 'Star ' + r0(-s.star_alt) + '° below the horizon', '', -1];

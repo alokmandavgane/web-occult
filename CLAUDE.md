@@ -126,8 +126,9 @@ Rules that are easy to break:
   bands; Saturn with its rings opened by the real sub-Earth latitude from the IAU pole and the planet's RA/Dec), a
   month calendar (counts and the moons involved), and one card per observing night headed by when the planet is well
   placed. Each event is ONE row, start → end at the moon's centre crossing the edge (the almanac convention), with a
-  type icon; halves behind the planet or in its shadow say "unseen". `item_li` (Python prerender, New Delhi) and
-  `li()` in `RENDER_JS` are twins with identical rounding (`floor(x + 0.5)`) — keep them so; tapping a row moves the
+  type icon; halves behind the planet or in its shadow say "unseen". The rows exist once, `li()` in `RENDER_JS`: the build
+  runs `RENDER_JS` under node (`prerender` → `scripts/prerender.js` → `OccultMoons.compose`) for New Delhi's first view, and
+  a test holds it to the events the page's own data makes visible; tapping a row moves the
   diagram (`window.JDiagram.at`). **Full screen is the month page's own diagram** (the ⤢ button; `?full&t=<unix s>` opens
   it, and the address follows the moment; the share button, inline and full screen, hands on that address without `.html`
   and without the place, since the events are one instant everywhere) — there is deliberately no separate page. The card itself goes full screen
@@ -273,8 +274,10 @@ Rules that are easy to break:
   and those move by a kilometre or more — don't simplify them away. Each event's `el` (x/y polynomials of the
   shadow axis in the fundamental plane, the star vector, the asteroid's velocity across the plane for the observer's light
   time, R0 at t0, the Sun) is what the page solves any place from: `local()`/`to_centre()` in the engine and `solve()`/
-  `toCentre()` in the page JS are twins, and so are `you_html()`/`you()` with floor(x + 0.5) rounding — change them
-  TOGETHER; `you()` ends with the whole km to drive to the path (0 inside it, -1 with the star down), which the twin test
+  `toCentre()` in the page JS are twins — change them TOGETHER. The verdict (`you()`) and the month list exist once, in
+  the JS: the build runs `LIB_JS` + `MONTH_JS` under node (`prerender` → `scripts/prerender.js` → `OccultAsteroidMonth.compose`,
+  which returns each card's place-dependent words and the nights with a slot per card) for New Delhi's first view, and
+  `_you_expected()` in the test file states what `you()` must say, with floor(x + 0.5) rounding; `you()` ends with the whole km to drive to the path (0 inside it, -1 with the star down), which the twin test
   compares like the rest, so keep it an integer. The verdict has five classes: `below`, `in`, `near` (edge within 1σ, "worth watching"), `chance` (within 2σ,
   "a long shot") and `out`, and carries a **probability** (`chance()` / `pct()`, twins, JS and Python, the same
   Abramowitz–Stegun `erf()` on both sides so they round alike): Φ((R − |d|)/σ) − Φ((−R − |d|)/σ), the path shifted sideways by a
@@ -283,8 +286,8 @@ Rules that are easy to break:
   reading of a 1σ path, and their numbers for a place differ from ours because their orbits and σ do. Selection (feeds, "Only
   paths over me") still uses the classes, not the percentage; "Only paths over me" and the calendar feeds count `in` and `near` only. The fixed test places
   rarely fall between 1σ and 2σ, so the twin test also walks to 0.5, 1.5 and 2.5σ past each edge and checks one of each.
-  **The month list is scanned, not read**: a card's facts are tiles of one figure each (`tile()`/`stats_html()`, JS `tile`
-  twin of `travel_tile()` for the one that moves with the reader) — brightness (`combined_mag`, star AND asteroid, which is
+  **The month list is scanned, not read**: a card's facts are tiles of one figure each (`tile()`/`stats_html()`; the one that moves
+  with the reader comes from `travelTile()` in the page JS) — brightness (`combined_mag`, star AND asteroid, which is
   what is in the eyepiece), fade (dashed and muted under 0.5 mag: a camera job), duration, path width, Moon, and the drive
   to the path. Above them, three controls of three shapes so each one's job shows before it is read (`.controls`): a SWITCH,
   "Only paths over me", whose off state is the whole month across India (it was a pair of radio chips; the stored value is

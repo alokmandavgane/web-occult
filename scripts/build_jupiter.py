@@ -7,17 +7,14 @@ and the sky dark (from the RA/Dec stored with each event and sidereal time; no e
 
 The page: the moons' configuration diagram, a month calendar, and one card per observing night (noon to noon).
 Each event is ONE row — start → end at the moment the moon's centre crosses the planet's or the shadow's edge,
-the convention published tables use — with a type icon. The row HTML exists twice, `item_li` here and `li()` in
-RENDER_JS, and must stay identical (same rounding: floor(x + 0.5)); the page prerenders New Delhi for crawlers.
+the convention published tables use — with a type icon. The row HTML exists once, `li()` in RENDER_JS:
+the build runs RENDER_JS under node (`prerender`, scripts/prerender.js) to write New Delhi's first view for crawlers.
 DIAGRAM_JS and RENDER_JS are one shared file for both planets (site/js/moons.js) and the city list another
 (site/js/cities.js); a month page carries only its own events and diagram data.
 """
 
-import calendar as _calendar
 import json
-import math
-import zoneinfo
-from datetime import datetime, timedelta, timezone
+from datetime import datetime, timezone
 
 from build_pages import FOOTER, OUT, ROOT, SITE, SITE_NAME, asset, cities_js, esc, head, site_js_url
 
@@ -45,7 +42,6 @@ PLANETS = {
 }
 MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August",
           "September", "October", "November", "December"]
-WEEKDAYS = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"]
 DEFAULT_PLACE = ("New Delhi", 28.6139, 77.2090, "Asia/Kolkata")
 # the diagram's full screen runs noon to noon in the reader's zone, so each month carries positions and events this far
 # either side of it: the night before the 1st and the morning after the last, anywhere from UTC−12 to UTC+14
@@ -113,93 +109,22 @@ def item_of(ev):
     return dict(base, moon=ev["moon"], start=s, end=e, t=seen[0]["t"])
 
 
-# ------------------------------------------------------------------- twin of RENDER_JS (keep identical)
+# ------------------------------------------------------------------------------------- the first view
 
-def r0(x):
-    return math.floor(x + 0.5)
-
-
-def gmst(s):
-    d = s / 86400 + 2440587.5 - 2451545
-    T = d / 36525
-    return (280.46061837 + 360.98564736629 * d + 0.000387933 * T * T) % 360
-
-
-def alt(s, ra, dec, lat, lon):
-    ha = math.radians(gmst(s) + lon - ra)
-    return math.degrees(math.asin(math.sin(math.radians(lat)) * math.sin(math.radians(dec))
-                                  + math.cos(math.radians(lat)) * math.cos(math.radians(dec)) * math.cos(ha)))
-
-
-def sky(a):
-    return "daylight" if a > 0 else "twilight" if a > -6 else "dusk" if a > -12 else "dark sky"
-
-
-def good(s, it, lat, lon):
-    return alt(s, it["ra"], it["dec"], lat, lon) > 10 and alt(s, it["sra"], it["sdec"], lat, lon) < -6
-
-
-def item_ok(it, lat, lon):
-    if it["kind"] in ("mutual", "grs"):
-        return good(it["t"], it, lat, lon)
-    return any(h and h["seen"] and good(h["t"], it, lat, lon) for h in (it["start"], it["end"]))
-
-
-def item_li(it, P, tz, lat, lon):
-    hm = lambda s: datetime.fromtimestamp(s, tz).strftime("%H:%M")
-    m = MOON_NAME[it["moon"]]
-    col = P["colors"].get(it["moon"], "#94a3b8")
-    extra = ""
-    if it["kind"] == "mutual":
-        title = f"{m} {'occults' if it['verb'] == 'occults' else 'eclipses'} {MOON_NAME[it['b']]}"
-        times = f"{hm(it['t'])} · {r0(it['dur'] * 10) / 10:.1f} min"
-        extra = f"{r0(it['covered'] * 100)}% of {MOON_NAME[it['b']]} covered · ≈{r0(it['drop'] * 10) / 10:.1f} mag fainter"
-    elif it["kind"] == "grs":
-        title = f"Great Red Spot crosses the middle of {P['name']}"
-        times = f"{hm(it['t'])} · on view {hm(it['t'] - GRS_HALF_VIEW)}–{hm(it['t'] + GRS_HALF_VIEW)}"
-    else:
-        tmpl, w1, w2 = TYPES[it["kind"]]
-        title = tmpl.format(m=m, p=P["name"])
-        parts = [(f"{hm(h['t'])} {w}" if h["seen"] else f"{w} unseen") for h, w in ((it["start"], w1), (it["end"], w2)) if h]
-        times = " → ".join(parts)
-        if it["start"] and it["end"]:
-            mins = (it["end"]["t"] - it["start"]["t"] + 30) // 60
-            times += f" · {mins // 60} h {mins % 60:02d} min" if mins >= 60 else f" · {mins} min"
-    a = alt(it["t"], it["ra"], it["dec"], lat, lon)
-    sa = alt(it["t"], it["sra"], it["sdec"], lat, lon)
-    skytxt = f"{P['name']} {r0(a)}° up · {sky(sa)}" if a > 0 else f"{P['name']} below the horizon"
-    meta = (extra + " · " if extra else "") + skytxt
-    return (f'<li class="jev k-{it["kind"]}" data-t="{it["t"]}"><span class="jev-ico">{ICONS[it["kind"]]}</span>'
-            f'<div class="jev-main"><div class="jev-top"><span class="dot" style="background:{col}"></span><b>{esc(title)}</b></div>'
-            f'<div class="jev-times">{times}</div><div class="jev-meta">{esc(meta)}</div></div></li>')
-
-
-def group_nights(items, tz):
-    groups = {}
-    for it in sorted(items, key=lambda it: it["t"]):
-        key = (datetime.fromtimestamp(it["t"], tz) - timedelta(hours=12)).date()
-        groups.setdefault(key, []).append(it)
-    return groups
-
-
-def nights_html(groups, P, tz, lat, lon):
-    return "".join(
-        f'<section class="night" id="night-{k.isoformat()}"><header class="night-head"><h3>Night of {k.strftime("%a %-d %b")}</h3>'
-        f'<span class="night-sub"></span></header><ol class="jevents">'
-        + "".join(item_li(it, P, tz, lat, lon) for it in groups[k]) + "</ol></section>" for k in sorted(groups))
-
-
-def calendar_html(year, month, groups, P):
-    first_wd, ndays = _calendar.monthrange(year, month)
-    cells = [f'<div class="cal-wd">{w}</div>' for w in WEEKDAYS] + ['<div class="cal-cell empty"></div>'] * first_wd
-    for d in range(1, ndays + 1):
-        k = datetime(year, month, d).date()
-        g = groups.get(k, [])
-        moons = list(dict.fromkeys(it["moon"] for it in g))[:4]
-        dots = "".join(f'<i style="background:{P["colors"].get(mm, "#94a3b8")}"></i>' for mm in moons)
-        inner = f'<span class="cal-d">{d}</span><span class="cal-dots">{dots}</span><span class="cal-n">{len(g) or ""}</span>'
-        cells.append(f'<a class="cal-cell has" href="#night-{k.isoformat()}">{inner}</a>' if g else f'<div class="cal-cell">{inner}</div>')
-    return "".join(cells)
+def prerender(meta):
+    """A month's first view (New Delhi, everything it can see) from the page's own script under node: the night cards,
+    the calendar and the count line. RENDER_JS is the only renderer; `meta` is what the page carries in #jmeta."""
+    import shutil
+    import subprocess
+    import sys
+    if not shutil.which("node"):
+        sys.exit("build_jupiter: node is needed to prerender the moons' pages (the page's own script writes them)")
+    name, lat, lon, tz = DEFAULT_PLACE
+    job = {"src": RENDER_JS, "global": "OccultMoons", "meta": meta, "args": [{"lat": lat, "lon": lon, "label": name}, tz, None, True]}
+    run = subprocess.run(["node", str(ROOT / "scripts" / "prerender.js")], input=json.dumps(job), capture_output=True, text=True)
+    if run.returncode:
+        sys.exit("build_jupiter: prerender failed\n" + run.stderr)
+    return json.loads(run.stdout)
 
 
 # ------------------------------------------------------------------------------------------------ JS
@@ -652,7 +577,10 @@ DIAGRAM_JS = r"""
 
 RENDER_JS = r"""
 (function () {
-  var M = JSON.parse(document.getElementById('jmeta').textContent), RAD = Math.PI / 180, P = M.planet;
+  // The build runs this under node (scripts/prerender.js) to write each page's first view, so everything down to
+  // "in the browser only" must work without a document.
+  var M = null, P = null, RAD = Math.PI / 180;
+  function setup(meta) { M = meta; P = M.planet; }
   function r0(x) { return Math.floor(x + 0.5); }
   function gmst(s) { var d = s / 86400 + 2440587.5 - 2451545, T = d / 36525; return ((280.46061837 + 360.98564736629 * d + 0.000387933 * T * T) % 360 + 360) % 360; }
   function alt(s, ra, dec, lat, lon) { var ha = (gmst(s) + lon - ra) * RAD; return Math.asin(Math.sin(lat * RAD) * Math.sin(dec * RAD) + Math.cos(lat * RAD) * Math.cos(dec * RAD) * Math.cos(ha)) / RAD; }
@@ -661,12 +589,14 @@ RENDER_JS = r"""
   function fmt(ms, tz, o) { try { return new Date(ms).toLocaleString('en-GB', Object.assign({ timeZone: tz }, o)); } catch (e) { return new Date(ms).toLocaleString('en-GB', o); } }
   function hm(s, tz) { return fmt(s * 1000, tz, { hour: '2-digit', minute: '2-digit', hour12: false }); }
   function dateKey(ms, tz) { try { return new Intl.DateTimeFormat('en-CA', { timeZone: tz, year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date(ms)); } catch (e) { return new Date(ms).toISOString().slice(0, 10); } }
-  function keyLabel(k) { var p = k.split('-'); return new Date(Date.UTC(+p[0], +p[1] - 1, +p[2], 12)).toLocaleDateString('en-GB', { timeZone: 'UTC', weekday: 'short', day: 'numeric', month: 'short' }).replace(',', ''); }
+  // own names, not the browser's: Chrome writes "Sept" where Safari and the build's node may not
+  function keyLabel(k) { var p = k.split('-'), dt = new Date(Date.UTC(+p[0], +p[1] - 1, +p[2], 12));
+    return ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'][dt.getUTCDay()] + ' ' + (+p[2]) + ' ' + ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'][+p[1] - 1]; }
   function tzLabel(tz) { try { return new Intl.DateTimeFormat('en-GB', { timeZone: tz, timeZoneName: 'short' }).formatToParts(new Date(M.t0 * 1000 + 864e6)).filter(function (x) { return x.type === 'timeZoneName'; })[0].value; } catch (e) { return tz; } }
   var LOC = null;
   function good(s, it) { return alt(s, it.ra, it.dec, LOC.lat, LOC.lon) > 10 && alt(s, it.sra, it.sdec, LOC.lat, LOC.lon) < -6; }
   function itemOk(it) { if (it.kind === 'mutual' || it.kind === 'grs') return good(it.t, it); return [it.start, it.end].some(function (h) { return h && h.seen && good(h.t, it); }); }
-  function li(it, tz) {   // twin of item_li()
+  function li(it, tz) {
     var m = M.names[it.moon], col = M.colors[it.moon] || '#94a3b8', title, times, extra = '';
     if (it.kind === 'mutual') {
       title = m + ' ' + (it.verb === 'occults' ? 'occults' : 'eclipses') + ' ' + M.names[it.b];
@@ -693,39 +623,55 @@ RENDER_JS = r"""
     for (var s = t0 - 36000; s <= t0 + 36000; s += 600) { if (good(s, g[0])) { if (lo === null) lo = s; hi = s; } }
     return lo === null ? '' : P.name + ' well placed ' + hm(lo, tz) + '–' + hm(hi, tz);
   }
-  var onlyVis = document.getElementById('only-visible'), chips = [].slice.call(document.querySelectorAll('#moon-chips input'));
-  var nightsEl = document.getElementById('j-nights'), calEl = document.getElementById('j-cal'), countLine = document.getElementById('count-line');
-  function tzOf(loc) { var c = M.cities[loc.label]; return (c && c[2]) || (loc.label === M.defaultPlace[0] ? M.defaultPlace[3] : Intl.DateTimeFormat().resolvedOptions().timeZone); }
-  function render() {
-    var tz = tzOf(LOC), want = {}, list = [];
-    chips.forEach(function (c) { want[c.value] = c.checked; });
+  // The month for one place, as HTML: the night cards, the calendar and the count line. The ONE renderer: the build
+  // calls it under node for the page's first view, the browser for every other place. `want` says which moons'
+  // events to list (null: all of them), `only` keeps what the place can see.
+  function compose(loc, tz, want, only) {
+    LOC = loc;
+    var list = [];
     M.items.forEach(function (it) {
-      if (it.kind === 'mutual' ? !want.mutual : !want[it.moon]) return;
-      if (onlyVis.checked && !itemOk(it)) return;
+      if (want && (it.kind === 'mutual' ? !want.mutual : !want[it.moon])) return;
+      if (only && !itemOk(it)) return;
       list.push(it);
     });
     list.sort(function (a, b) { return a.t - b.t; });
     var groups = {}, order = [];
     list.forEach(function (it) { var k = dateKey(it.t * 1000 - 432e5, tz); if (!groups[k]) { groups[k] = []; order.push(k); } groups[k].push(it); });
     order.sort();
-    nightsEl.innerHTML = order.map(function (k) {
+    var nights = order.map(function (k) {
       return '<section class="night" id="night-' + k + '"><header class="night-head"><h3>Night of ' + keyLabel(k) + '</h3><span class="night-sub">'
         + windowText(groups[k], tz) + '</span></header><ol class="jevents">' + groups[k].map(function (it) { return li(it, tz); }).join('') + '</ol></section>';
     }).join('') || '<p class="hint">Nothing visible from here this month. Turn off “Only what I can see” to list everything.</p>';
-    var y = +M.ym[0], mo = +M.ym[1], ndays = new Date(Date.UTC(y, mo, 0)).getUTCDate(), first = (new Date(Date.UTC(y, mo - 1, 1)).getUTCDay() + 6) % 7, html = '';
-    ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'].forEach(function (w) { html += '<div class="cal-wd">' + w + '</div>'; });
-    for (var e = 0; e < first; e++) html += '<div class="cal-cell empty"></div>';
+    var y = +M.ym[0], mo = +M.ym[1], ndays = new Date(Date.UTC(y, mo, 0)).getUTCDate(), first = (new Date(Date.UTC(y, mo - 1, 1)).getUTCDay() + 6) % 7, cal = '';
+    ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'].forEach(function (w) { cal += '<div class="cal-wd">' + w + '</div>'; });
+    for (var e = 0; e < first; e++) cal += '<div class="cal-cell empty"></div>';
     for (var d = 1; d <= ndays; d++) {
       var ck = y + '-' + String(mo).padStart(2, '0') + '-' + String(d).padStart(2, '0'), g = groups[ck] || [], seen = {}, dots = '';
       g.forEach(function (it) { if (!seen[it.moon] && Object.keys(seen).length < 4) { seen[it.moon] = 1; dots += '<i style="background:' + (M.colors[it.moon] || '#94a3b8') + '"></i>'; } });
       var inner = '<span class="cal-d">' + d + '</span><span class="cal-dots">' + dots + '</span><span class="cal-n">' + (g.length || '') + '</span>';
-      html += g.length ? '<a class="cal-cell has" href="#night-' + ck + '">' + inner + '</a>' : '<div class="cal-cell">' + inner + '</div>';
+      cal += g.length ? '<a class="cal-cell has" href="#night-' + ck + '">' + inner + '</a>' : '<div class="cal-cell">' + inner + '</div>';
     }
-    calEl.innerHTML = html;
+    var count = list.length + (only ? ' events you can see from ' + esc(loc.label) : ' events') + ' this month, on ' + order.length + ' nights';
+    return { nights: nights, cal: cal, count: count, n: list.length, nights_n: order.length };
+  }
+  window.OccultMoons = { setup: setup, compose: compose };
+  if (typeof document === 'undefined') return;
+
+  // ---------- in the browser only ----------
+  setup(JSON.parse(document.getElementById('jmeta').textContent));
+  var onlyVis = document.getElementById('only-visible'), chips = [].slice.call(document.querySelectorAll('#moon-chips input'));
+  var nightsEl = document.getElementById('j-nights'), calEl = document.getElementById('j-cal'), countLine = document.getElementById('count-line');
+  function tzOf(loc) { var c = M.cities[loc.label]; return (c && c[2]) || (loc.label === M.defaultPlace[0] ? M.defaultPlace[3] : Intl.DateTimeFormat().resolvedOptions().timeZone); }
+  function render() {
+    var tz = tzOf(LOC), want = {};
+    chips.forEach(function (c) { want[c.value] = c.checked; });
+    var R = compose(LOC, tz, want, onlyVis.checked);
+    nightsEl.innerHTML = R.nights;
+    calEl.innerHTML = R.cal;
     document.getElementById('tz-label').textContent = tzLabel(tz);
     if (window.JDiagram) JDiagram.place(LOC, tz);
     document.getElementById('chip-name').textContent = LOC.label;
-    countLine.textContent = list.length + (onlyVis.checked ? ' events you can see from ' + LOC.label : ' events') + ' this month, on ' + order.length + ' nights';
+    countLine.innerHTML = R.count;
   }
   nightsEl.addEventListener('click', function (e) {
     var row = e.target.closest && e.target.closest('.jev');
@@ -859,10 +805,7 @@ def month_page(planet, year, month, items, all_cities, nav, config=None, grs=Non
     title = f"{pname}'s moons in {label}"
     slug = f"{planet}-moons-{year}-{month:02d}"
     n_mutual = sum(1 for it in items if it["kind"] == "mutual")
-    name, lat, lon, tzname = DEFAULT_PLACE
-    tz = zoneinfo.ZoneInfo(tzname)
-    visible = [it for it in items if item_ok(it, lat, lon)]
-    groups = group_nights(visible, tz)
+    name = DEFAULT_PLACE[0]
     desc = (f"Every eclipse, occultation, transit and shadow transit of {moon_list} in {label}"
             f"{', with mutual events' if n_mutual else ''}. A calendar and nightly times for your location.")
     t0 = int(datetime(year, month, 1, tzinfo=timezone.utc).timestamp())
@@ -876,6 +819,7 @@ def month_page(planet, year, month, items, all_cities, nav, config=None, grs=Non
     kinds_present = {it["kind"] for it in items}
     meta = {"items": items, "planet": {"name": pname}, "names": MOON_NAME, "colors": P["colors"], "icons": ICONS, "types": TYPES,
             "defaultPlace": list(DEFAULT_PLACE), "ym": [year, month], "t0": t0, "grsHalf": GRS_HALF_VIEW}
+    pre = prerender(meta)
     chips = "".join(f'<label class="chipbox" style="border-color:{P["colors"][m]}"><input type="checkbox" value="{m}" checked> {MOON_NAME[m]}</label>'
                     for m in P["moons"])
     if n_mutual:
@@ -907,9 +851,9 @@ def month_page(planet, year, month, items, all_cities, nav, config=None, grs=Non
     for k, v in {"__PREV__": prev_link, "__NEXT__": next_link, "__PLANET__": planet, "__PLACE__": esc(name),
                  "__TITLE__": esc(title), "__SUB__": " · ".join(MOON_NAME[m] for m in P["moons"]) + (f" · {n_mutual} mutual events" if n_mutual else ""),
                  "__LEAD__": lead, "__PNAME__": pname, "__LABEL__": label, "__FULL_ON__": FULL_ON, "__SHARE__": SHARE, "__T0__": str(t0), "__T1__": str(t1), "__DIAG_HINT__": diag_hint,
-                 "__CHIPS__": chips, "__COUNT__": f"{len(visible)} events you can see from {esc(name)} this month, on {len(groups)} nights",
-                 "__CAL__": calendar_html(year, month, groups, P), "__LEGEND__": legend,
-                 "__NIGHTS__": nights_html(groups, P, tz, lat, lon), "__METHOD__": method,
+                 "__CHIPS__": chips, "__COUNT__": pre["count"],
+                 "__CAL__": pre["cal"], "__LEGEND__": legend,
+                 "__NIGHTS__": pre["nights"], "__METHOD__": method,
                  "__DIAG_DATA__": json.dumps(diag, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/"),
                  "__META__": json.dumps(meta, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/"),
                  "__FOOTER__": FOOTER, "__SITE_JS__": site_js_url(), "__CITIES_JS__": cities_js("cities", all_cities),
@@ -917,7 +861,7 @@ def month_page(planet, year, month, items, all_cities, nav, config=None, grs=Non
         body = body.replace(k, v)
     (OUT / f"{slug}.html").write_text(head(f"{title} · {SITE_NAME}", desc, f"/{slug}", extra=f"<style>{JUPITER_CSS}</style>", og=planet) + body)
     return {"slug": slug, "label": label, "year": year, "month": month, "n": len(items), "n_mutual": n_mutual, "planet": planet,
-            "visible_default": len(visible)}
+            "visible_default": pre["n"]}
 
 
 def build_all(all_cities, planet="jupiter"):

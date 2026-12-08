@@ -87,7 +87,7 @@ python3.11 -m venv .venv && .venv/bin/pip install -r requirements.txt
 .venv/bin/python engine/asteroid_occultations.py orbits                   # refresh the JPL orbits (then re-run the months)
 .venv/bin/python engine/asteroid_occultations.py range 2026-09 2027-08    # needs the Gaia G 12.5 file (`stars`)
 .venv/bin/python -m pytest tests
-.venv/bin/python scripts/build_pages.py      # the venv, and node: the Moon-and-stars pages are prerendered by their own script
+.venv/bin/python scripts/build_pages.py      # the venv, and node: the month pages are prerendered by their own scripts
 ```
 
 The tests that need DE431 skip without it. `scripts/build_og.py` (run first by `build_pages.py`) draws the

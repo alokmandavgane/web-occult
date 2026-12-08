@@ -439,7 +439,10 @@ function unpackConfig(c) {
 })();
 
 (function () {
-  var M = JSON.parse(document.getElementById('jmeta').textContent), RAD = Math.PI / 180, P = M.planet;
+  // The build runs this under node (scripts/prerender.js) to write each page's first view, so everything down to
+  // "in the browser only" must work without a document.
+  var M = null, P = null, RAD = Math.PI / 180;
+  function setup(meta) { M = meta; P = M.planet; }
   function r0(x) { return Math.floor(x + 0.5); }
   function gmst(s) { var d = s / 86400 + 2440587.5 - 2451545, T = d / 36525; return ((280.46061837 + 360.98564736629 * d + 0.000387933 * T * T) % 360 + 360) % 360; }
   function alt(s, ra, dec, lat, lon) { var ha = (gmst(s) + lon - ra) * RAD; return Math.asin(Math.sin(lat * RAD) * Math.sin(dec * RAD) + Math.cos(lat * RAD) * Math.cos(dec * RAD) * Math.cos(ha)) / RAD; }
@@ -448,12 +451,14 @@ function unpackConfig(c) {
   function fmt(ms, tz, o) { try { return new Date(ms).toLocaleString('en-GB', Object.assign({ timeZone: tz }, o)); } catch (e) { return new Date(ms).toLocaleString('en-GB', o); } }
   function hm(s, tz) { return fmt(s * 1000, tz, { hour: '2-digit', minute: '2-digit', hour12: false }); }
   function dateKey(ms, tz) { try { return new Intl.DateTimeFormat('en-CA', { timeZone: tz, year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date(ms)); } catch (e) { return new Date(ms).toISOString().slice(0, 10); } }
-  function keyLabel(k) { var p = k.split('-'); return new Date(Date.UTC(+p[0], +p[1] - 1, +p[2], 12)).toLocaleDateString('en-GB', { timeZone: 'UTC', weekday: 'short', day: 'numeric', month: 'short' }).replace(',', ''); }
+  // own names, not the browser's: Chrome writes "Sept" where Safari and the build's node may not
+  function keyLabel(k) { var p = k.split('-'), dt = new Date(Date.UTC(+p[0], +p[1] - 1, +p[2], 12));
+    return ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'][dt.getUTCDay()] + ' ' + (+p[2]) + ' ' + ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'][+p[1] - 1]; }
   function tzLabel(tz) { try { return new Intl.DateTimeFormat('en-GB', { timeZone: tz, timeZoneName: 'short' }).formatToParts(new Date(M.t0 * 1000 + 864e6)).filter(function (x) { return x.type === 'timeZoneName'; })[0].value; } catch (e) { return tz; } }
   var LOC = null;
   function good(s, it) { return alt(s, it.ra, it.dec, LOC.lat, LOC.lon) > 10 && alt(s, it.sra, it.sdec, LOC.lat, LOC.lon) < -6; }
   function itemOk(it) { if (it.kind === 'mutual' || it.kind === 'grs') return good(it.t, it); return [it.start, it.end].some(function (h) { return h && h.seen && good(h.t, it); }); }
-  function li(it, tz) {   // twin of item_li()
+  function li(it, tz) {
     var m = M.names[it.moon], col = M.colors[it.moon] || '#94a3b8', title, times, extra = '';
     if (it.kind === 'mutual') {
       title = m + ' ' + (it.verb === 'occults' ? 'occults' : 'eclipses') + ' ' + M.names[it.b];
@@ -480,39 +485,55 @@ function unpackConfig(c) {
     for (var s = t0 - 36000; s <= t0 + 36000; s += 600) { if (good(s, g[0])) { if (lo === null) lo = s; hi = s; } }
     return lo === null ? '' : P.name + ' well placed ' + hm(lo, tz) + '–' + hm(hi, tz);
   }
-  var onlyVis = document.getElementById('only-visible'), chips = [].slice.call(document.querySelectorAll('#moon-chips input'));
-  var nightsEl = document.getElementById('j-nights'), calEl = document.getElementById('j-cal'), countLine = document.getElementById('count-line');
-  function tzOf(loc) { var c = M.cities[loc.label]; return (c && c[2]) || (loc.label === M.defaultPlace[0] ? M.defaultPlace[3] : Intl.DateTimeFormat().resolvedOptions().timeZone); }
-  function render() {
-    var tz = tzOf(LOC), want = {}, list = [];
-    chips.forEach(function (c) { want[c.value] = c.checked; });
+  // The month for one place, as HTML: the night cards, the calendar and the count line. The ONE renderer: the build
+  // calls it under node for the page's first view, the browser for every other place. `want` says which moons'
+  // events to list (null: all of them), `only` keeps what the place can see.
+  function compose(loc, tz, want, only) {
+    LOC = loc;
+    var list = [];
     M.items.forEach(function (it) {
-      if (it.kind === 'mutual' ? !want.mutual : !want[it.moon]) return;
-      if (onlyVis.checked && !itemOk(it)) return;
+      if (want && (it.kind === 'mutual' ? !want.mutual : !want[it.moon])) return;
+      if (only && !itemOk(it)) return;
       list.push(it);
     });
     list.sort(function (a, b) { return a.t - b.t; });
     var groups = {}, order = [];
     list.forEach(function (it) { var k = dateKey(it.t * 1000 - 432e5, tz); if (!groups[k]) { groups[k] = []; order.push(k); } groups[k].push(it); });
     order.sort();
-    nightsEl.innerHTML = order.map(function (k) {
+    var nights = order.map(function (k) {
       return '<section class="night" id="night-' + k + '"><header class="night-head"><h3>Night of ' + keyLabel(k) + '</h3><span class="night-sub">'
         + windowText(groups[k], tz) + '</span></header><ol class="jevents">' + groups[k].map(function (it) { return li(it, tz); }).join('') + '</ol></section>';
     }).join('') || '<p class="hint">Nothing visible from here this month. Turn off “Only what I can see” to list everything.</p>';
-    var y = +M.ym[0], mo = +M.ym[1], ndays = new Date(Date.UTC(y, mo, 0)).getUTCDate(), first = (new Date(Date.UTC(y, mo - 1, 1)).getUTCDay() + 6) % 7, html = '';
-    ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'].forEach(function (w) { html += '<div class="cal-wd">' + w + '</div>'; });
-    for (var e = 0; e < first; e++) html += '<div class="cal-cell empty"></div>';
+    var y = +M.ym[0], mo = +M.ym[1], ndays = new Date(Date.UTC(y, mo, 0)).getUTCDate(), first = (new Date(Date.UTC(y, mo - 1, 1)).getUTCDay() + 6) % 7, cal = '';
+    ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'].forEach(function (w) { cal += '<div class="cal-wd">' + w + '</div>'; });
+    for (var e = 0; e < first; e++) cal += '<div class="cal-cell empty"></div>';
     for (var d = 1; d <= ndays; d++) {
       var ck = y + '-' + String(mo).padStart(2, '0') + '-' + String(d).padStart(2, '0'), g = groups[ck] || [], seen = {}, dots = '';
       g.forEach(function (it) { if (!seen[it.moon] && Object.keys(seen).length < 4) { seen[it.moon] = 1; dots += '<i style="background:' + (M.colors[it.moon] || '#94a3b8') + '"></i>'; } });
       var inner = '<span class="cal-d">' + d + '</span><span class="cal-dots">' + dots + '</span><span class="cal-n">' + (g.length || '') + '</span>';
-      html += g.length ? '<a class="cal-cell has" href="#night-' + ck + '">' + inner + '</a>' : '<div class="cal-cell">' + inner + '</div>';
+      cal += g.length ? '<a class="cal-cell has" href="#night-' + ck + '">' + inner + '</a>' : '<div class="cal-cell">' + inner + '</div>';
     }
-    calEl.innerHTML = html;
+    var count = list.length + (only ? ' events you can see from ' + esc(loc.label) : ' events') + ' this month, on ' + order.length + ' nights';
+    return { nights: nights, cal: cal, count: count, n: list.length, nights_n: order.length };
+  }
+  window.OccultMoons = { setup: setup, compose: compose };
+  if (typeof document === 'undefined') return;
+
+  // ---------- in the browser only ----------
+  setup(JSON.parse(document.getElementById('jmeta').textContent));
+  var onlyVis = document.getElementById('only-visible'), chips = [].slice.call(document.querySelectorAll('#moon-chips input'));
+  var nightsEl = document.getElementById('j-nights'), calEl = document.getElementById('j-cal'), countLine = document.getElementById('count-line');
+  function tzOf(loc) { var c = M.cities[loc.label]; return (c && c[2]) || (loc.label === M.defaultPlace[0] ? M.defaultPlace[3] : Intl.DateTimeFormat().resolvedOptions().timeZone); }
+  function render() {
+    var tz = tzOf(LOC), want = {};
+    chips.forEach(function (c) { want[c.value] = c.checked; });
+    var R = compose(LOC, tz, want, onlyVis.checked);
+    nightsEl.innerHTML = R.nights;
+    calEl.innerHTML = R.cal;
     document.getElementById('tz-label').textContent = tzLabel(tz);
     if (window.JDiagram) JDiagram.place(LOC, tz);
     document.getElementById('chip-name').textContent = LOC.label;
-    countLine.textContent = list.length + (onlyVis.checked ? ' events you can see from ' + LOC.label : ' events') + ' this month, on ' + order.length + ' nights';
+    countLine.innerHTML = R.count;
   }
   nightsEl.addEventListener('click', function (e) {
     var row = e.target.closest && e.target.closest('.jev');
