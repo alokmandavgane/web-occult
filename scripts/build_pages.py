@@ -179,29 +179,46 @@ def event_t0(el):
     return datetime.strptime(el["t0"], "%Y-%m-%dT%H:%M:%S.%fZ").replace(tzinfo=timezone.utc)
 
 
+def node_start(script, *args, job=None):
+    """Start scripts/<script> under node, with `job` as JSON on its stdin. The build's solving and first views are the
+    pages' own scripts, so node is needed; several may be started before any is read (one a core)."""
+    import shutil
+    import subprocess
+    if not shutil.which("node"):
+        sys.exit("the site build needs node: the pages' own scripts write their first views and solve the feeds")
+    run = subprocess.Popen(["node", str(ROOT / "scripts" / script)] + [str(a) for a in args], text=True, stdout=subprocess.PIPE,
+                           stderr=subprocess.PIPE, stdin=subprocess.DEVNULL if job is None else subprocess.PIPE)
+    if job is not None:
+        run.stdin.write(json.dumps(job))
+        run.stdin.close()
+        run.stdin = None
+    return run
+
+
+def node_json(run):
+    """What a node_start() process printed, as JSON; the build stops with its stderr if it failed."""
+    out, err = run.communicate()
+    if run.returncode:
+        sys.exit(f"{run.args[1]} failed\n{err}")
+    return json.loads(out)
+
+
+def node(script, *args, job=None):
+    return node_json(node_start(script, *args, job=job))
+
+
 def event_solver(events, at=(), places=(), buf=4.0, workers=1):
     """The event page's own solver (OCC_JS -> site/js/occultation.js) under node, scripts/event_solver.js. `events` are
     {"el": elements, "rings": the world visibility region}. `at`: (event index, lat, lon, [minutes from t0]) ->
     a (Moon altitude, Moon azimuth, Sun altitude) per minute. `places`: (key, lat, lon, [event indices to skip]) ->
     [(key, event index, {contact: minutes})] wherever the page's solve() finds contacts in or near an event's region."""
-    import shutil
-    import subprocess
-    if not shutil.which("node"):
-        sys.exit("build_pages: node is needed (the event page's own solver works out the half-visible rows and the feeds)")
     asset("js/occultation.js", OCC_JS)
     places = list(places)
     n = max(1, min(workers, len(places) or 1))
-    runs = [subprocess.Popen(["node", str(ROOT / "scripts" / "event_solver.js"), str(OUT / "js" / "occultation.js")],
-                             stdin=subprocess.PIPE, stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True) for _ in range(n)]
-    for i, run in enumerate(runs):          # each writes nothing until it has read all of its input
-        run.stdin.write(json.dumps({"events": events, "at": list(at) if i == 0 else [], "places": places[i::n], "buf": buf}))
-        run.stdin.close()
+    runs = [node_start("event_solver.js", OUT / "js" / "occultation.js",
+                       job={"events": events, "at": list(at) if i == 0 else [], "places": places[i::n], "buf": buf}) for i in range(n)]
     out = {"at": [], "solved": []}
-    for run in runs:
-        text, err = run.stdout.read(), run.stderr.read()
-        if run.wait():
-            sys.exit("build_pages: the event solver failed\n" + err)
-        res = json.loads(text)
+    for res in map(node_json, runs):
         out["at"] += res["at"]
         out["solved"] += [tuple(r) for r in res["solved"]]
     return out

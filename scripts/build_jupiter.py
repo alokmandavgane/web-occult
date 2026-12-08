@@ -16,7 +16,7 @@ DIAGRAM_JS and RENDER_JS are one shared file for both planets (site/js/moons.js)
 import json
 from datetime import datetime, timezone
 
-from build_pages import FOOTER, OUT, ROOT, SITE, SITE_NAME, asset, cities_js, esc, head, site_js_url
+from build_pages import FOOTER, OUT, ROOT, SITE_NAME, asset, cities_js, esc, head, node, site_js_url
 
 MOON_NAME = {"io": "Io", "europa": "Europa", "ganymede": "Ganymede", "callisto": "Callisto",
              "mimas": "Mimas", "enceladus": "Enceladus", "tethys": "Tethys", "dione": "Dione",
@@ -114,17 +114,9 @@ def item_of(ev):
 def prerender(meta):
     """A month's first view (New Delhi, everything it can see) from the page's own script under node: the night cards,
     the calendar and the count line. RENDER_JS is the only renderer; `meta` is what the page carries in #jmeta."""
-    import shutil
-    import subprocess
-    import sys
-    if not shutil.which("node"):
-        sys.exit("build_jupiter: node is needed to prerender the moons' pages (the page's own script writes them)")
     name, lat, lon, tz = DEFAULT_PLACE
-    job = {"src": RENDER_JS, "global": "OccultMoons", "meta": meta, "args": [{"lat": lat, "lon": lon, "label": name}, tz, None, True]}
-    run = subprocess.run(["node", str(ROOT / "scripts" / "prerender.js")], input=json.dumps(job), capture_output=True, text=True)
-    if run.returncode:
-        sys.exit("build_jupiter: prerender failed\n" + run.stderr)
-    return json.loads(run.stdout)
+    return node("prerender.js", job={"src": RENDER_JS, "global": "OccultMoons", "meta": meta,
+                                     "args": [{"lat": lat, "lon": lon, "label": name}, tz, None, True]})
 
 
 # ------------------------------------------------------------------------------------------------ JS

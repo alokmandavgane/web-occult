@@ -81,7 +81,7 @@ Rules that are easy to break:
   Pages prerender New Delhi with an 80 mm telescope, and the page's OWN script does it: `build_all` runs
   `site/js/moonstars.js` under node (`scripts/prerender_moonstars.js` → `OccultMonth.compose`, ~3 s for all months), so
   the build needs node and there is no Python renderer to keep in step. Everything in `SOLVER_JS` above "in the browser
-  only" must run without a document. The whole site build (`scripts/build_pages.py`) runs on plain Python 3 and node: no numpy, no Skyfield, no DE431 (Pillow only redraws the link-preview images). The venv is for the engine (regenerating `data/`) and the tests — keep numpy out of `scripts/build_*.py`.
+  only" must run without a document. The whole site build (`scripts/build_pages.py`) runs on plain Python 3 and node: no numpy, no Skyfield, no DE431 (Pillow only redraws the link-preview images). The venv is for the engine (regenerating `data/`) and the tests — keep numpy out of `scripts/build_*.py`. Every node run goes through `node()` / `node_start()` in build_pages.
   **Planets ride in the same file** (`planets`, schema 4): one entry per close pass (`planet_passes`, about one a
   month, ~0.4 KB each) with a degree-5 polynomial of the planet's astrometric geocentric vector over ±200 min, its
   radius and magnitude. A planet goes through the solver in the place of a star's unit vector (`target()` in both

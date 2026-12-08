@@ -12,10 +12,8 @@ the browser recomputes for the chosen place and instrument. Plain Python and nod
 
 import json
 import sys
-import shutil
-import subprocess
 
-from build_pages import FOOTER, OUT, ROOT, SITE_NAME, asset, cities_js, esc, head, site_js_url
+from build_pages import FOOTER, OUT, ROOT, SITE_NAME, asset, cities_js, esc, head, node, site_js_url
 
 sys.path.insert(0, str(ROOT / "engine"))
 
@@ -425,23 +423,14 @@ def page_meta():
 
 def solver_file():
     """site/js/moonstars.js, written from SOLVER_JS: what the page loads, and what the build runs under node."""
-    js = OUT / "js" / "moonstars.js"
-    (OUT / "js").mkdir(parents=True, exist_ok=True)
-    if not js.exists() or js.read_text() != SOLVER_JS.lstrip():      # never rewritten under a process that is reading it
-        js.write_text(SOLVER_JS.lstrip())
-    return js
+    asset("js/moonstars.js", SOLVER_JS.lstrip())
+    return OUT / "js" / "moonstars.js"
 
 
 def prerender(paths):
     """Each month's first view (New Delhi, the default instrument) from the page's own script under node: the night
     cards, the calendar and the count line. There is no Python copy of the renderer to keep in step."""
-    if not shutil.which("node"):
-        sys.exit("build_moonstars: node is needed to prerender the Moon-and-stars pages (the page's own script writes them)")
-    run = subprocess.run(["node", str(ROOT / "scripts" / "prerender_moonstars.js"), str(solver_file()), json.dumps(page_meta())] + [str(p) for p in paths],
-                         capture_output=True, text=True)
-    if run.returncode:
-        sys.exit("build_moonstars: prerender failed\n" + run.stderr)
-    return json.loads(run.stdout)
+    return node("prerender_moonstars.js", solver_file(), json.dumps(page_meta()), *paths)
 
 
 def month_page(ym, d, cities, nav, pre):

@@ -21,7 +21,7 @@ import json
 import math
 import sys
 
-from build_pages import FOOTER, OUT, ROOT, SITE_NAME, Proj, asset, cities_js, esc, head, site_js_url
+from build_pages import FOOTER, OUT, ROOT, SITE_NAME, Proj, asset, cities_js, esc, head, node, site_js_url
 
 sys.path.insert(0, str(ROOT / "engine"))
 
@@ -235,17 +235,10 @@ def prerender(meta, events):
     """A month's first view (New Delhi, every event, by time) from the page's own scripts under node: each card's
     place-dependent words, the nights with a slot per card, the calendar and the count line. MONTH_JS is the only
     renderer; `meta` is what the page carries in #ast-meta."""
-    import shutil
-    import subprocess
-    if not shutil.which("node"):
-        sys.exit("build_asteroids: node is needed to prerender the asteroid pages (the page's own script writes them)")
     name, lat, lon, tz = DEFAULT_PLACE
     job = {"src": LIB_JS + "\n" + MONTH_JS, "global": "OccultAsteroidMonth", "meta": meta,
            "args": [events, {"lat": lat, "lon": lon, "label": name}, tz, {"filter": "all", "sort": "time", "inst": "any"}]}
-    run = subprocess.run(["node", str(ROOT / "scripts" / "prerender.js")], input=json.dumps(job), capture_output=True, text=True)
-    if run.returncode:
-        sys.exit("build_asteroids: prerender failed\n" + run.stderr)
-    return json.loads(run.stdout)
+    return node("prerender.js", job=job)
 
 
 AST_CSS = """
@@ -1485,11 +1478,8 @@ __JS__
 
 def lib_file():
     """site/js/asteroid.js, written from LIB_JS: what the pages load, and what the build runs under node."""
-    js = OUT / "js" / "asteroid.js"
-    (OUT / "js").mkdir(parents=True, exist_ok=True)
-    if not js.exists() or js.read_text() != LIB_JS:
-        js.write_text(LIB_JS)
-    return js
+    asset("js/asteroid.js", LIB_JS)
+    return OUT / "js" / "asteroid.js"
 
 
 def lib_url():

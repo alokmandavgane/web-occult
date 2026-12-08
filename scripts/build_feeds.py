@@ -35,7 +35,7 @@ import zoneinfo
 from concurrent.futures import ProcessPoolExecutor
 from datetime import datetime, timedelta, timezone
 
-from build_pages import FOOTER, OUT, ROOT, SITE, SITE_NAME, esc, head
+from build_pages import FOOTER, OUT, ROOT, SITE, SITE_NAME, esc, head, node, node_json, node_start
 
 sys.path.insert(0, str(ROOT / "engine"))
 
@@ -166,31 +166,16 @@ def star_events(places, yms, workers=None):
     (scripts/feed_stars.js): what a reader of the month page sees is what their calendar holds, from one solver.
     `places` are (slug, lat, lon). Returns {slug: [(ym, t0, ev)]}, ev = {label, vmag, graze, vis: {D, R}} with each
     contact as the page computes it."""
-    import shutil
-    import subprocess
-    import tempfile
     from build_moonstars import page_meta, solver_file
-    if not shutil.which("node"):
-        sys.exit("build_feeds: node is needed (the page's own solver works out the feeds' star occultations)")
     files = [ROOT / "data" / f"moon-stars-{ym}.json" for ym in yms]
     t0 = [datetime.strptime(json.loads(f.read_text())["t0"], "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc) for f in files]
     n = max(1, min(workers or os.cpu_count() or 1, len(places)))
-    solver, meta = str(solver_file()), json.dumps(page_meta())     # written once: the processes below read it together
+    solver, meta = solver_file(), json.dumps(page_meta())     # written once: the processes below read it together
+    runs = [node_start("feed_stars.js", solver, meta, INSTRUMENT, *files, job=[list(p) for p in places[i::n]]) for i in range(n)]
     out = {}
-    with tempfile.TemporaryDirectory() as tmp:
-        runs = []
-        for i in range(n):
-            part = os.path.join(tmp, f"places-{i}.json")
-            with open(part, "w") as f:
-                json.dump([list(p) for p in places[i::n]], f)
-            runs.append(subprocess.Popen(["node", str(ROOT / "scripts" / "feed_stars.js"), solver, meta,
-                                          INSTRUMENT, part] + [str(f) for f in files], stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True))
-        for run in runs:
-            text, err = run.communicate()
-            if run.returncode:
-                sys.exit("build_feeds: the star solver failed\n" + err)
-            for slug, rows in json.loads(text).items():
-                out[slug] = [(yms[i], t0[i], {"label": label, "vmag": vmag, "graze": graze, "vis": vis}) for i, label, vmag, graze, vis in rows]
+    for res in map(node_json, runs):
+        for slug, rows in res.items():
+            out[slug] = [(yms[i], t0[i], {"label": label, "vmag": vmag, "graze": graze, "vis": vis}) for i, label, vmag, graze, vis in rows]
     return out
 
 
@@ -384,17 +369,10 @@ def asteroid_rows(places, records):
     (scripts/feed_asteroids.js runs site/js/asteroid.js): inside the path or within its 1-sigma margin, the star at
     least AST_ALT_MIN up and the Sun no higher than AST_SUN_MAX. `places` are (slug, lat, lon). Returns
     {slug: [(index into records, the page's solve(), km to the centre line, its bearing, the chance as the page words it)]}."""
-    import shutil
-    import subprocess
     from build_asteroids import lib_file
-    if not shutil.which("node"):
-        sys.exit("build_feeds: node is needed (the page's own solver works out the feeds' asteroid shadows)")
     job = {"places": [list(p) for p in places], "pad": AST_PAD_DEG, "alt_min": AST_ALT_MIN, "sun_max": AST_SUN_MAX,
            "events": [{"el": a["el"], "sigma_km": a["sigma_km"], "bbox": a["bbox"]} for a in records]}
-    run = subprocess.run(["node", str(ROOT / "scripts" / "feed_asteroids.js"), str(lib_file())], input=json.dumps(job), capture_output=True, text=True)
-    if run.returncode:
-        sys.exit("build_feeds: the asteroid solver failed\n" + run.stderr)
-    return {slug: [tuple(r) for r in rows] for slug, rows in json.loads(run.stdout).items()}
+    return {slug: [tuple(r) for r in rows] for slug, rows in node("feed_asteroids.js", lib_file(), job=job).items()}
 
 
 def asteroid_alarm(edge_km):
