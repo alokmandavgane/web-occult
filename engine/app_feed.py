@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Month files for the Nightkit app: ten years, binocular depth, one file a year.
 
-  .venv/bin/python engine/app_feed.py build [--start 2026-12] [--months 120]   -> data/app/v1/
+  .venv/bin/python engine/app_feed.py build [--start YYYY-MM] [--months 120]   -> data/app/v1/, from this month
   .venv/bin/python engine/app_feed.py check 2036-11 [--samples 12]             a month against Skyfield
   .venv/bin/python engine/app_feed.py vectors <dir>                            test cases for the app's solver
 
@@ -18,8 +18,9 @@ each year's file with its size and hash so the app can tell a newer build from t
 the portal also publishes (data/moon-stars-<YYYY-MM>.json) must agree with it number for number —
 tests/test_app_feed.py — and months past the portal's range are the same `build_month`.
 
-Needs DE431 (OCCULT_DE431). Earth's rotation far ahead is Skyfield's forecast of delta-T; a rebuild every few
-years replaces it with the measured value.
+Needs DE431 (OCCULT_DE431). Earth's rotation far ahead is Skyfield's forecast of delta-T, and each year that passes
+is a year fewer ahead, so the files are rebuilt once a year: the site's build says so when they are more than
+REBUILD_AFTER_MONTHS old (`stale`), and README.md has the steps.
 """
 import argparse
 import gzip
@@ -36,7 +37,20 @@ from star_occultations import INSTRUMENTS, build_month, load_catalog, validate  
 OUT_DIR = os.path.join(REPO, "data", "app", "v1")
 LAYER = "b"                                   # binoculars; fainter layers would be s (80 mm) and t (200 mm)
 VMAG_MAX = INSTRUMENTS["binoculars"][1]
-START, MONTHS = "2026-12", 120
+MONTHS = 120
+REBUILD_AFTER_MONTHS = 14                     # a yearly rebuild, with two months' grace
+
+
+def this_month(today=None):
+    import datetime
+    return (today or datetime.datetime.now(datetime.timezone.utc).date()).strftime("%Y-%m")
+
+
+def stale(manifest, today=None):
+    """Months since the files' first month, when that is more than REBUILD_AFTER_MONTHS; else 0."""
+    (y0, m0), (y1, m1) = ((int(x) for x in s.split("-")) for s in (manifest["from"], this_month(today)))
+    age = (y1 - y0) * 12 + m1 - m0
+    return age if age > REBUILD_AFTER_MONTHS else 0
 
 
 def month_range(start, n):
@@ -136,7 +150,7 @@ def vectors(out_dir):
 def main():
     ap = argparse.ArgumentParser()
     sub = ap.add_subparsers(dest="cmd", required=True)
-    b = sub.add_parser("build"); b.add_argument("--start", default=START); b.add_argument("--months", type=int, default=MONTHS)
+    b = sub.add_parser("build"); b.add_argument("--start", default=this_month()); b.add_argument("--months", type=int, default=MONTHS)
     c = sub.add_parser("check"); c.add_argument("ym"); c.add_argument("--samples", type=int, default=12)
     v = sub.add_parser("vectors"); v.add_argument("dir")
     args = ap.parse_args()

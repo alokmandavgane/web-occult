@@ -510,6 +510,11 @@ def copy_app_feed():
     if src.exists():
         shutil.rmtree(OUT / "data" / "app", ignore_errors=True)
         shutil.copytree(src, OUT / "data" / "app")
+        from app_feed import stale
+        manifest = json.loads((src / "v1" / "manifest.json").read_text())
+        if stale(manifest):
+            print(f"NOTE: the app's month files start {manifest['from']}, {stale(manifest)} months ago. Rebuild them: "
+                  "README.md, \"The app's month files\".")
 
 
 def build_all(cities, only=None):

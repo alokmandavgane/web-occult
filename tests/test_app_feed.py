@@ -14,7 +14,9 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.join(HERE, "..")
 APP = os.path.join(REPO, "data", "app", "v1")
 sys.path.insert(0, os.path.join(REPO, "engine"))
-from app_feed import MONTHS, VMAG_MAX, month_range  # noqa: E402
+import datetime  # noqa: E402
+
+from app_feed import MONTHS, REBUILD_AFTER_MONTHS, VMAG_MAX, month_range, stale  # noqa: E402
 from star_occultations import INSTRUMENTS, MonthModel, visible  # noqa: E402
 
 
@@ -75,3 +77,10 @@ def test_a_binocular_user_is_shown_the_same_from_either_file():
                     for e in evs if visible(e, "binoculars")]
         full = shown(d)
         assert full and shown(a) == full
+
+
+def test_the_build_asks_for_a_rebuild_after_a_year():
+    man = {"from": "2026-12"}
+    assert REBUILD_AFTER_MONTHS == 14
+    assert stale(man, datetime.date(2026, 12, 8)) == 0 and stale(man, datetime.date(2028, 2, 28)) == 0
+    assert stale(man, datetime.date(2028, 3, 1)) == 15

@@ -94,6 +94,24 @@ The tests that need DE431 skip without it. `scripts/build_og.py` (run first by `
 link-preview images and app icons with macOS system fonts (Iowan Old Style, Avenir Next); where those fonts are
 missing it skips and the committed PNGs stay.
 
+## The app's month files
+
+The Nightkit app works out the Moon's occultations on the phone from `data/app/v1/`: ten years of the month files, cut
+to binocular depth, which it carries and refreshes from `occult.alokm.com/data/app/v1/`. Rebuild them once a year (the
+site build prints a NOTE when they are over 14 months old), so the ten years stay ahead of today and Earth's rotation
+is the measured one for longer:
+
+```
+.venv/bin/python engine/app_feed.py build            # ten years from this month -> data/app/v1/  (needs DE431, ~30 s)
+.venv/bin/python engine/app_feed.py check 2031-06    # optional: a far month against Skyfield
+.venv/bin/python -m pytest tests/test_app_feed.py
+.venv/bin/python scripts/build_pages.py              # copies them to site/data/app/v1/
+```
+
+Commit and push: the app fetches any year whose hash in `manifest.json` differs from the one it carries. For the app's
+next release, copy `data/app/v1/*` into Nightkit's `screens/src/commonMain/composeResources/files/occult/`, and after any
+change to the solver refresh its test cases with `engine/app_feed.py vectors <nightkit>/core/src/jvmTest/resources`.
+
 ## Hosting
 
 The Cloudflare Pages project `occult` (custom domain `occult.alokm.com`) is connected to this repo through

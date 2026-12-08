@@ -98,6 +98,9 @@ def write_page():
         ("The Moon's libration and the tilt of its pole", "JPL Horizons", "0.02° and 0.3°. <i>Automated test.</i>"),
         ("Jupiter's central meridian, for the Great Red Spot", "JPL Horizons", "0.01°. <i>Automated test.</i>"),
         ("The star-occultation solver your browser runs", "Direct Skyfield searches at random places", "Within 0.5 s. <i>Automated test.</i>"),
+        ("Planets on the Moon-and-stars pages", "Direct Skyfield searches, and this site's own event pages",
+         "Within 0.5 s of Skyfield for Jupiter and Mars, October 2026. Every hand-picked planet event is found, with city "
+         "times within 1.5 s of its page. <i>Automated test.</i>"),
         ("The any-location solver on each event page", "The engine's own contact search for every listed city",
          "The compact description sits on the Moon's edge to within 0.05″ at every contact; the build refuses to publish otherwise."),
         ("Asteroid occultation paths, September–October 2026: 45 events", "Occult4, as published by IOTA-India",
@@ -145,7 +148,7 @@ def write_page():
   2 KB description of the event, from which your browser solves any place, light time and aberration included.</p>
   <p>When the Moon rises or sets during an occultation, a place sees only half of it; the page says which half.</p>
   <h3>The Moon and the stars</h3>
-  <p>Each month, {f['ms_from']} to {f['ms_to']}, is one file: the Moon and Sun as daily curves, and the stars the Moon can cover.
+  <p>Each month, {f['ms_from']} to {f['ms_to']}, is one file: the Moon and Sun as daily curves, and the stars and planets the Moon can cover.
   Your browser finds every occultation for your location. Each instrument has a rule of thumb for how faint a star can be at the
   Moon's dark and bright edges. Moonglare and twilight lower it, and the Moon must be 5° up. Each page prints the rule.</p>
   <h3>Asteroid occultations</h3>
