@@ -39,6 +39,25 @@
     return !best ? lat.toFixed(2) + ', ' + lon.toFixed(2) : bd < 1 ? best : 'Spot near ' + best;
   };
 
+  // ---- The clock a place keeps. A listed city's own zone; else the zone saved with the place (a city chosen on a page
+  // with a longer list); else the nearest listed city's within 500 km; else the reader's own zone — unless the place is
+  // plainly far from it (over 3.5 h by longitude), when whole hours from the longitude are nearer the truth.
+  window.placeTz = function (loc, cities, def) {
+    var c = (cities || {})[loc.label];
+    if (c && c[2]) return c[2];
+    if (loc.tz) return loc.tz;
+    if (def && loc.label === def[0]) return def[3];
+    var best = '', bd = 500, k = Math.cos(loc.lat * Math.PI / 180);
+    Object.keys(cities || {}).forEach(function (n) {
+      var q = cities[n], dd = Math.hypot((q[0] - loc.lat) * 111.2, ((q[1] - loc.lon + 540) % 360 - 180) * 111.2 * k);
+      if (dd < bd && q[2]) { bd = dd; best = q[2]; }
+    });
+    if (best) return best;
+    var h = Math.round(loc.lon / 15);
+    if (Math.abs(-new Date().getTimezoneOffset() / 60 - loc.lon / 15) <= 3.5) return Intl.DateTimeFormat().resolvedOptions().timeZone;
+    return 'Etc/GMT' + (h ? (h > 0 ? '-' : '+') + Math.abs(h) : '');
+  };
+
   // ---- First visit: say which place the page is showing and offer to change it. Asked once: gone for good when the reader
   // sets a place (the page calls placeAsked) or keeps this one.
   window.askPlace = function (name, set) {

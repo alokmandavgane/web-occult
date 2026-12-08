@@ -870,7 +870,7 @@ MONTH_JS = r"""
   FILTER = keep('occult-ast-filter', FILTER, function (s) { return s === 'near'; });
   SORT = keep('occult-ast-sort', SORT, function (s) { return s === 'travel' || s === 'mag'; });
   INST = keep('occult-ast-inst', INST, function (s) { return s && LIM[s] !== undefined; });
-  function tzOf(loc) { var c = META.cities[loc.label]; return (c && c[2]) || (loc.label === META.defaultPlace[0] ? META.defaultPlace[3] : Intl.DateTimeFormat().resolvedOptions().timeZone); }
+  function tzOf(loc) { return placeTz(loc, META.cities, META.defaultPlace); }
   var countLine = document.getElementById('count-line'), nightsEl = document.getElementById('ast-nights'), calEl = document.getElementById('ast-cal');
   var cards = {}; document.querySelectorAll('article.ast').forEach(function (a) { cards[a.dataset.id] = a; });
   // The scope switch. Off is the whole month across India; on keeps the paths that reach you. The stored value stays
@@ -918,6 +918,7 @@ MONTH_JS = r"""
   Object.keys(META.cities).forEach(function (n) { sel.add(new Option(n, n)); });
   function setLoc(lat, lon, label) { lat = +lat; lon = +lon; if (!isFinite(lat) || !isFinite(lon)) return;
     LOC = { lat: lat, lon: lon, label: label || placeName(lat, lon, META.cities) };
+    LOC.tz = tzOf(LOC);
     try { localStorage.setItem('occult-loc', JSON.stringify(LOC)); } catch (e) {}
     placeAsked();
     render(); }
@@ -1026,7 +1027,7 @@ EVENT_JS = r"""
   if (isFinite(qlat) && isFinite(qlon)) LOC = { lat: qlat, lon: qlon, label: placeName(qlat, qlon, META.cities) };
   if (!LOC) { try { var sl = JSON.parse(localStorage.getItem('occult-loc')); if (sl && isFinite(sl.lat)) LOC = sl; } catch (e) {} }
   if (!LOC) LOC = { lat: META.defaultPlace[1], lon: META.defaultPlace[2], label: META.defaultPlace[0] };
-  function tzOf(loc) { var c = META.cities[loc.label]; return (c && c[2]) || (loc.label === META.defaultPlace[0] ? META.defaultPlace[3] : Intl.DateTimeFormat().resolvedOptions().timeZone); }
+  function tzOf(loc) { return placeTz(loc, META.cities, META.defaultPlace); }
   function css(v) { return getComputedStyle(document.documentElement).getPropertyValue(v).trim() || '#a8324e'; }
 
   if (!META.months[ym]) return fail();
@@ -1381,6 +1382,7 @@ EVENT_JS = r"""
   Object.keys(META.cities).forEach(function (n) { sel.add(new Option(n, n)); });
   function setLoc(lat, lon, label) { lat = +lat; lon = +lon; if (!isFinite(lat) || !isFinite(lon)) return;
     LOC = { lat: lat, lon: lon, label: label || placeName(lat, lon, META.cities) };
+    LOC.tz = tzOf(LOC);
     try { localStorage.setItem('occult-loc', JSON.stringify(LOC)); } catch (e) {}
     placeAsked();
     render(); }

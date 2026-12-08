@@ -305,7 +305,7 @@ SOLVER_JS = r"""
   try { var si = localStorage.getItem('occult-instrument'); if (si && META.instruments[si]) INST = si; } catch (e) {}
   try { var sl = JSON.parse(localStorage.getItem('occult-loc')); if (sl && isFinite(sl.lat)) LOC = sl; } catch (e) {}
   if (!LOC) LOC = { lat: META.defaultPlace[1], lon: META.defaultPlace[2], label: META.defaultPlace[0] };
-  function tzOf(loc) { var c = META.cities[loc.label]; return (c && c[2]) || (loc.label === META.defaultPlace[0] ? META.defaultPlace[3] : Intl.DateTimeFormat().resolvedOptions().timeZone); }
+  function tzOf(loc) { return placeTz(loc, META.cities, META.defaultPlace); }
   document.querySelectorAll('#inst-chips input').forEach(function (r) { r.checked = r.value === INST; r.addEventListener('change', function () { INST = r.value; try { localStorage.setItem('occult-instrument', INST); } catch (e) {} render(); }); });
   var calEl = document.getElementById('ms-cal'), nightsEl = document.getElementById('ms-nights');
   function render() {
@@ -335,6 +335,7 @@ SOLVER_JS = r"""
   Object.keys(META.cities).forEach(function (n) { sel.add(new Option(n, n)); });
   function setLoc(lat, lon, label) { lat = +lat; lon = +lon; if (!isFinite(lat) || !isFinite(lon)) return;
     LOC = { lat: lat, lon: lon, label: label || placeName(lat, lon, META.cities) };
+    LOC.tz = tzOf(LOC);
     try { localStorage.setItem('occult-loc', JSON.stringify(LOC)); } catch (e) {}
     placeAsked();
     countLine.textContent = 'Computing for ' + LOC.label + '…'; setTimeout(render, 10); }

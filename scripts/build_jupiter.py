@@ -653,7 +653,7 @@ RENDER_JS = r"""
   setup(JSON.parse(document.getElementById('jmeta').textContent));
   var onlyVis = document.getElementById('only-visible'), chips = [].slice.call(document.querySelectorAll('#moon-chips input'));
   var nightsEl = document.getElementById('j-nights'), calEl = document.getElementById('j-cal'), countLine = document.getElementById('count-line');
-  function tzOf(loc) { var c = M.cities[loc.label]; return (c && c[2]) || (loc.label === M.defaultPlace[0] ? M.defaultPlace[3] : Intl.DateTimeFormat().resolvedOptions().timeZone); }
+  function tzOf(loc) { return placeTz(loc, M.cities, M.defaultPlace); }
   function render() {
     var tz = tzOf(LOC), want = {};
     chips.forEach(function (c) { want[c.value] = c.checked; });
@@ -677,6 +677,7 @@ RENDER_JS = r"""
   function setLoc(lat, lon, label, quiet) {   // quiet: the page's own starting place, not one the reader chose
     lat = +lat; lon = +lon; if (!isFinite(lat) || !isFinite(lon)) return;
     LOC = { lat: lat, lon: lon, label: label || placeName(lat, lon, M.cities) };
+    LOC.tz = tzOf(LOC);
     if (!quiet) { try { localStorage.setItem('occult-loc', JSON.stringify(LOC)); } catch (e) {} placeAsked(); }
     render();
   }

@@ -148,7 +148,7 @@
   // A tap on the map or a city dot only explores — it does not replace the place they keep.
   function choose(lat, lon, label) {
     show(lat, lon, label);
-    try { localStorage.setItem('occult-loc', JSON.stringify({ lat: +LOC.lat, lon: +LOC.lon, label: LOC.name })); } catch (e) {}
+    try { localStorage.setItem('occult-loc', JSON.stringify({ lat: +LOC.lat, lon: +LOC.lon, label: LOC.name, tz: placeTz({ lat: +LOC.lat, lon: +LOC.lon, label: LOC.name }, D.cities) })); } catch (e) {}
     placeAsked();
   }
   // take it with you: this place's occultation into a calendar, or the page for this place to someone else

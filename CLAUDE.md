@@ -206,7 +206,7 @@ Rules that are easy to break:
   of leaving the page: each overlay pushes a history entry (a MutationObserver on dialogs' `open`, `Overlay.opened/closed` for
   the map) and, closed any other way, goes back off it and restores the address the page set meanwhile (pages
   `replaceState` while a sheet is open). `placeName()` names a spot that is not a listed city: the city within 1 km, "Spot near
-  <city>" within 60 km, else coordinates — no more "Pinned spot". `askPlace()` shows a first visit which place the page is
+  <city>" within 60 km, else coordinates — no more "Pinned spot". `placeTz()` gives a place its clock, for every month page and the asteroid event page: a listed city's zone, else the `tz` saved with the place in `occult-loc`, else the nearest listed city's within 500 km, else the reader's own zone unless the place is over 3.5 h away by longitude (then whole hours from the longitude) — a city saved from a world list once showed Indian time on the India-only asteroid pages. `askPlace()` shows a first visit which place the page is
   using, with Use my location / Choose / Keep; `occult-asked` or a saved `occult-loc` silences it, and a page's own starting
   place is never written to `occult-loc` (only the reader's choices are). Occultation event pages now start from the saved
   place too (after `#city=` / `#lat=&lon=`; old `?city=` links are read, then the address is rewritten to the fragment), save only choices made in the sheet — a tap on the map or a city dot explores

@@ -283,7 +283,7 @@
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css" integrity="sha512-Zcn6bjR/8RZbLEpLIeOwNtzREBAJnUKESxces60Mpoj+2okopSAcSUIUOseddDm0cxnGQzxIR7vJgsLZbdLE3w==" crossorigin="anonymous">
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js" integrity="sha512-BwHfrr4c9kmRkLw6iXFdzcdWV/PGkVgiIyIWLLlTSXzWQzxuSg4DiQUCpauz/EWjgk5TYQqX/kvn9pG1NpYfqg==" crossorigin="anonymous"></script>
 <script src="/js/asteroid.js?v=11ffa83b51"></script>
-<script src="/js/site.js?v=0812d9dde9"></script>
+<script src="/js/site.js?v=309f3d96c5"></script>
 <script src="/js/cities-india.js?v=5e73770dc4"></script>
 <script>
 
@@ -310,7 +310,7 @@
   if (isFinite(qlat) && isFinite(qlon)) LOC = { lat: qlat, lon: qlon, label: placeName(qlat, qlon, META.cities) };
   if (!LOC) { try { var sl = JSON.parse(localStorage.getItem('occult-loc')); if (sl && isFinite(sl.lat)) LOC = sl; } catch (e) {} }
   if (!LOC) LOC = { lat: META.defaultPlace[1], lon: META.defaultPlace[2], label: META.defaultPlace[0] };
-  function tzOf(loc) { var c = META.cities[loc.label]; return (c && c[2]) || (loc.label === META.defaultPlace[0] ? META.defaultPlace[3] : Intl.DateTimeFormat().resolvedOptions().timeZone); }
+  function tzOf(loc) { return placeTz(loc, META.cities, META.defaultPlace); }
   function css(v) { return getComputedStyle(document.documentElement).getPropertyValue(v).trim() || '#a8324e'; }
 
   if (!META.months[ym]) return fail();
@@ -665,6 +665,7 @@
   Object.keys(META.cities).forEach(function (n) { sel.add(new Option(n, n)); });
   function setLoc(lat, lon, label) { lat = +lat; lon = +lon; if (!isFinite(lat) || !isFinite(lon)) return;
     LOC = { lat: lat, lon: lon, label: label || placeName(lat, lon, META.cities) };
+    LOC.tz = tzOf(LOC);
     try { localStorage.setItem('occult-loc', JSON.stringify(LOC)); } catch (e) {}
     placeAsked();
     render(); }
