@@ -78,7 +78,10 @@ Rules that are easy to break:
   components of a double Gaia resolves both stay, the fainter named from the BSC's other ADS entry or given B, C, ….
   Visibility is a documented rule of thumb (instrument V limits at the dark /
   bright limb, moonglare and twilight penalties, Moon ≥ 5°, no daylight except V ≤ 1.5), shown on the page. Mean limb.
-  Pages prerender New Delhi with an 80 mm telescope, so builds need the venv and take ~2.5 min.
+  Pages prerender New Delhi with an 80 mm telescope, and the page's OWN script does it: `build_all` runs
+  `site/js/moonstars.js` under node (`scripts/prerender_moonstars.js` → `OccultMonth.compose`, ~3 s for all months), so
+  the build needs node and there is no Python renderer to keep in step. Everything in `SOLVER_JS` above "in the browser
+  only" must run without a document. The feeds and the rest of the build still need the venv.
   **Planets ride in the same file** (`planets`, schema 4): one entry per close pass (`planet_passes`, about one a
   month, ~0.4 KB each) with a degree-5 polynomial of the planet's astrometric geocentric vector over ±200 min, its
   radius and magnitude. A planet goes through the solver in the place of a star's unit vector (`target()` in both
@@ -104,8 +107,8 @@ Rules that are easy to break:
   the real Sun direction, turned to the libration and lunar-pole position angle stored per day in the month
   file (`lib`, pinned against JPL Horizons in the tests). North up, east left. The data, solver, city list, renderer
   and texture URLs carry a content hash (`?v=`): `/data` is cached a day and `/js` and `/img` 30 days, and a stale month file without
-  `lib` once broke the page — never drop the hash. The row HTML exists twice (`li_html` / JS `li`), and the page
-  check compares them text for text.
+  `lib` once broke the page — never drop the hash. The row HTML exists once (`li` in `SOLVER_JS`): the prerender and the browser
+  both call `compose`, and a test holds its rows to the engine's.
 - **Half-visible occultations.** The generator's `verdict: "visible"` means the Moon is up at ANY contact, so when
   it rises or sets mid-event only one half can be seen (67 of 768 visible rows in the 2026–29 seed, e.g. Mexico City
   / Jupiter 2026-10-06 rises, Beijing / Mars 2026-10-05 sets). `horizon_split()` in build_pages (Moon altitude at

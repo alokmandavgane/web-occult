@@ -251,13 +251,10 @@ def test_page_solver_is_the_engines_twin():
     from build_moonstars import SOLVER_JS
     path = os.path.join(REPO, "data", "moon-stars-2026-10.json")
     d = json.load(open(path))
-    solver = SOLVER_JS[SOLVER_JS.index("  function pv("):SOLVER_JS.index("  // ---------- page")]
     places = [(28.6139, 77.2090), (-4.3276, 15.3136), (39.9042, 116.4074), (19.4326, -99.1332), (-33.8688, 151.2093)]
-    js = ("var window = {}, META = { instruments: {} }, C = 299792.458, RAD = Math.PI / 180, ERA = 360.98564736629 / 1440, RM = 1737.4;\n"
-          + solver + """
-var d = JSON.parse(require('fs').readFileSync(process.argv[1])), model = new window.OccultMonth.Model(d), s = d.stars, stars = [];
-s.label.forEach(function (l, i) { if (s.vmag[i] <= 6.5) stars.push({ label: l, vmag: s.vmag[i], u: [s.u[3 * i], s.u[3 * i + 1], s.u[3 * i + 2]], t: s.t[i] / 10 }); });
-d.planets.forEach(function (p) { stars.push({ label: p.label, vmag: p.vmag, t: p.t, u: { c: p.p, dc: p.p.map(deriv), t: p.t, half_min: p.half_min, radius_km: p.radius_km } }); });
+    js = ("var window = {};\n" + SOLVER_JS + """
+var d = JSON.parse(require('fs').readFileSync(process.argv[1])), M = window.OccultMonth, model = new M.Model(d);
+var stars = M.starsOf(d).filter(function (s) { return s.vmag <= 6.5 || s.u.c; });
 console.log(JSON.stringify(JSON.parse(process.argv[2]).map(function (ll) { return model.events(stars, ll[0], ll[1]); })));
 """)
     out = json.loads(subprocess.run(["node", "-e", js, path, json.dumps(places)], capture_output=True, text=True, check=True).stdout)
@@ -279,3 +276,43 @@ console.log(JSON.stringify(JSON.parse(process.argv[2]).map(function (ll) { retur
                 for k, m in a["disc"].items():
                     assert abs(m - b["disc"][k]) * 60 < 0.05, (a["label"], k)
     assert planets_seen >= 3
+
+
+def test_first_view_is_written_by_the_pages_own_script():
+    """The month pages' first view (New Delhi, 80 mm) comes from site/js/moonstars.js under node — there is no
+    Python renderer. It must hold what the engine finds: the same rows in the same order at the same second,
+    the same counts, and the built page must carry exactly that HTML."""
+    import datetime as dt
+    import re
+    import shutil
+    import sys
+    import zoneinfo
+    if not shutil.which("node"):
+        pytest.skip("node not installed")
+    sys.path.insert(0, os.path.join(REPO, "engine"))
+    sys.path.insert(0, os.path.join(REPO, "scripts"))
+    import build_moonstars as bm
+    from star_occultations import MonthModel, visible
+    ym = "2026-10"
+    path = os.path.join(REPO, "data", f"moon-stars-{ym}.json")
+    d = json.load(open(path))
+    pre = bm.prerender([path])[ym]
+    name, lat, lon, tzname = bm.DEFAULT_PLACE
+    evs = MonthModel(d).events(MonthModel.star_list(d) + MonthModel.planet_list(d), lat, lon)
+    rows = []
+    for ev in evs:
+        vis = visible(ev, bm.DEFAULT_INSTRUMENT)
+        if "D" in vis or "R" in vis:
+            rows.append((min(c["m"] for c in vis.values()), ev["label"]))
+    rows.sort()
+    t0 = dt.datetime.strptime(d["t0"], "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=dt.timezone.utc)
+    clock = lambda m: (t0 + dt.timedelta(minutes=m)).astimezone(zoneinfo.ZoneInfo(tzname)).strftime("%H:%M:%S")
+    shown = re.findall(r'<span class="ev-time">([\d:]+)</span> <b class="ev-star" title="([^"]*)"', pre["nights"])
+    assert len(shown) == pre["n"] == len(rows) > 20
+    assert pre["occ"] == sum(1 for e in evs if "D" in e["contacts"] or "R" in e["contacts"])
+    assert [label for _, label in shown] == [bm.esc(label) for _, label in rows]
+    for (t, label), (m, _) in zip(shown, rows):
+        assert t in (clock(m - 0.001), clock(m + 0.001)), (label, t, clock(m))      # a contact on the turn of a second
+    assert pre["count"].startswith(f"{len(rows)} occultations you can see from {name} with a small telescope (80 mm) this month, on ")
+    page = open(os.path.join(REPO, "site", f"moon-stars-{ym}.html")).read()
+    assert pre["nights"] in page and pre["cal"] in page and pre["count"] in page

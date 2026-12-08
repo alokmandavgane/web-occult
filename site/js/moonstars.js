@@ -1,7 +1,8 @@
 (function () {
-  var META = JSON.parse(document.getElementById('ms-meta').textContent);
-  META.cities = window.OccultCities || {};      // js/cities.js, loaded just before this file
-  var C = 299792.458, RAD = Math.PI / 180, ERA = 360.98564736629 / 1440, RM = 1737.4, T0 = Date.parse(META.t0);
+  // The build runs this same file under node (scripts/prerender_moonstars.js) to write each page's first view,
+  // so everything down to "in the browser only" must work without a document.
+  var META = null, T0 = 0, C = 299792.458, RAD = Math.PI / 180, ERA = 360.98564736629 / 1440, RM = 1737.4;
+  function setup(meta) { META = meta; T0 = Date.parse(meta.t0); }
   // ---------- twin of MonthModel (engine/star_occultations.py) ----------
   function pv(c, t) { var v = 0; for (var i = c.length - 1; i >= 0; i--) v = v * t + c[i]; return v; }
   function deriv(c) { var o = []; for (var i = 1; i < c.length; i++) o.push(i * c[i]); return o; }
@@ -125,7 +126,11 @@
     return { lat0: lerp(A[0], B[0]), lon0: lerp(A[1], B[1], true), pa: lerp(A[2], B[2], true),
              sun: [dot(sm, east), dot(sm, north), -dot(sm, mh)], illum: (1 - dot(unit(S), mh)) / 2 };
   };
-  window.OccultMonth = { Model: Model, visible: visible };
+  function starsOf(d) {   // the month's stars and planet passes, as events() takes them
+    var s = d.stars, stars = s.label.map(function (l, i) { return { label: l, vmag: s.vmag[i], u: [s.u[3 * i], s.u[3 * i + 1], s.u[3 * i + 2]], t: s.t[i] / 10 }; });
+    (d.planets || []).forEach(function (p) { stars.push({ label: p.label, vmag: p.vmag, t: p.t, u: { c: p.p, dc: p.p.map(deriv), t: p.t, half_min: p.half_min, radius_km: p.radius_km } }); });
+    return stars;
+  }
 
   // ---------- page ----------
   var COMPASS = ['N','NNE','NE','ENE','E','ESE','SE','SSE','S','SSW','SW','WSW','W','WNW','NW','NNW'];
@@ -137,7 +142,9 @@
   function tzLabel(tz) { try { return new Intl.DateTimeFormat('en-GB', { timeZone: tz, timeZoneName: 'short' }).formatToParts(new Date(T0 + 864e6)).filter(function (p) { return p.type === 'timeZoneName'; })[0].value; } catch (e) { return tz; } }
   function esc(s) { return String(s).replace(/[&<>"]/g, function (ch) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[ch]; }); }
   function dateKey(ms, tz) { try { return new Intl.DateTimeFormat('en-CA', { timeZone: tz, year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date(ms)); } catch (e) { return new Date(ms).toISOString().slice(0, 10); } }
-  function keyLabel(k) { var p = k.split('-'); return new Date(Date.UTC(+p[0], +p[1] - 1, +p[2], 12)).toLocaleDateString('en-GB', { timeZone: 'UTC', weekday: 'short', day: 'numeric', month: 'short' }).replace(',', ''); }
+  // own names, not the browser's: Chrome writes "Sept" where Safari and the build's node may not
+  function keyLabel(k) { var p = k.split('-'), dt = new Date(Date.UTC(+p[0], +p[1] - 1, +p[2], 12));
+    return ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'][dt.getUTCDay()] + ' ' + (+p[2]) + ' ' + ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'][+p[1] - 1]; }
   function shortLabel(l) { return l.indexOf('Gaia DR3 ') === 0 ? 'Gaia …' + l.slice(-7) : l; }
   function li(n, ev, vis, tz) {
     var keys = ['D', 'R'].filter(function (k) { return vis[k]; }), verb = { D: 'Disappears', R: 'Reappears' }, c0 = vis[keys[0]];
@@ -148,7 +155,7 @@
       + '<div class="ev-what">' + what + '</div>'
       + '<div class="ev-meta">' + c0.moon_alt.toFixed(0) + '° up in the ' + compass(c0.moon_az) + ' · ' + sky(c0.sun_alt) + ' · PA ' + c0.pa.toFixed(0) + '° · cusp ' + c0.cusp.toFixed(0) + '°</div></div></li>';
   }
-  function moonUp(mFirst, tz) {   // rise / set of the Moon around the night's first event, for the header
+  function moonUp(model, mFirst, tz) {   // rise / set of the Moon around the night's first event, for the header
     var prev = null, rise = null, set = null, upAtStart = null;
     for (var m = mFirst - 480; m <= mFirst + 480; m += 10) {
       var g = model.geom(m), alt = Math.asin(clamp(dot(g.um, g.up))) / RAD;
@@ -162,6 +169,40 @@
     if (!parts.length) parts.push(upAtStart ? 'Moon up all night' : 'Moon down');
     return parts.join(', ');
   }
+  // The month for one place and instrument, as HTML: the night cards, the calendar and the count line. The ONE
+  // renderer: the build calls it under node for the page's first view, the browser for every other place.
+  function compose(model, stars, loc, inst, tz, evs) {
+    evs = evs || model.events(stars, loc.lat, loc.lon);
+    var occ = 0, list = [], YM = META.t0.slice(0, 7).split('-');
+    evs.forEach(function (ev) { if (ev.contacts.D || ev.contacts.R) occ++; var v = visible(ev, inst);
+      if (v.D || v.R) list.push([Math.min.apply(null, Object.keys(v).map(function (k) { return v[k].m; })), ev, v]); });
+    list.sort(function (a, b) { return a[0] - b[0]; });
+    var groups = {}, order = [];
+    list.forEach(function (x) { var k = dateKey(T0 + x[0] * 60000 - 432e5, tz); if (!groups[k]) { groups[k] = []; order.push(k); } groups[k].push(x); });
+    order.sort();
+    var nights = order.map(function (k) {
+      var g = groups[k], fc = model.face(g[0][0]), sub = moonUp(model, g[0][0], tz) + (fc ? ' · ' + (fc.illum * 100).toFixed(0) + '% lit' : '');
+      return '<section class="night" id="night-' + k + '"><header class="night-head"><h3>Night of ' + keyLabel(k) + '</h3><span class="night-sub">' + sub + '</span></header>'
+        + '<div class="night-body"><canvas class="night-moon" width="120" height="120" aria-hidden="true"></canvas><ol class="night-events">'
+        + g.map(function (x, i) { return li(i + 1, x[1], x[2], tz); }).join('') + '</ol></div></section>';
+    }).join('') || '<p class="hint">Nothing visible with this instrument from here this month. Try a larger one.</p>';
+    var y = +YM[0], mo = +YM[1], ndays = new Date(Date.UTC(y, mo, 0)).getUTCDate(), first = (new Date(Date.UTC(y, mo - 1, 1)).getUTCDay() + 6) % 7, cal = '';
+    ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'].forEach(function (w) { cal += '<div class="cal-wd">' + w + '</div>'; });
+    for (var e = 0; e < first; e++) cal += '<div class="cal-cell empty"></div>';
+    for (var d = 1; d <= ndays; d++) {
+      var ck = y + '-' + String(mo).padStart(2, '0') + '-' + String(d).padStart(2, '0'), n = (groups[ck] || []).length;
+      var inner = '<span class="cal-d">' + d + '</span><canvas class="cal-moon" width="26" height="26" aria-hidden="true"></canvas><span class="cal-n">' + (n || '') + '</span>';
+      cal += n ? '<a class="cal-cell has" href="#night-' + ck + '" data-day="' + d + '">' + inner + '</a>' : '<div class="cal-cell" data-day="' + d + '">' + inner + '</div>';
+    }
+    var count = list.length + ' occultations you can see from ' + esc(loc.label) + ' with ' + (inst === 'eye' ? 'the ' : inst === 'binoculars' ? '' : 'a ') + META.instruments[inst][0].toLowerCase() + ' this month, on ' + order.length + ' nights · ' + occ + ' in all from there';
+    return { nights: nights, cal: cal, count: count, n: list.length, occ: occ, groups: groups, order: order, y: y, mo: mo };
+  }
+  window.OccultMonth = { Model: Model, visible: visible, setup: setup, starsOf: starsOf, compose: compose };
+  if (typeof document === 'undefined') return;
+
+  // ---------- in the browser only ----------
+  setup(JSON.parse(document.getElementById('ms-meta').textContent));
+  META.cities = window.OccultCities || {};      // js/cities.js, loaded just before this file
   var model = null, stars = null, cache = {}, INST = META.defaultInstrument, LOC = null;
   var countLine = document.getElementById('count-line');
   try { var si = localStorage.getItem('occult-instrument'); if (si && META.instruments[si]) INST = si; } catch (e) {}
@@ -169,40 +210,17 @@
   if (!LOC) LOC = { lat: META.defaultPlace[1], lon: META.defaultPlace[2], label: META.defaultPlace[0] };
   function tzOf(loc) { var c = META.cities[loc.label]; return (c && c[2]) || (loc.label === META.defaultPlace[0] ? META.defaultPlace[3] : Intl.DateTimeFormat().resolvedOptions().timeZone); }
   document.querySelectorAll('#inst-chips input').forEach(function (r) { r.checked = r.value === INST; r.addEventListener('change', function () { INST = r.value; try { localStorage.setItem('occult-instrument', INST); } catch (e) {} render(); }); });
-  var calEl = document.getElementById('ms-cal'), nightsEl = document.getElementById('ms-nights'), YM = META.t0.slice(0, 7).split('-');
+  var calEl = document.getElementById('ms-cal'), nightsEl = document.getElementById('ms-nights');
   function render() {
     if (!model) return;
     var key = LOC.lat.toFixed(4) + ',' + LOC.lon.toFixed(4);
     if (!cache[key]) cache[key] = model.events(stars, LOC.lat, LOC.lon); else model.observer(LOC.lat, LOC.lon);
-    var evs = cache[key], tz = tzOf(LOC), occ = 0, list = [];
-    evs.forEach(function (ev) { if (ev.contacts.D || ev.contacts.R) occ++; var v = visible(ev, INST);
-      if (v.D || v.R) list.push([Math.min.apply(null, Object.keys(v).map(function (k) { return v[k].m; })), ev, v]); });
-    list.sort(function (a, b) { return a[0] - b[0]; });
-    var groups = {}, order = [];
-    list.forEach(function (x) { var k = dateKey(T0 + x[0] * 60000 - 432e5, tz); if (!groups[k]) { groups[k] = []; order.push(k); } groups[k].push(x); });
-    order.sort();
-    nightsEl.innerHTML = order.map(function (k) {
-      return '<section class="night" id="night-' + k + '"><header class="night-head"><h3>Night of ' + keyLabel(k) + '</h3><span class="night-sub"></span></header>'
-        + '<div class="night-body"><canvas class="night-moon" width="120" height="120" aria-hidden="true"></canvas><ol class="night-events">'
-        + groups[k].map(function (x, i) { return li(i + 1, x[1], x[2], tz); }).join('') + '</ol></div></section>';
-    }).join('') || '<p class="hint">Nothing visible with this instrument from here this month. Try a larger one.</p>';
-    var y = +YM[0], mo = +YM[1], ndays = new Date(Date.UTC(y, mo, 0)).getUTCDate(), first = (new Date(Date.UTC(y, mo - 1, 1)).getUTCDay() + 6) % 7, html = '';
-    ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'].forEach(function (w) { html += '<div class="cal-wd">' + w + '</div>'; });
-    for (var e = 0; e < first; e++) html += '<div class="cal-cell empty"></div>';
-    for (var d = 1; d <= ndays; d++) {
-      var ck = y + '-' + String(mo).padStart(2, '0') + '-' + String(d).padStart(2, '0'), n = (groups[ck] || []).length;
-      var inner = '<span class="cal-d">' + d + '</span><canvas class="cal-moon" width="26" height="26" aria-hidden="true"></canvas><span class="cal-n">' + (n || '') + '</span>';
-      html += n ? '<a class="cal-cell has" href="#night-' + ck + '" data-day="' + d + '">' + inner + '</a>' : '<div class="cal-cell" data-day="' + d + '">' + inner + '</div>';
-    }
-    calEl.innerHTML = html;
-    document.querySelectorAll('.night').forEach(function (sec, i) {
-      var g = groups[order[i]], sub = sec.querySelector('.night-sub');
-      var fc = model.face(g[0][0]);
-      sub.textContent = moonUp(g[0][0], tz) + (fc ? ' · ' + (fc.illum * 100).toFixed(0) + '% lit' : '');
-    });
+    var tz = tzOf(LOC), P = compose(model, stars, LOC, INST, tz, cache[key]), groups = P.groups, order = P.order, y = P.y, mo = P.mo;
+    nightsEl.innerHTML = P.nights;
+    calEl.innerHTML = P.cal;
     document.getElementById('tz-label').textContent = tzLabel(tz);
     document.getElementById('chip-name').textContent = LOC.label;
-    countLine.textContent = list.length + ' occultations you can see from ' + LOC.label + ' with ' + (INST === 'eye' ? 'the ' : INST === 'binoculars' ? '' : 'a ') + META.instruments[INST][0].toLowerCase() + ' this month, on ' + order.length + ' nights · ' + occ + ' in all from there';
+    countLine.innerHTML = P.count;
     if (window.MoonRender && model.d.lib) MoonRender.load(META.texture).then(function () {
       calEl.querySelectorAll('.cal-moon').forEach(function (cv) {
         var day = +cv.parentNode.getAttribute('data-day'), ms = Date.UTC(y, mo - 1, day) + (21 - LOC.lon / 15) * 36e5;
@@ -210,6 +228,7 @@
       });
       document.querySelectorAll('.night').forEach(function (sec, i) {
         var g = groups[order[i]], marks = [];
+        if (!g) return;   // the list was drawn again (another instrument) before the texture arrived
         g.forEach(function (x, j) { Object.keys(x[2]).forEach(function (k) { var c = x[2][k]; marks.push({ pa: c.pa, n: j + 1, kind: k, limb: c.limb }); }); });
         MoonRender.draw(sec.querySelector('.night-moon'), model.face(g[0][0]), marks);
       });
@@ -231,9 +250,7 @@
     navigator.geolocation.getCurrentPosition(function (p) { geo.disabled = false; geo.textContent = 'Use my location'; setLoc(p.coords.latitude, p.coords.longitude); sheet.close(); },
       function () { geo.disabled = false; geo.textContent = 'Location unavailable'; }); });
   fetch(META.src).then(function (r) { return r.json(); }).then(function (d) {
-    model = new Model(d);
-    var s = d.stars; stars = s.label.map(function (l, i) { return { label: l, vmag: s.vmag[i], u: [s.u[3 * i], s.u[3 * i + 1], s.u[3 * i + 2]], t: s.t[i] / 10 }; });
-    (d.planets || []).forEach(function (p) { stars.push({ label: p.label, vmag: p.vmag, t: p.t, u: { c: p.p, dc: p.p.map(deriv), t: p.t, half_min: p.half_min, radius_km: p.radius_km } }); });
+    model = new Model(d); stars = starsOf(d);
     if (!(LOC.label === META.defaultPlace[0] && INST === META.defaultInstrument)) countLine.textContent = 'Computing for ' + LOC.label + '…';
     setTimeout(render, 10);
   });
