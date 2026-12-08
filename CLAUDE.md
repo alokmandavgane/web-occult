@@ -325,7 +325,7 @@ Rules that are easy to break:
   own selection rule, classified in the browser by solving each ground point) and faint elsewhere, with a caption naming
   that stretch in the reader's clock; the 2σ edges, which the page derives itself from `sigma_km` now that `groundAt`
   takes an offset (nothing new in the data); time labels solved in the browser at whatever spacing the zoom allows (10 s
-  to 10 min steps, so the month files' stored `ticks` are now spare); "▶ Play the shadow", nine seconds for the whole
+  to 10 min steps; the month files carry no ticks); "▶ Play the shadow", nine seconds for the whole
   crossing, sweeping the bar of places whose mid-event is happening then (`groundAt` at +R, 0, −R) — it advances by
   elapsed time clamped to 100 ms a frame, so a hidden tab (rAF stops) resumes instead of jumping to the end, and a frame
   queued when Stop is pressed returns on `if (!play)`; and a **draggable pin**: tap or drag to put your spot anywhere, and `?e=<id>#lat=&lon=` follows it
@@ -345,8 +345,7 @@ Rules that are easy to break:
   drawings, shared by both pages, the way `js/moon.js` is shared. It carries: a **finder chart**
   from `field` (Gaia to G 14 within 15′ of the target, the brightest 200, plus the asteroid's track hour by hour over ±12 h,
   all in hundredths of an arcminute from the star; fields cached per star in `ephemeris/catalog/fields/`, gitignored), a
-  full-width **map** with the audience's cities, the reader's pin and `ticks` (whole UTC minutes along the centre line, stored
-  as seconds from t0 so the page can show them in the reader's clock), a **chord** through the asteroid's disc with the 1σ
+  full-width **map** with the audience's cities, the reader's pin and time labels along the centre line, a **chord** through the asteroid's disc with the 1σ
   lines either side of it and a **cross-section strip** of the path, a **light-curve sketch** (the drop, the duration, the
   timing σ), a **world inset** whose ground track the JS solves from `el` alone (`worldTrack`: the axis intersected
   with the ellipsoid, the same maths as `ground()`; `tests/test_asteroid_pages.py` pins it against the engine's own centre line

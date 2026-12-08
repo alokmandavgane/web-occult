@@ -398,27 +398,6 @@ def finder(ev, st):
     return {"r": FIELD_ARCMIN, "lim": FIELD_GLIM, "u": 0.01, "stars": stars, "track": track, "track_h": TRACK_H}
 
 
-def minute_ticks(ev, t0_utc, bbox, limit=12):
-    """Whole minutes of UTC marked along the centre line inside the map frame: [lat, lon, seconds from t0] — the page
-    turns each into the reader's own clock, and t0 + seconds is a whole minute exactly."""
-    jd, line = ev.fine["jd"], ev.lines[0]
-    ok = np.isfinite(line[:, 0])
-    if ok.sum() < 2:
-        return []
-    secs = (jd - ev.jd0) * 86400
-    first = -(t0_utc.second % 60)                                  # whole minutes sit this many seconds off t0
-    marks = np.arange(math.ceil((secs[ok][0] - first) / 60), math.floor((secs[ok][-1] - first) / 60) + 1) * 60 + first
-    lon0, lat0, lon1, lat1 = bbox
-    out = []
-    for s in marks:
-        la = float(np.interp(s, secs[ok], line[ok, 0]))
-        lo = float(np.interp(s, secs[ok], line[ok, 1]))
-        if lon0 - 2 <= lo <= lon1 + 2 and lat0 - 2 <= la <= lat1 + 2:
-            out.append([round(la, 3), round(lo, 3), int(round(s))])
-    step = max(1, math.ceil(len(out) / limit))
-    return out[::step]
-
-
 def g_to_v(g, bp_rp):
     """Gaia DR3 G - V as a cubic in BP-RP (Riello et al. 2021), as in star_occultations.py."""
     if bp_rp is None or not np.isfinite(bp_rp):
@@ -1161,7 +1140,7 @@ def event_record(ctx, ev, rows, aud):
         "t_geo": utc(ev.jd0), "earth": [utc(ev.fine["jd"][0] + 60 / 86400), utc(ev.fine["jd"][-1] - 60 / 86400)],
         "over_land": [utc(jd_good[0]), utc(jd_good[-1])], "best": best,
         "north_is": "left" if left_lat >= right_lat else "right",
-        "el": el, "lines": lines, "ticks": minute_ticks(ev, dt.datetime.strptime(el["t0"], "%Y-%m-%dT%H:%M:%SZ"), aud["bbox"]),
+        "el": el, "lines": lines,
         "field": finder(ev, st),
     }
 
