@@ -142,6 +142,66 @@ def test_month_files_hold_every_hand_picked_planet_event():
     assert compared > 100
 
 
+def _seen_in_the_dark(model, planet, step_lat=5, step_lon=7.5):
+    """Places on a world grid where the planet's centre crosses the Moon's limb with the Moon at least 5
+    degrees up and the Sun at least 6 degrees down: the least anyone needs to watch it. MonthModel.events'
+    own arithmetic over the pass's window alone screens the grid (the whole month for every place took six
+    minutes): altitudes at the 2-minute samples either side of the crossing, with half a degree of slack."""
+    import numpy as np
+    from star_occultations import C_KMS, R_MOON_KM
+    grid = np.arange(planet[3] - 200, planet[3] + 200 + 1e-9, 2.0)
+    places = []
+    for lat in range(-85, 86, step_lat):
+        for k in range(int(360 / step_lon)):
+            lon = -180 + k * step_lon
+            model.observer(lat, lon)
+            um, dist, sun, up, vobs = model.geom_vec(grid)
+            us = model.target(grid, planet[2])[0] + vobs / C_KMS
+            us /= np.linalg.norm(us, axis=1)[:, None]
+            inside = np.arccos(np.clip(np.sum(um * us, axis=1), -1, 1)) < np.arcsin(R_MOON_KM / dist)
+            dark = (np.degrees(np.arcsin(np.sum(um * up, axis=1))) >= 4.5) & (np.degrees(np.arcsin(np.sum(sun * up, axis=1))) <= -5.5)
+            cross = inside[1:] != inside[:-1]
+            if np.any(cross & (dark[1:] | dark[:-1])) and any(             # the exact contacts settle a near miss
+                    key != "C" and c["moon_alt"] >= 5 and c["sun_alt"] <= -6
+                    for ev in model.events([planet], lat, lon) for key, c in ev["contacts"].items()):
+                places.append((lat, lon))
+    return places
+
+
+def test_no_watchable_planet_pass_is_missing_from_the_hand_picked_list():
+    """The home page, the event pages and the calendar feeds list planets from seed.json alone. The month
+    files find every pass with no hand-picking, so they say when the list has a gap: a pass someone can watch
+    in a dark sky that seed.json lacks fails here. (December 2026: the passes it lacks are within 12 degrees
+    of the Sun, or seen only from the Southern Ocean in daylight.)"""
+    import datetime as dt
+    import sys
+    sys.path.insert(0, os.path.join(REPO, "engine"))
+    from star_occultations import MonthModel
+    seed = json.load(open(os.path.join(REPO, "seed.json")))["events"]
+    picked = {(e["target"], dt.date.fromisoformat(e["date"])) for e in seed}
+    listed = lambda name, day: any((name.lower(), day + dt.timedelta(days=k)) in picked for k in (-1, 0, 1))
+    first = min(day for _, day in picked)                   # the list starts there: earlier passes are not gaps
+    passes = unlisted = control = 0
+    for path in sorted(glob.glob(os.path.join(REPO, "data", "moon-stars-*.json"))):
+        d = json.load(open(path))
+        model = None
+        for p in MonthModel.planet_list(d):
+            when = dt.datetime.strptime(d["t0"][:19], "%Y-%m-%dT%H:%M:%S") + dt.timedelta(minutes=p[3])
+            if when.date() < first:
+                continue
+            passes += 1
+            if listed(p[0], when.date()):
+                if control == 0 and p[0] in ("Mars", "Jupiter", "Saturn"):          # the rule is not vacuous
+                    control = len(_seen_in_the_dark(MonthModel(d), p, 10, 15))
+                continue
+            unlisted += 1
+            model = model or MonthModel(d)
+            places = _seen_in_the_dark(model, p)
+            assert not places, (f"{p[0]} {when:%Y-%m-%d %H:%M} UT can be watched in a dark sky "
+                                f"but is not in seed.json", places[:8])
+    assert passes >= 25 and unlisted >= 5 and control > 0, (passes, unlisted, control)
+
+
 @needs_de431
 def test_planet_contacts_match_skyfield(env, october):
     """Jupiter and Mars, October 2026: all four disc contacts against direct topocentric searches."""
