@@ -301,6 +301,56 @@ def star_units(rows, ts, earth, t):
 # a month
 # ======================================================================================
 
+# Planets the Moon can cover: name, DE431 key (the same bodies engine/occultation_event.py uses), mean radius km.
+# Each close pass gets its own polynomial of the planet's astrometric geocentric vector, PLANET_HALF minutes
+# either side of the geocentric closest approach — a planet moves, so one unit vector will not do.
+PLANETS = [("Mercury", "mercury", 2439.7), ("Venus", "venus", 6051.8), ("Mars", "mars barycenter", 3389.5),
+           ("Jupiter", "jupiter barycenter", 69911.0), ("Saturn", "saturn barycenter", 58232.0),
+           ("Uranus", "uranus barycenter", 25362.0), ("Neptune", "neptune barycenter", 24622.0)]
+PLANET_HALF = 200.0
+PLANET_DEG = 5
+
+
+def planet_passes(ym, model, ts, eph, total_min, T0):
+    """Every pass of a planet close enough to the Moon to be covered from somewhere on Earth this month."""
+    from skyfield.magnitudelib import planetary_magnitude
+    earth = eph["earth"]
+    at = lambda m: earth.at(ts.tt_jd(T0.tt + np.asarray(m, dtype=float) / 1440.0))
+
+    def sep_deg(body, m):
+        pm, pp = model.moon_geo(m), at(m).observe(body).position.km.T
+        c = np.sum(pm * pp, axis=1) / np.linalg.norm(pm, axis=1) / np.linalg.norm(pp, axis=1)
+        return np.degrees(np.arccos(np.clip(c, -1, 1))), np.linalg.norm(pm, axis=1), np.linalg.norm(pp, axis=1)
+
+    coarse = np.arange(-180.0, total_min + 180.0, 10.0)
+    tau = np.linspace(-1, 1, 49)
+    out = []
+    for name, key, radius in PLANETS:
+        body = eph[key]
+        sep, _, _ = sep_deg(body, coarse)
+        for i in range(1, len(coarse) - 1):
+            if not (sep[i] <= sep[i - 1] and sep[i] < sep[i + 1] and sep[i] < 2.2):
+                continue
+            fine = coarse[i] + np.arange(-10.0, 10.01, 0.25)
+            fs, fd, fp = sep_deg(body, fine)
+            q = int(np.argmin(fs))
+            m_p, smin = float(fine[q]), float(fs[q])
+            reach = math.degrees(math.asin(R_MOON_KM / fd[q]) + math.asin(R_EARTH_KM / fd[q]) + math.asin(radius / fp[q])) + 0.02
+            if not (smin < reach and 0 <= m_p < total_min):
+                continue
+            tc = round(m_p, 1)
+            P = at(tc + tau * PLANET_HALF).observe(body).position.km
+            cp = [np.polynomial.polynomial.polyfit(tau, P[a], PLANET_DEG) for a in range(3)]
+            err = max(np.max(np.abs(np.polynomial.polynomial.polyval(tau, cp[a]) - P[a])) for a in range(3)) / np.min(np.linalg.norm(P, axis=0))
+            assert np.degrees(err) * 3600 < 1e-3, f"{name} fit {np.degrees(err)*3600} arcsec"
+            mag = float(planetary_magnitude(at(tc).observe(body)))
+            assert math.isfinite(mag), name
+            out.append({"label": name, "vmag": round(mag, 1), "radius_km": radius, "t": tc, "half_min": PLANET_HALF,
+                        "p": [[float(f"{x:.12g}") for x in c] for c in cp]})
+    out.sort(key=lambda e: e["t"])
+    return out
+
+
 def month_bounds(ym):
     y, m = (int(x) for x in ym.split("-"))
     t0 = dt.datetime(y, m, 1, tzinfo=dt.timezone.utc)
@@ -353,7 +403,7 @@ def build_month(ym, rows, ts, eph, log=print):
         lib.append([round(math.degrees(math.asin(o[2])), 3), round((math.degrees(math.atan2(o[1], o[0])) + 180) % 360 - 180, 3),
                     round(math.degrees(math.atan2(pole @ east, pole @ north)), 3)])
 
-    d = {"schema": 3, "lib": lib, "month": ym, "t0": t0.strftime("%Y-%m-%dT%H:%M:%SZ"), "total_min": total_min,
+    d = {"schema": 4, "lib": lib, "month": ym, "t0": t0.strftime("%Y-%m-%dT%H:%M:%SZ"), "total_min": total_min,
          "seg0_min": seg0, "moon_deg": MOON_DEG, "sun_deg": SUN_DEG, "era_rate_deg_per_min": ERA_RATE,
          "moon": moon_c, "sun": sun_c, "R0": R0s, "v_earth": ves,
          "moon_radius_km": R_MOON_KM, "earth_a_km": 6378.137, "earth_f": 1 / 298.257223563}
@@ -394,7 +444,9 @@ def build_month(ym, rows, ts, eph, log=print):
                   "u": [round(float(x), 9) for _, i in found for x in S[i]],
                   "t": [int(round(m * 10)) for m, _ in found]}          # tenths of a minute from t0
     ids = [rows[i]["id"] for _, i in found]
-    log(f"{ym}: {len(found)} stars occultable somewhere on Earth; moon fit {np.degrees(worst)*3600:.2e} arcsec")
+    d["planets"] = planet_passes(ym, model, ts, eph, total_min, T0)
+    log(f"{ym}: {len(found)} stars occultable somewhere on Earth; moon fit {np.degrees(worst)*3600:.2e} arcsec"
+        + "".join(f"; {p['label']} day {int(p['t'] // 1440) + 1}" for p in d["planets"]))
     return d, ids
 
 
@@ -423,6 +475,32 @@ class MonthModel:
         st = d["stars"]
         u = np.array(st["u"]).reshape(-1, 3)
         return [(st["label"][i], st["vmag"][i], u[i], st["t"][i] / 10.0) for i in range(len(st["label"]))]
+
+    @staticmethod
+    def planet_list(d):
+        """The month's planet passes in the shape of star_list, the planet where a star has its unit vector."""
+        out = []
+        for p in d.get("planets", []):
+            c = np.array(p["p"])
+            out.append((p["label"], p["vmag"], dict(p, c=c, dc=np.array([np.polynomial.polynomial.polyder(x) for x in c])), p["t"]))
+        return out
+
+    def target(self, m, u):
+        """Vectorised over minutes m: the target's unit vector before aberration (n,3) and its angular radius
+        in arcsec (n). `u` is a star's unit vector, or a planet from planet_list — then the direction is the
+        Moon's recipe: geocentric polynomial minus the observer, light time to the observer."""
+        m = np.atleast_1d(np.asarray(m, dtype=float))
+        if not isinstance(u, dict):
+            return np.broadcast_to(u, (len(m), 3)), np.zeros(len(m))
+        k, _, _ = self._seg(m)
+        tau = (m - u["t"]) / u["half_min"]
+        P = np.stack([np.polynomial.polynomial.polyval(tau, u["c"][a]) for a in range(3)], axis=1)
+        V = np.stack([np.polynomial.polynomial.polyval(tau, u["dc"][a]) for a in range(3)], axis=1) / (u["half_min"] * 60) + self.ve[k]
+        obs = self.to_gcrs(m, self.r)
+        dv = P - obs
+        dist = np.linalg.norm(dv, axis=1)
+        dv = dv + V * (np.sum(obs * dv, axis=1) / dist / C_KMS)[:, None]
+        return dv / np.linalg.norm(dv, axis=1)[:, None], np.degrees(np.arcsin(u["radius_km"] / dist)) * 3600
 
     def _seg(self, m):
         m = np.asarray(m, dtype=float)
@@ -492,11 +570,14 @@ class MonthModel:
         sv = SN - obs
         return um, dist, sv / np.linalg.norm(sv, axis=1)[:, None], up, vobs
 
-    def margin_arcsec(self, m, u):
+    def margin_arcsec(self, m, u, edge=0):
+        """Target's centre outside (+) or inside (-) the Moon's limb, arcsec. edge = +1 / -1 moves the test to a
+        planet's near / far edge: the disc starts to go, the disc is gone."""
         um, dist, _, _, vobs = self.geom_vec([m])
-        us = u + vobs[0] / C_KMS
+        ut, sd = self.target([m], u)
+        us = ut[0] + vobs[0] / C_KMS
         us = us / np.linalg.norm(us)
-        return (math.degrees(math.acos(max(-1.0, min(1.0, float(um[0] @ us))))) - math.degrees(math.asin(R_MOON_KM / dist[0]))) * 3600
+        return (math.degrees(math.acos(max(-1.0, min(1.0, float(um[0] @ us))))) - math.degrees(math.asin(R_MOON_KM / dist[0]))) * 3600 - edge * sd[0]
 
     def contacts(self, star, step=2.0):
         """Scalar reference: D / R minutes (or none), and the closest margin — used by validation."""
@@ -530,25 +611,36 @@ class MonthModel:
         for label, vmag, u, tg in stars:
             c = int(round((tg + 180) / step))
             w = slice(max(0, c - half), min(len(grid), c + half + 1))
-            us = u[None, :] + VOBS[w] / C_KMS
+            ut, sd = self.target(grid[w], u)
+            us = ut + VOBS[w] / C_KMS
             us = us / np.linalg.norm(us, axis=1)[:, None]
             marg = np.degrees(np.arccos(np.clip(np.sum(UM[w] * us, axis=1), -1, 1))) * 3600 - SDM[w]
             j = int(np.argmin(marg))
-            if marg[j] > graze_arcsec:
+            if marg[j] - sd[j] > graze_arcsec:
                 continue
-            cons = {}
-            for i in range(1, len(marg)):
-                if (marg[i] < 0) != (marg[i - 1] < 0):
-                    lo, hi, flo = grid[w][i - 1], grid[w][i], marg[i - 1]
-                    for _ in range(22):
-                        mid = 0.5 * (lo + hi)
-                        if (self.margin_arcsec(mid, u) < 0) == (flo < 0):
-                            lo = mid
-                        else:
-                            hi = mid
-                    cons["D" if marg[i] < 0 else "R"] = 0.5 * (lo + hi)
+
+            def crossings(edge, d_key, r_key):
+                found = {}
+                mg = marg - edge * sd
+                for i in range(1, len(mg)):
+                    if (mg[i] < 0) != (mg[i - 1] < 0):
+                        lo, hi, flo = grid[w][i - 1], grid[w][i], mg[i - 1]
+                        for _ in range(22):
+                            mid = 0.5 * (lo + hi)
+                            if (self.margin_arcsec(mid, u, edge) < 0) == (flo < 0):
+                                lo = mid
+                            else:
+                                hi = mid
+                        found[d_key if mg[i] < 0 else r_key] = 0.5 * (lo + hi)
+                return found
+
+            cons = crossings(0, "D", "R")
             ev = {"label": label, "vmag": vmag, "min_margin_arcsec": float(marg[j]),
-                  "graze": bool(abs(marg[j]) < graze_arcsec), "contacts": {}}
+                  "graze": bool(abs(marg[j]) < graze_arcsec + sd[j]), "contacts": {}}
+            if isinstance(u, dict):             # a planet: D / R are its centre; the disc takes `disc` to go and return
+                ev["planet"] = True
+                ev["sd_arcsec"] = float(sd[j])
+                ev["disc"] = {k: float(v) for k, v in dict(crossings(1, "D1", "R2"), **crossings(-1, "D2", "R1")).items()}
             for key, mm in (cons.items() if cons else [("C", float(grid[w][j]))]):
                 ev["contacts"][key] = self.circumstances(mm, u)
             out.append(ev)
@@ -556,7 +648,7 @@ class MonthModel:
 
     def circumstances(self, m, u):
         um, dist, su, up, vobs = [x[0] for x in self.geom_vec([m])]
-        us = u + vobs / C_KMS
+        us = self.target([m], u)[0][0] + vobs / C_KMS
         us = us / np.linalg.norm(us)
         z = np.array([0.0, 0.0, 1.0])
         east = np.cross(z, um); east /= np.linalg.norm(east)

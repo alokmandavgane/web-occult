@@ -95,3 +95,127 @@ def test_libration_matches_horizons(october):
         dpa = (mpa - pa + 540) % 360 - 180
         assert abs(dlon) < 0.02 and abs(mlat - lat) < 0.02, (day, mlon, mlat, lon, lat)
         assert abs(dpa) < 0.3, (day, mpa, pa)
+
+
+# ---- planets: each close pass carries its own polynomial in the month file -------------------------------
+
+def _hand_picked_planets():
+    """(event file, month file) for every hand-picked planet occultation whose month has been built."""
+    out = []
+    for path in sorted(glob.glob(os.path.join(REPO, "data", "*-20??-??-??.json"))):
+        ev = json.load(open(path))
+        if ev.get("target", {}).get("kind") != "graha":
+            continue
+        month = os.path.join(REPO, "data", f"moon-stars-{ev['geocentric']['t_min'][:7]}.json")
+        if os.path.exists(month):
+            out.append((ev, json.load(open(month))))
+    return out
+
+
+def _minutes(iso, d):
+    import datetime as dt
+    f = lambda s: dt.datetime.strptime(s[:19], "%Y-%m-%dT%H:%M:%S")
+    return (f(iso) - f(d["t0"])).total_seconds() / 60
+
+
+def test_month_files_hold_every_hand_picked_planet_event():
+    """The month solver, with no hand-picking, finds each seed planet event and gives the event page's own
+    mean-limb contacts (computed by direct Skyfield searches, stored to the whole second) for its cities."""
+    import sys
+    sys.path.insert(0, os.path.join(REPO, "engine"))
+    from star_occultations import MonthModel
+    pairs = _hand_picked_planets()
+    assert len(pairs) >= 15
+    compared = 0
+    for ev, d in pairs:
+        name, tmin = ev["target"]["names"]["common"], _minutes(ev["geocentric"]["t_min"], d)
+        mine = [p for p in MonthModel.planet_list(d) if p[0] == name and abs(p[3] - tmin) < 5]
+        assert len(mine) == 1, (ev["slug"], [(p["label"], p["t"]) for p in d["planets"]])
+        model = MonthModel(d)
+        rows = [c for c in ev["cities"] if len(c["contacts_mean_limb"]) == 4]
+        for c in rows[:: max(1, len(rows) // 3)][:3]:
+            disc = model.events(mine, c["lat"], c["lon"])[0]["disc"]
+            assert set(disc) == set(c["contacts_mean_limb"]), (ev["slug"], c["name"])
+            for key, iso in c["contacts_mean_limb"].items():
+                assert abs(disc[key] - _minutes(iso, d)) * 60 < 1.5, (ev["slug"], c["name"], key)
+                compared += 1
+    assert compared > 100
+
+
+@needs_de431
+def test_planet_contacts_match_skyfield(env, october):
+    """Jupiter and Mars, October 2026: all four disc contacts against direct topocentric searches."""
+    import numpy as np
+    from skyfield.api import wgs84
+    from skyfield.searchlib import find_discrete
+    so, ts, eph, rows = env
+    d, _ = october
+    T0 = ts.from_datetime(so.month_bounds("2026-10")[0])
+    planets = {p[0]: p for p in so.MonthModel.planet_list(d)}
+    assert sorted(planets) == ["Jupiter", "Mars"]
+    model = so.MonthModel(d)
+    for name, lat, lon in (("Jupiter", -4.3276, 15.3136), ("Jupiter", 19.4326, -99.1332), ("Mars", 39.9042, 116.4074)):
+        p = planets[name]
+        key, radius = next((k, r) for n, k, r in so.PLANETS if n == name)
+        obs = eph["earth"] + wgs84.latlon(lat, lon)
+        ref = {}
+        for edge, names in ((1, ("D1", "R2")), (-1, ("D2", "R1"))):
+            def hidden(t, edge=edge):
+                o = obs.at(t)
+                mm, pp = o.observe(eph["moon"]).apparent(), o.observe(eph[key]).apparent()
+                return mm.separation_from(pp).degrees < np.degrees(np.arcsin(so.R_MOON_KM / mm.distance().km)
+                                                                   + edge * np.arcsin(radius / pp.distance().km))
+            hidden.step_days = 1.0 / 1440
+            tt, vv = find_discrete(ts.tt_jd(T0.tt + (p[3] - 180) / 1440), ts.tt_jd(T0.tt + (p[3] + 180) / 1440), hidden, epsilon=1e-8)
+            ref.update({names[0] if v else names[1]: (t.tt - T0.tt) * 1440 for t, v in zip(tt, vv)})
+        ev = model.events([p], lat, lon)[0]
+        assert ref and set(ev["disc"]) == set(ref), (name, lat, lon)
+        for k, m in ref.items():
+            assert abs(ev["disc"][k] - m) * 60 < 0.5, (name, lat, k)
+        for a, c, b in (("D1", "D", "D2"), ("R1", "R", "R2")):
+            if a in ref and b in ref:
+                assert ref[a] < ev["contacts"][c]["m"] < ref[b]
+
+
+def test_page_solver_is_the_engines_twin():
+    """site/js/moonstars.js under node against MonthModel.events: the same events, contacts and circumstances for
+    bright stars and the planets — the planet branch (its own polynomial, a disc) included."""
+    import shutil
+    import subprocess
+    import sys
+    if not shutil.which("node"):
+        pytest.skip("node not installed")
+    sys.path.insert(0, os.path.join(REPO, "engine"))
+    sys.path.insert(0, os.path.join(REPO, "scripts"))
+    from star_occultations import MonthModel
+    from build_moonstars import SOLVER_JS
+    path = os.path.join(REPO, "data", "moon-stars-2026-10.json")
+    d = json.load(open(path))
+    solver = SOLVER_JS[SOLVER_JS.index("  function pv("):SOLVER_JS.index("  // ---------- page")]
+    places = [(28.6139, 77.2090), (-4.3276, 15.3136), (39.9042, 116.4074), (19.4326, -99.1332), (-33.8688, 151.2093)]
+    js = ("var window = {}, META = { instruments: {} }, C = 299792.458, RAD = Math.PI / 180, ERA = 360.98564736629 / 1440, RM = 1737.4;\n"
+          + solver + """
+var d = JSON.parse(require('fs').readFileSync(process.argv[1])), model = new window.OccultMonth.Model(d), s = d.stars, stars = [];
+s.label.forEach(function (l, i) { if (s.vmag[i] <= 6.5) stars.push({ label: l, vmag: s.vmag[i], u: [s.u[3 * i], s.u[3 * i + 1], s.u[3 * i + 2]], t: s.t[i] / 10 }); });
+d.planets.forEach(function (p) { stars.push({ label: p.label, vmag: p.vmag, t: p.t, u: { c: p.p, dc: p.p.map(deriv), t: p.t, half_min: p.half_min, radius_km: p.radius_km } }); });
+console.log(JSON.stringify(JSON.parse(process.argv[2]).map(function (ll) { return model.events(stars, ll[0], ll[1]); })));
+""")
+    out = json.loads(subprocess.run(["node", "-e", js, path, json.dumps(places)], capture_output=True, text=True, check=True).stdout)
+    stars = [s for s in MonthModel.star_list(d) if s[1] <= 6.5] + MonthModel.planet_list(d)
+    model, planets_seen = MonthModel(d), 0
+    for (lat, lon), theirs in zip(places, out):
+        mine = model.events(stars, lat, lon)
+        assert [e["label"] for e in mine] == [e["label"] for e in theirs]
+        for a, b in zip(mine, theirs):
+            assert a["graze"] == b["graze"] and set(a["contacts"]) == set(b["contacts"]), a["label"]
+            for k, c in a["contacts"].items():
+                assert abs(c["m"] - b["contacts"][k]["m"]) * 60 < 0.05, (a["label"], k)
+                assert c["limb"] == b["contacts"][k]["limb"]
+                for f in ("pa", "cusp", "moon_alt", "moon_az", "sun_alt"):
+                    assert abs((c[f] - b["contacts"][k][f] + 180) % 360 - 180) < 0.01, (a["label"], k, f)
+            if a.get("planet"):
+                assert b["planet"] and set(a["disc"]) == set(b["disc"]) and abs(a["sd_arcsec"] - b["sd_arcsec"]) < 1e-6
+                planets_seen += bool(a["disc"])
+                for k, m in a["disc"].items():
+                    assert abs(m - b["disc"][k]) * 60 < 0.05, (a["label"], k)
+    assert planets_seen >= 3

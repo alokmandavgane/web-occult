@@ -10,69 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Asia/Kolkata
 BEGIN:VEVENT
-UID:ast-2026-11-25-11395-iphinous-207616-dibrugarh@occult.alokm.com
-DTSTAMP:20260916T023050Z
-DTSTART:20261125T215834Z
-DTEND:20261125T220834Z
-SUMMARY:(11395) Iphinous hides a mag 12.2 star (just outside the path) · 3
- 4% chance
-DESCRIPTION:(11395) Iphinous hides a magnitude 12.2 star\, seen from Dibrug
- arh.\nThe edge is 15 km to the SSW. A miss is likely\, but an edge timing 
- is very valuable.\nChance of an occultation here: 34%\, allowing for the p
- ath's 1σ of 44 km.\nClosest approach 03:33:34 IST\, give or take 5 s. The
-  star is 17° up in the ESE · dark sky.\nIt fades 5.9 magnitudes for up t
- o 2.2 s on the centre line\, and the path is 69 km wide\, give or take 44 
- km.\nThe map\, the finder chart and the path as KML: https://occult.alokm.
- com/asteroid?e=2026-11-25-11395-iphinous-207616
-URL:https://occult.alokm.com/asteroid?e=2026-11-25-11395-iphinous-207616
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:(11395) Iphinous hides a mag 12.2 star (just outside the path) 
- · 34% chance
-TRIGGER:-PT105M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:star-9f8b720a3a76-dibrugarh@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261127T164955Z
-DTEND:20261127T165155Z
-SUMMARY:The Moon hides 57 Gem · mag 5.0
-DESCRIPTION:57 Gem (magnitude 5.0) reappears at 22:19:55 at the dark limb I
- ST\, seen from Dibrugarh.\nThe Moon is 39° up in the E · dark sky. Binoc
- ulars show it.\nEvery occultation this month\, for anywhere: https://occul
- t.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:star-69cd26b32555-dibrugarh@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261128T210402Z
-DTEND:20261128T210602Z
-SUMMARY:The Moon hides η Cnc · mag 5.3
-DESCRIPTION:η Cnc (magnitude 5.3) reappears at 02:34:02 at the dark limb I
- ST\, seen from Dibrugarh.\nThe Moon is 78° up in the SE · dark sky. Bino
- culars show it.\nEvery occultation this month\, for anywhere: https://occu
- lt.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:star-8f04d88a4ccd-dibrugarh@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261130T231559Z
-DTEND:20261130T231759Z
-SUMMARY:The Moon hides 44 Leo · mag 5.6
-DESCRIPTION:44 Leo (magnitude 5.6) reappears at 04:45:59 at the dark limb I
- ST\, seen from Dibrugarh.\nThe Moon is 71° up in the S · dark sky. Binoc
- ulars show it.\nEvery occultation this month\, for anywhere: https://occul
- t.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:ast-2026-12-16-5528-5528-883904-dibrugarh@occult.alokm.com
 DTSTAMP:20260916T023237Z
 DTSTART:20261216T171455Z

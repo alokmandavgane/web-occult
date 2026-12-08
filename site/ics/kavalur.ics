@@ -10,69 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Asia/Kolkata
 BEGIN:VEVENT
-UID:star-45ce274ab539-kavalur@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261127T163707Z
-DTEND:20261127T163907Z
-SUMMARY:The Moon hides 57 Gem · mag 5.0
-DESCRIPTION:57 Gem (magnitude 5.0) reappears at 22:07:07 at the dark limb I
- ST\, seen from Kavalur.\nThe Moon is 17° up in the ENE · dark sky. Binoc
- ulars show it.\nEvery occultation this month\, for anywhere: https://occul
- t.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:star-980aa86437db-kavalur@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261128T200929Z
-DTEND:20261128T201129Z
-SUMMARY:The Moon hides η Cnc · mag 5.3
-DESCRIPTION:η Cnc (magnitude 5.3) reappears at 01:39:29 at the dark limb I
- ST\, seen from Kavalur.\nThe Moon is 51° up in the ENE · dark sky. Binoc
- ulars show it.\nEvery occultation this month\, for anywhere: https://occul
- t.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:ast-2026-11-29-51-nemausa-635328-kavalur@occult.alokm.com
-DTSTAMP:20260916T023050Z
-DTSTART:20261129T135247Z
-DTEND:20261129T140247Z
-SUMMARY:(51) Nemausa hides a mag 12.7 star (just outside the path) · 20% c
- hance
-DESCRIPTION:(51) Nemausa hides a magnitude 12.7 star\, seen from Kavalur.\n
- The edge is 19 km to the SSE. A miss is likely\, but an edge timing is ver
- y valuable.\nChance of an occultation here: 20%\, allowing for the path's 
- 1σ of 22 km.\nClosest approach 19:27:47 IST\, give or take 1 s. The star 
- is 24° up in the WSW · dark sky.\nIt fades 1.0 magnitudes for up to 3.6 
- s on the centre line\, and the path is 138 km wide\, give or take 22 km.\n
- The map\, the finder chart and the path as KML: https://occult.alokm.com/a
- steroid?e=2026-11-29-51-nemausa-635328
-URL:https://occult.alokm.com/asteroid?e=2026-11-29-51-nemausa-635328
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:(51) Nemausa hides a mag 12.7 star (just outside the path) · 2
- 0% chance
-TRIGGER:-PT105M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:star-bf393528904a-kavalur@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261130T231607Z
-DTEND:20261130T231807Z
-SUMMARY:The Moon hides 44 Leo · mag 5.6
-DESCRIPTION:44 Leo (magnitude 5.6) reappears at 04:46:07 at the dark limb I
- ST\, seen from Kavalur.\nThe Moon is 71° up in the E · dark sky. Binocul
- ars show it.\nEvery occultation this month\, for anywhere: https://occult.
- alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:star-5e46c8b942a0-kavalur@occult.alokm.com
 DTSTAMP:20261201T000000Z
 DTSTART:20261212T133428Z

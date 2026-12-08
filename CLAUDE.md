@@ -79,6 +79,14 @@ Rules that are easy to break:
   Visibility is a documented rule of thumb (instrument V limits at the dark /
   bright limb, moonglare and twilight penalties, Moon ≥ 5°, no daylight except V ≤ 1.5), shown on the page. Mean limb.
   Pages prerender New Delhi with an 80 mm telescope, so builds need the venv and take ~2.5 min.
+  **Planets ride in the same file** (`planets`, schema 4): one entry per close pass (`planet_passes`, about one a
+  month, ~0.4 KB each) with a degree-5 polynomial of the planet's astrometric geocentric vector over ±200 min, its
+  radius and magnitude. A planet goes through the solver in the place of a star's unit vector (`target()` in both
+  twins): D / R are the disc's centre crossing the mean limb, `disc` holds D1 / D2 / R1 / R2. No hand-picking: the
+  tests find every seed planet event in its month file and match the event page's mean-limb city contacts (< 1.5 s,
+  they are stored to the second), Skyfield directly (< 0.5 s, measured 0.07), and run `site/js/moonstars.js` under
+  node against `MonthModel.events`. The month page lists planets; the calendar feeds do not read `planets` (the
+  hand-picked events already cover them: reading both would list an event twice).
   Layout: a month calendar (a phase Moon and the count of visible events per night) above one card per
   *observing night* (noon to noon, so 01:30 stays with the evening before), each with a drawn Moon whose numbered
   marks sit at the contacts' position angles. The Moons come from `site/js/moon.js` (`MoonRender`, ~4.6 KB), which

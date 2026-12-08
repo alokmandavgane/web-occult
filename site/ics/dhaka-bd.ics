@@ -10,67 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Asia/Dhaka
 BEGIN:VEVENT
-UID:star-686784ed1d5a-dhaka-bd@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261127T164614Z
-DTEND:20261127T164814Z
-SUMMARY:The Moon hides 57 Gem · mag 5.0
-DESCRIPTION:57 Gem (magnitude 5.0) reappears at 22:46:14 at the dark limb +
- 06\, seen from Dhaka\, BD.\nThe Moon is 33° up in the ENE · dark sky. Bi
- noculars show it.\nEvery occultation this month\, for anywhere: https://oc
- cult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:ast-2026-11-27-762-pulcova-076416-dhaka-bd@occult.alokm.com
-DTSTAMP:20260916T023050Z
-DTSTART:20261127T182115Z
-DTEND:20261127T183115Z
-SUMMARY:(762) Pulcova hides a mag 11.5 star · 99% chance
-DESCRIPTION:(762) Pulcova hides a magnitude 11.5 star\, seen from Dhaka\, B
- D.\nYou're inside the path\, 43 km from the centre line. The star vanishes
-  for up to 9.5 s.\nChance of an occultation here: 99%\, allowing for the p
- ath's 1σ of 15 km.\nClosest approach 00:26:15 +06\, give or take 1 s. The
-  star is 62° up in the WNW · dark sky.\nIt fades 1.7 magnitudes for up t
- o 11.7 s on the centre line\, and the path is 147 km wide\, give or take 1
- 5 km.\nThe map\, the finder chart and the path as KML: https://occult.alok
- m.com/asteroid?e=2026-11-27-762-pulcova-076416
-URL:https://occult.alokm.com/asteroid?e=2026-11-27-762-pulcova-076416
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:(762) Pulcova hides a mag 11.5 star · 99% chance
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:star-a09cc7d03bd2-dhaka-bd@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261128T205726Z
-DTEND:20261128T205926Z
-SUMMARY:The Moon hides η Cnc · mag 5.3
-DESCRIPTION:η Cnc (magnitude 5.3) reappears at 02:57:26 at the dark limb +
- 06\, seen from Dhaka\, BD.\nThe Moon is 74° up in the E · dark sky. Bino
- culars show it.\nEvery occultation this month\, for anywhere: https://occu
- lt.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:star-7708a6651f34-dhaka-bd@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261130T232441Z
-DTEND:20261130T232641Z
-SUMMARY:The Moon hides 44 Leo · mag 5.6
-DESCRIPTION:44 Leo (magnitude 5.6) reappears at 05:24:41 at the dark limb +
- 06\, seen from Dhaka\, BD.\nThe Moon is 74° up in the SSE · dark sky. Bi
- noculars show it.\nEvery occultation this month\, for anywhere: https://oc
- cult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:ast-2026-12-10-474-prudentia-691968-dhaka-bd@occult.alokm.com
 DTSTAMP:20260916T023237Z
 DTSTART:20261210T195624Z

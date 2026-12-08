@@ -10,69 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Asia/Kolkata
 BEGIN:VEVENT
-UID:ast-2026-11-26-2342-lebedev-909248-diu@occult.alokm.com
-DTSTAMP:20260916T023050Z
-DTSTART:20261126T215419Z
-DTEND:20261126T220419Z
-SUMMARY:(2342) Lebedev hides a mag 12.0 star (just outside the path) · 18%
-  chance
-DESCRIPTION:(2342) Lebedev hides a magnitude 12.0 star\, seen from Diu.\nTh
- e edge is 16 km to the N. A miss is likely\, but an edge timing is very va
- luable.\nChance of an occultation here: 18%\, allowing for the path's 1σ 
- of 19 km.\nClosest approach 03:29:19 IST\, give or take 1 s. The star is 4
- 5° up in the W · dark sky.\nIt fades 3.8 magnitudes for up to 2.0 s on t
- he centre line\, and the path is 22 km wide\, give or take 19 km.\nThe map
- \, the finder chart and the path as KML: https://occult.alokm.com/asteroid
- ?e=2026-11-26-2342-lebedev-909248
-URL:https://occult.alokm.com/asteroid?e=2026-11-26-2342-lebedev-909248
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:(2342) Lebedev hides a mag 12.0 star (just outside the path) ·
-  18% chance
-TRIGGER:-PT105M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:star-43257f0f2e89-diu@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261127T162652Z
-DTEND:20261127T162852Z
-SUMMARY:The Moon hides 57 Gem · mag 5.0
-DESCRIPTION:57 Gem (magnitude 5.0) reappears at 21:56:52 at the dark limb I
- ST\, seen from Diu.\nThe Moon is 11° up in the ENE · dark sky. Binocular
- s show it.\nEvery occultation this month\, for anywhere: https://occult.al
- okm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:star-5c8ee5e55d83-diu@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261128T201343Z
-DTEND:20261128T201543Z
-SUMMARY:The Moon hides η Cnc · mag 5.3
-DESCRIPTION:η Cnc (magnitude 5.3) reappears at 01:43:43 at the dark limb I
- ST\, seen from Diu.\nThe Moon is 46° up in the E · dark sky. Binoculars 
- show it.\nEvery occultation this month\, for anywhere: https://occult.alok
- m.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:star-e57464a7ab61-diu@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261130T225340Z
-DTEND:20261130T225540Z
-SUMMARY:The Moon hides 44 Leo · mag 5.6
-DESCRIPTION:44 Leo (magnitude 5.6) reappears at 04:23:40 at the dark limb I
- ST\, seen from Diu.\nThe Moon is 56° up in the ESE · dark sky. Binocular
- s show it.\nEvery occultation this month\, for anywhere: https://occult.al
- okm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:star-37847d9df8f9-diu@occult.alokm.com
 DTSTAMP:20261201T000000Z
 DTSTART:20261212T133604Z

@@ -10,67 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Asia/Kolkata
 BEGIN:VEVENT
-UID:star-770a22bfc92f-bhubaneswar@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261127T164209Z
-DTEND:20261127T164409Z
-SUMMARY:The Moon hides 57 Gem · mag 5.0
-DESCRIPTION:57 Gem (magnitude 5.0) reappears at 22:12:09 at the dark limb I
- ST\, seen from Bhubaneswar.\nThe Moon is 27° up in the ENE · dark sky. B
- inoculars show it.\nEvery occultation this month\, for anywhere: https://o
- ccult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:star-24a0cf03d13a-bhubaneswar@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261128T204547Z
-DTEND:20261128T204747Z
-SUMMARY:The Moon hides η Cnc · mag 5.3
-DESCRIPTION:η Cnc (magnitude 5.3) reappears at 02:15:47 at the dark limb I
- ST\, seen from Bhubaneswar.\nThe Moon is 68° up in the E · dark sky. Bin
- oculars show it.\nEvery occultation this month\, for anywhere: https://occ
- ult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:ast-2026-11-29-8067-helfenstein-476800-bhubaneswar@occult.alokm.com
-DTSTAMP:20260916T023050Z
-DTSTART:20261129T120634Z
-DTEND:20261129T121634Z
-SUMMARY:(8067) Helfenstein hides a mag 11.9 star · 59% chance
-DESCRIPTION:(8067) Helfenstein hides a magnitude 11.9 star\, seen from Bhub
- aneswar.\nYou're inside the path\, 9 km from the centre line. The star van
- ishes for up to 1.7 s.\nChance of an occultation here: 59%\, allowing for 
- the path's 1σ of 10 km.\nClosest approach 17:41:34 IST\, give or take 1 s
- . The star is 23° up in the NE · dusk.\nIt fades 4.1 magnitudes for up t
- o 2.4 s on the centre line\, and the path is 23 km wide\, give or take 10 
- km.\nThe map\, the finder chart and the path as KML: https://occult.alokm.
- com/asteroid?e=2026-11-29-8067-helfenstein-476800
-URL:https://occult.alokm.com/asteroid?e=2026-11-29-8067-helfenstein-476800
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:(8067) Helfenstein hides a mag 11.9 star · 59% chance
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:star-68cc9d7833ac-bhubaneswar@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261130T232511Z
-DTEND:20261130T232711Z
-SUMMARY:The Moon hides 44 Leo · mag 5.6
-DESCRIPTION:44 Leo (magnitude 5.6) reappears at 04:55:11 at the dark limb I
- ST\, seen from Bhubaneswar.\nThe Moon is 75° up in the SE · dark sky. Bi
- noculars show it.\nEvery occultation this month\, for anywhere: https://oc
- cult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:star-05cd80b8e232-bhubaneswar@occult.alokm.com
 DTSTAMP:20261201T000000Z
 DTSTART:20261212T133857Z

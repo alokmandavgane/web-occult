@@ -36,14 +36,24 @@
     var n = Math.sqrt(d0 * d0 + d1 * d1 + d2 * d2), u0 = d0 / n + vobs[0] / C, u1 = d1 / n + vobs[1] / C, u2 = d2 / n + vobs[2] / C;
     n = Math.sqrt(u0 * u0 + u1 * u1 + u2 * u2);
     var s0 = pv(sc[0], tau) - obs[0], s1 = pv(sc[1], tau) - obs[1], s2 = pv(sc[2], tau) - obs[2], sn = Math.sqrt(s0 * s0 + s1 * s1 + s2 * s2);
-    return { um: [u0 / n, u1 / n, u2 / n], dist: dist, su: [s0 / sn, s1 / sn, s2 / sn], up: up, vobs: vobs, G: G };
+    return { um: [u0 / n, u1 / n, u2 / n], dist: dist, su: [s0 / sn, s1 / sn, s2 / sn], up: up, vobs: vobs, G: G, ve: ve };
   };
-  Model.prototype.margin = function (m, u) {
-    var g = this.geom(m), v = g.vobs, a = u[0] + v[0] / C, b = u[1] + v[1] / C, cc = u[2] + v[2] / C, nn = Math.sqrt(a * a + b * b + cc * cc);
-    return (Math.acos(clamp((g.um[0] * a + g.um[1] * b + g.um[2] * cc) / nn)) - Math.asin(RM / g.dist)) / RAD * 3600;
+  Model.prototype.target = function (m, u, g) {   // twin of target(): [unit vector before aberration, radius in arcsec]
+    if (!u.c) return [u, 0];                       // a star; a planet carries its own polynomial
+    var tau = (m - u.t) / u.half_min, obs = g.G(this.r), ve = g.ve, k = u.half_min * 60;
+    var d0 = pv(u.c[0], tau) - obs[0], d1 = pv(u.c[1], tau) - obs[1], d2 = pv(u.c[2], tau) - obs[2], dist = Math.sqrt(d0 * d0 + d1 * d1 + d2 * d2);
+    var lt = (obs[0] * d0 + obs[1] * d1 + obs[2] * d2) / dist / C;
+    d0 += (pv(u.dc[0], tau) / k + ve[0]) * lt; d1 += (pv(u.dc[1], tau) / k + ve[1]) * lt; d2 += (pv(u.dc[2], tau) / k + ve[2]) * lt;
+    var n = Math.sqrt(d0 * d0 + d1 * d1 + d2 * d2);
+    return [[d0 / n, d1 / n, d2 / n], Math.asin(u.radius_km / dist) / RAD * 3600];
+  };
+  Model.prototype.margin = function (m, u, edge) {
+    var g = this.geom(m), v = g.vobs, tg = this.target(m, u, g), t = tg[0];
+    var a = t[0] + v[0] / C, b = t[1] + v[1] / C, cc = t[2] + v[2] / C, nn = Math.sqrt(a * a + b * b + cc * cc);
+    return (Math.acos(clamp((g.um[0] * a + g.um[1] * b + g.um[2] * cc) / nn)) - Math.asin(RM / g.dist)) / RAD * 3600 - (edge || 0) * tg[1];
   };
   Model.prototype.circ = function (m, u) {
-    var g = this.geom(m), v = g.vobs, um = g.um, us = unit([u[0] + v[0] / C, u[1] + v[1] / C, u[2] + v[2] / C]);
+    var g = this.geom(m), v = g.vobs, um = g.um, t = this.target(m, u, g)[0], us = unit([t[0] + v[0] / C, t[1] + v[1] / C, t[2] + v[2] / C]);
     var east = unit([-um[1], um[0], 0]), north = [um[1] * east[2] - um[2] * east[1], um[2] * east[0] - um[0] * east[2], um[0] * east[1] - um[1] * east[0]];
     function pa(x) { var dd = [x[0] - um[0], x[1] - um[1], x[2] - um[2]]; return ((Math.atan2(dot(dd, east), dot(dd, north)) / RAD) + 360) % 360; }
     var ps = pa(us), pS = pa(g.su), diff = Math.abs((((ps - pS + 180) % 360) + 360) % 360 - 180);
@@ -61,22 +71,30 @@
     var out = [], half = 90, self = this;
     for (var si = 0; si < stars.length; si++) {
       var st = stars[si], u = st.u, c = Math.round((st.t + 180) / step), w0 = Math.max(0, c - half), w1 = Math.min(n - 1, c + half);
-      var marg = new Float64Array(w1 - w0 + 1), best = 1e9, bj = w0, j;
+      var marg = new Float64Array(w1 - w0 + 1), SD = new Float64Array(w1 - w0 + 1), best = 1e9, bj = w0, j, t = u;
       for (j = w0; j <= w1; j++) {
-        var a = u[0] + VO[3 * j] / C, b = u[1] + VO[3 * j + 1] / C, cc = u[2] + VO[3 * j + 2] / C, nn = Math.sqrt(a * a + b * b + cc * cc);
+        if (u.c) { var tg = this.target(-180 + j * step, u, this.geom(-180 + j * step)); t = tg[0]; SD[j - w0] = tg[1]; }
+        var a = t[0] + VO[3 * j] / C, b = t[1] + VO[3 * j + 1] / C, cc = t[2] + VO[3 * j + 2] / C, nn = Math.sqrt(a * a + b * b + cc * cc);
         var mg = Math.acos(clamp((UM[3 * j] * a + UM[3 * j + 1] * b + UM[3 * j + 2] * cc) / nn)) / RAD * 3600 - SDM[j];
         marg[j - w0] = mg; if (mg < best) { best = mg; bj = j; }
       }
-      if (best > 3) continue;
-      var cons = {};
-      for (j = 1; j < marg.length; j++) {
-        if ((marg[j] < 0) !== (marg[j - 1] < 0)) {
-          var lo = -180 + (w0 + j - 1) * step, hi = -180 + (w0 + j) * step, flo = marg[j - 1];
-          for (var it = 0; it < 22; it++) { var mid = 0.5 * (lo + hi); if ((this.margin(mid, u) < 0) === (flo < 0)) lo = mid; else hi = mid; }
-          cons[marg[j] < 0 ? 'D' : 'R'] = 0.5 * (lo + hi);
+      var sd = SD[bj - w0];
+      if (best - sd > 3) continue;
+      var crossings = function (edge, dKey, rKey) {
+        var found = {};
+        for (var j = 1; j < marg.length; j++) {
+          var m1 = marg[j] - edge * SD[j], m0 = marg[j - 1] - edge * SD[j - 1];
+          if ((m1 < 0) !== (m0 < 0)) {
+            var lo = -180 + (w0 + j - 1) * step, hi = -180 + (w0 + j) * step;
+            for (var it = 0; it < 22; it++) { var mid = 0.5 * (lo + hi); if ((self.margin(mid, u, edge) < 0) === (m0 < 0)) lo = mid; else hi = mid; }
+            found[m1 < 0 ? dKey : rKey] = 0.5 * (lo + hi);
+          }
         }
-      }
-      var ev = { label: st.label, vmag: st.vmag, graze: Math.abs(best) < 3, contacts: {} }, keys = Object.keys(cons);
+        return found;
+      };
+      var cons = crossings(0, 'D', 'R');
+      var ev = { label: st.label, vmag: st.vmag, graze: Math.abs(best) < 3 + sd, contacts: {} }, keys = Object.keys(cons);
+      if (u.c) { ev.planet = true; ev.sd_arcsec = sd; ev.disc = Object.assign(crossings(1, 'D1', 'R2'), crossings(-1, 'D2', 'R1')); }
       if (!keys.length) ev.contacts.C = this.circ(-180 + bj * step, u);
       keys.forEach(function (k) { ev.contacts[k] = self.circ(cons[k], u); });
       out.push(ev);
@@ -215,6 +233,7 @@
   fetch(META.src).then(function (r) { return r.json(); }).then(function (d) {
     model = new Model(d);
     var s = d.stars; stars = s.label.map(function (l, i) { return { label: l, vmag: s.vmag[i], u: [s.u[3 * i], s.u[3 * i + 1], s.u[3 * i + 2]], t: s.t[i] / 10 }; });
+    (d.planets || []).forEach(function (p) { stars.push({ label: p.label, vmag: p.vmag, t: p.t, u: { c: p.p, dc: p.p.map(deriv), t: p.t, half_min: p.half_min, radius_km: p.radius_km } }); });
     if (!(LOC.label === META.defaultPlace[0] && INST === META.defaultInstrument)) countLine.textContent = 'Computing for ' + LOC.label + '…';
     setTimeout(render, 10);
   });

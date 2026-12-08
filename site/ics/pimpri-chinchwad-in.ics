@@ -10,67 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Asia/Kolkata
 BEGIN:VEVENT
-UID:star-1e3f47023572-pimpri-chinchwad-in@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261127T163148Z
-DTEND:20261127T163348Z
-SUMMARY:The Moon hides 57 Gem · mag 5.0
-DESCRIPTION:57 Gem (magnitude 5.0) reappears at 22:01:48 at the dark limb I
- ST\, seen from Pimpri-Chinchwad\, IN.\nThe Moon is 14° up in the ENE · d
- ark sky. Binoculars show it.\nEvery occultation this month\, for anywhere:
-  https://occult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:ast-2026-11-27-762-pulcova-076416-pimpri-chinchwad-in@occult.alokm.com
-DTSTAMP:20260916T023050Z
-DTSTART:20261127T182331Z
-DTEND:20261127T183331Z
-SUMMARY:(762) Pulcova hides a mag 11.5 star · 97% chance
-DESCRIPTION:(762) Pulcova hides a magnitude 11.5 star\, seen from Pimpri-Ch
- inchwad\, IN.\nYou're inside the path\, 48 km from the centre line. The st
- ar vanishes for up to 9.0 s.\nChance of an occultation here: 97%\, allowin
- g for the path's 1σ of 15 km.\nClosest approach 23:58:31 IST\, give or ta
- ke 1 s. The star is 69° up in the NNW · dark sky.\nIt fades 1.7 magnitud
- es for up to 11.7 s on the centre line\, and the path is 147 km wide\, giv
- e or take 15 km.\nThe map\, the finder chart and the path as KML: https://
- occult.alokm.com/asteroid?e=2026-11-27-762-pulcova-076416
-URL:https://occult.alokm.com/asteroid?e=2026-11-27-762-pulcova-076416
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:(762) Pulcova hides a mag 11.5 star · 97% chance
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:star-3a5f72cf79f2-pimpri-chinchwad-in@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261128T201614Z
-DTEND:20261128T201814Z
-SUMMARY:The Moon hides η Cnc · mag 5.3
-DESCRIPTION:η Cnc (magnitude 5.3) reappears at 01:46:14 at the dark limb I
- ST\, seen from Pimpri-Chinchwad\, IN.\nThe Moon is 49° up in the E · dar
- k sky. Binoculars show it.\nEvery occultation this month\, for anywhere: h
- ttps://occult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:star-7d072e92b66d-pimpri-chinchwad-in@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261130T230047Z
-DTEND:20261130T230247Z
-SUMMARY:The Moon hides 44 Leo · mag 5.6
-DESCRIPTION:44 Leo (magnitude 5.6) reappears at 04:30:47 at the dark limb I
- ST\, seen from Pimpri-Chinchwad\, IN.\nThe Moon is 61° up in the ESE · d
- ark sky. Binoculars show it.\nEvery occultation this month\, for anywhere:
-  https://occult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:ast-2026-12-08-2560-siegma-707072-pimpri-chinchwad-in@occult.alokm.com
 DTSTAMP:20260916T023237Z
 DTSTART:20261208T140609Z

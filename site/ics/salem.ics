@@ -10,68 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Asia/Kolkata
 BEGIN:VEVENT
-UID:star-d0fbd8debe71-salem@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261127T163639Z
-DTEND:20261127T163839Z
-SUMMARY:The Moon hides 57 Gem · mag 5.0
-DESCRIPTION:57 Gem (magnitude 5.0) reappears at 22:06:39 at the dark limb I
- ST\, seen from Salem.\nThe Moon is 16° up in the ENE · dark sky. Binocul
- ars show it.\nEvery occultation this month\, for anywhere: https://occult.
- alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:star-66426c41463d-salem@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261128T195112Z
-DTEND:20261128T195723Z
-SUMMARY:The Moon hides η Cnc · mag 5.3
-DESCRIPTION:η Cnc (magnitude 5.3) disappears at 01:21:12 at the dark limb 
- and reappears at 01:27:23 at the dark limb IST\, seen from Salem.\nThe Moo
- n is 46° up in the ENE · dark sky. Binoculars show it.\nA graze: the sta
- r skims the Moon's edge and may flicker.\nEvery occultation this month\, f
- or anywhere: https://occult.alokm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:ast-2026-11-29-51-nemausa-635328-salem@occult.alokm.com
-DTSTAMP:20260916T023050Z
-DTSTART:20261129T135246Z
-DTEND:20261129T140246Z
-SUMMARY:(51) Nemausa hides a mag 12.7 star · 99% chance
-DESCRIPTION:(51) Nemausa hides a magnitude 12.7 star\, seen from Salem.\nYo
- u're inside the path\, 15 km from the centre line. The star vanishes for u
- p to 3.5 s.\nChance of an occultation here: 99%\, allowing for the path's 
- 1σ of 22 km.\nClosest approach 19:27:46 IST\, give or take 1 s. The star 
- is 25° up in the WSW · dark sky.\nIt fades 1.0 magnitudes for up to 3.6 
- s on the centre line\, and the path is 138 km wide\, give or take 22 km.\n
- The map\, the finder chart and the path as KML: https://occult.alokm.com/a
- steroid?e=2026-11-29-51-nemausa-635328
-URL:https://occult.alokm.com/asteroid?e=2026-11-29-51-nemausa-635328
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:(51) Nemausa hides a mag 12.7 star · 99% chance
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:star-a476edc6ce42-salem@occult.alokm.com
-DTSTAMP:20261101T000000Z
-DTSTART:20261130T231351Z
-DTEND:20261130T231551Z
-SUMMARY:The Moon hides 44 Leo · mag 5.6
-DESCRIPTION:44 Leo (magnitude 5.6) reappears at 04:43:51 at the dark limb I
- ST\, seen from Salem.\nThe Moon is 70° up in the E · dark sky. Binocular
- s show it.\nEvery occultation this month\, for anywhere: https://occult.al
- okm.com/moon-stars-2026-11
-URL:https://occult.alokm.com/moon-stars-2026-11
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:ast-2026-12-04-306-unitas-099648-salem@occult.alokm.com
 DTSTAMP:20260916T023237Z
 DTSTART:20261204T164705Z
