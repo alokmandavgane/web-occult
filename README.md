@@ -42,6 +42,8 @@ Python 3.11 or newer (numpy 2.4 needs it):
 python3.11 -m venv .venv && .venv/bin/pip install -r requirements.txt
 ```
 
+The venv is for the engine and the tests. Building the site from the committed `data/` needs only Python 3 and node.
+
 ## Inputs that are not in git
 
 `engine/ephem_paths.py` resolves all of them and says what reads each.
@@ -87,7 +89,7 @@ python3.11 -m venv .venv && .venv/bin/pip install -r requirements.txt
 .venv/bin/python engine/asteroid_occultations.py orbits                   # refresh the JPL orbits (then re-run the months)
 .venv/bin/python engine/asteroid_occultations.py range 2026-09 2027-08    # needs the Gaia G 12.5 file (`stars`)
 .venv/bin/python -m pytest tests
-.venv/bin/python scripts/build_pages.py      # the venv, and node: the month pages are prerendered by their own scripts
+python3 scripts/build_pages.py              # plain Python 3 and node, no venv: the pages' own scripts do the solving
 ```
 
 The tests that need DE431 skip without it. `scripts/build_og.py` (run first by `build_pages.py`) draws the

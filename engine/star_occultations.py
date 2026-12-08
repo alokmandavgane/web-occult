@@ -456,8 +456,7 @@ def build_month(ym, rows, ts, eph, log=print):
 
 # What an observer can realistically see: V limits at the dark / bright limb per instrument; the
 # dark-limb limit loses 2.5 mag * (illuminated fraction - 0.4) in moonglare, 1 mag in twilight.
-INSTRUMENTS = {"eye": ("Naked eye", 3.0, 1.0), "binoculars": ("Binoculars", 6.5, 3.5),
-               "scope80": ("Small telescope (80 mm)", 8.5, 5.5), "scope200": ("Telescope (200 mm)", 9.5, 7.0)}
+from instruments import INSTRUMENTS  # noqa: E402,F401  (its own file, so the site build reads it without numpy)
 
 
 class MonthModel:

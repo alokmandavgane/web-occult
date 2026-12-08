@@ -274,3 +274,30 @@ def test_moons_first_view_is_written_by_the_pages_own_script():
             assert pre["n"] == len(want) and pre["nights"] in page and pre["cal"] in page and pre["count"] in page, path
             rows += len(want)
     assert rows > 50
+
+
+def test_the_pages_solver_under_node_is_the_generators():
+    """The build asks the event page's own script (under node) for contacts and altitudes; the generator's
+    element_geometry() / solve_from_elements() are its twins. A city the event lists, one it does not, one far off."""
+    sys.path.insert(0, os.path.join(HERE, "..", "engine"))
+    import pytest
+    oe = pytest.importorskip("occultation_event")
+    d = json.load(open(os.path.join(HERE, "..", "data", "jupiter-2026-10-06.json")))
+    el = d["elements"]
+    spots = [("mex", 19.43, -99.13), ("field", 31.2, -104.7), ("far", 28.6, 77.2)]
+    mins = [-120.0, -31.5, 0.0, 47.25, 150.0]
+    out = bp.event_solver([{"el": el, "rings": d["maps"]["world"]["region"]}],
+                          at=[[0, la, lo, mins] for _, la, lo in spots], places=[[k, la, lo, []] for k, la, lo in spots])
+    for (_, la, lo), got in zip(spots, out["at"]):
+        geom = oe.element_geometry(el, la, lo)
+        for m, (alt_m, az_m, alt_s) in zip(mins, got):
+            g = geom(m)
+            assert abs(alt_m - g["alt_m"]) < 1e-6 and abs(alt_s - g["alt_s"]) < 1e-6
+            assert abs((az_m - g["az_m"] + 180) % 360 - 180) < 1e-6
+    solved = {k: con for k, _, con in out["solved"]}
+    assert "far" not in solved and {"mex", "field"} <= set(solved)
+    for k, la, lo in spots[:2]:
+        ref = oe.solve_from_elements(el, la, lo)["contacts_min"]
+        assert set(solved[k]) == set(ref)
+        for c in ref:
+            assert abs(solved[k][c] - ref[c]) * 60 < 0.05, (k, c)

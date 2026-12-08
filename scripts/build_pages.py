@@ -175,24 +175,61 @@ def sky_text(sun_alt):
     return "dark sky"
 
 
+def event_t0(el):
+    return datetime.strptime(el["t0"], "%Y-%m-%dT%H:%M:%S.%fZ").replace(tzinfo=timezone.utc)
+
+
+def event_solver(events, at=(), places=(), buf=4.0, workers=1):
+    """The event page's own solver (OCC_JS -> site/js/occultation.js) under node, scripts/event_solver.js. `events` are
+    {"el": elements, "rings": the world visibility region}. `at`: (event index, lat, lon, [minutes from t0]) ->
+    a (Moon altitude, Moon azimuth, Sun altitude) per minute. `places`: (key, lat, lon, [event indices to skip]) ->
+    [(key, event index, {contact: minutes})] wherever the page's solve() finds contacts in or near an event's region."""
+    import shutil
+    import subprocess
+    if not shutil.which("node"):
+        sys.exit("build_pages: node is needed (the event page's own solver works out the half-visible rows and the feeds)")
+    asset("js/occultation.js", OCC_JS)
+    places = list(places)
+    n = max(1, min(workers, len(places) or 1))
+    runs = [subprocess.Popen(["node", str(ROOT / "scripts" / "event_solver.js"), str(OUT / "js" / "occultation.js")],
+                             stdin=subprocess.PIPE, stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True) for _ in range(n)]
+    for i, run in enumerate(runs):          # each writes nothing until it has read all of its input
+        run.stdin.write(json.dumps({"events": events, "at": list(at) if i == 0 else [], "places": places[i::n], "buf": buf}))
+        run.stdin.close()
+    out = {"at": [], "solved": []}
+    for run in runs:
+        text, err = run.stdout.read(), run.stderr.read()
+        if run.wait():
+            sys.exit("build_pages: the event solver failed\n" + err)
+        res = json.loads(text)
+        out["at"] += res["at"]
+        out["solved"] += [tuple(r) for r in res["solved"]]
+    return out
+
+
+_SPLIT = {}
+
+
 def horizon_split(data, c):
     """Which half of a 'visible' occultation a city really sees. The generator calls a city visible when the Moon is
     up at ANY contact, so when the Moon rises or sets mid-event only one half is above the horizon (67 of 768 rows).
     -> (seen, at): seen is 'both', 'rises' (only the reappearance) or 'sets' (only the disappearance); at maps each
-    contact to (Moon altitude, Moon azimuth, Sun altitude) from the event's elements. Twin of the JS in solve()."""
+    contact to (Moon altitude, Moon azimuth, Sun altitude) from the event's elements, by the page's own geom() under
+    node — one run per event, for all its cities."""
     con = c.get("contacts") or {}
     if c.get("verdict") != "visible" or not con:
         return "both", {}
-    eng = str(ROOT / "engine")
-    if eng not in sys.path:
-        sys.path.insert(0, eng)
-    from occultation_event import _parse_t0, element_geometry
     el = data["elements"]
-    geom, t0 = element_geometry(el, c["lat"], c["lon"]), _parse_t0(el)
-    at = {}
-    for k, v in con.items():
-        g = geom((parse(v) - t0).total_seconds() / 60.0)
-        at[k] = (float(g["alt_m"]), float(g["az_m"]), float(g["alt_s"]))
+    t0 = event_t0(el)
+    job = lambda x: [0, x["lat"], x["lon"], [(parse(v) - t0).total_seconds() / 60.0 for v in x["contacts"].values()]]
+    key = lambda x: (x["name"], x["lat"], x["lon"], tuple(x["contacts"].items()))
+    if id(data) not in _SPLIT:
+        rows = [x for x in data["cities"] if x.get("verdict") == "visible" and x.get("contacts")]
+        res = event_solver([{"el": el, "rings": []}], at=[job(x) for x in rows])["at"]
+        _SPLIT[id(data)] = (data, {key(x): dict(zip(x["contacts"], (tuple(g) for g in r))) for x, r in zip(rows, res)})
+    at = _SPLIT[id(data)][1].get(key(c))
+    if at is None:
+        at = dict(zip(con, (tuple(g) for g in event_solver([{"el": el, "rings": []}], at=[job(c)])["at"][0])))
     dk, rk = ("D2" if "D2" in con else "D1"), ("R1" if "R1" in con else "R2")
     up_d, up_r = dk in at and at[dk][0] > 0, rk in at and at[rk][0] > 0
     return ("both" if up_d == up_r else "rises" if up_r else "sets"), at
@@ -808,9 +845,10 @@ def write_geo_files(slug, data, tz, tzl):
 # the Moon's-edge drawing and the graze profile. Everything it needs is in the page's limb-data JSON, so every event page
 # shares this one file (site/js/occultation.js).
 OCC_JS = r"""(function () {
-  var D = JSON.parse(document.getElementById('limb-data').textContent), E = D.elements;
-  var C = 299792.458, T0 = Date.parse(E.t0), HALF = E.half_hours * 60, R0 = E.R0, VE = E.v_earth_km_s;
-  var OMEGA = E.era_rate_deg_per_min * Math.PI / 180 / 60, RAD = Math.PI / 180;
+  // The build runs the solver under node (scripts/event_solver.js: the half-visible check and the calendar feeds), so
+  // everything down to "in the browser only" must work without a document.
+  var D = null, E = null, C = 299792.458, RAD = Math.PI / 180, T0, HALF, R0, VE, OMEGA;
+  function setup(el) { E = el; T0 = Date.parse(E.t0); HALF = E.half_hours * 60; R0 = E.R0; VE = E.v_earth_km_s; OMEGA = E.era_rate_deg_per_min * Math.PI / 180 / 60; }
   function poly(c, t) { var v = 0; for (var i = c.length - 1; i >= 0; i--) v = v * t + c[i]; return v; }
   function dpoly(c, t) { var v = 0; for (var i = c.length - 1; i >= 1; i--) v = v * t + i * c[i]; return v; }
   function norm(v) { return Math.hypot(v[0], v[1], v[2]); }
@@ -871,7 +909,7 @@ OCC_JS = r"""(function () {
     if (keys.length) { verdict = keys.some(function (k) { return geom(contacts[k]).altm > 0; }) ? 'visible' : 'moon_down'; }
     else verdict = best.altm > 0 ? 'miss' : 'moon_down';
     var ref = contacts.D2 !== undefined ? contacts.D2 : (contacts.D1 !== undefined ? contacts.D1 : best.m);
-    // twin of horizon_split(): when the Moon rises or sets mid-event only one half is above the horizon
+    // when the Moon rises or sets mid-event only one half is above the horizon (horizon_split() in the builder reads it the same way)
     var dk = contacts.D2 !== undefined ? 'D2' : 'D1', rk = contacts.R1 !== undefined ? 'R1' : 'R2', seen = 'both';
     if (verdict === 'visible') {
       var upD = contacts[dk] !== undefined && geom(contacts[dk]).altm > 0, upR = contacts[rk] !== undefined && geom(contacts[rk]).altm > 0;
@@ -881,6 +919,11 @@ OCC_JS = r"""(function () {
     return { geom: geom, contacts: contacts, closest: best, verdict: verdict, at: geom(ref), ref: ref, seen: seen, dk: dk, rk: rk,
              hidden: (contacts.D2 !== undefined && contacts.R1 !== undefined) ? contacts.R1 - contacts.D2 : null };
   }
+  window.OccultEvent = { setup: setup, observer: observer, solve: solve };
+  if (typeof document === 'undefined') return;
+
+  // ---------- in the browser only ----------
+  D = JSON.parse(document.getElementById('limb-data').textContent); setup(D.elements);
   function localTime(m, secs) { return new Date(T0 + m * 60000).toLocaleTimeString('en-GB', { timeZone: D.tz, hour: '2-digit', minute: '2-digit', second: secs ? '2-digit' : undefined }); }
   function compass(az) { return ['N','NNE','NE','ENE','E','ESE','SE','SSE','S','SSW','SW','WSW','W','WNW','NW','NNW'][Math.floor(((az + 11.25) % 360) / 22.5) % 16]; }
   function lookText(g) { if (g.altm <= 0) return 'Moon below the horizon'; var h = g.altm < 15 ? ' (low)' : g.altm > 60 ? ' (high)' : ''; return g.altm.toFixed(0) + '° up' + h + ' in the ' + compass(g.azm) + ' · ' + skyText(g.alts); }

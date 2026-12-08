@@ -81,7 +81,7 @@ Rules that are easy to break:
   Pages prerender New Delhi with an 80 mm telescope, and the page's OWN script does it: `build_all` runs
   `site/js/moonstars.js` under node (`scripts/prerender_moonstars.js` → `OccultMonth.compose`, ~3 s for all months), so
   the build needs node and there is no Python renderer to keep in step. Everything in `SOLVER_JS` above "in the browser
-  only" must run without a document. The feeds and the rest of the build still need the venv.
+  only" must run without a document. The whole site build (`scripts/build_pages.py`) runs on plain Python 3 and node: no numpy, no Skyfield, no DE431 (Pillow only redraws the link-preview images). The venv is for the engine (regenerating `data/`) and the tests — keep numpy out of `scripts/build_*.py`.
   **Planets ride in the same file** (`planets`, schema 4): one entry per close pass (`planet_passes`, about one a
   month, ~0.4 KB each) with a degree-5 polynomial of the planet's astrometric geocentric vector over ±200 min, its
   radius and magnitude. A planet goes through the solver in the place of a star's unit vector (`target()` in both
@@ -111,10 +111,13 @@ Rules that are easy to break:
   both call `compose`, and a test holds its rows to the engine's.
 - **Half-visible occultations.** The generator's `verdict: "visible"` means the Moon is up at ANY contact, so when
   it rises or sets mid-event only one half can be seen (67 of 768 visible rows in the 2026–29 seed, e.g. Mexico City
-  / Jupiter 2026-10-06 rises, Beijing / Mars 2026-10-05 sets). `horizon_split()` in build_pages (Moon altitude at
-  disappearance and reappearance from the elements) and its JS twin in `solve()` classify both / rises / sets; the
+  / Jupiter 2026-10-06 rises, Beijing / Mars 2026-10-05 sets). `horizon_split()` in build_pages asks the page's own
+  script for the Moon's altitude at disappearance and reappearance (`event_solver()` → `scripts/event_solver.js` runs
+  `site/js/occultation.js` under node: `window.OccultEvent`, everything above "in the browser only") and classifies
+  both / rises / sets as `solve()` does; the
   table, the "your location" panel, the chip and the calendar feed then show only the half above the horizon and say
-  so. `tests/test_pages.py` pins both cases.
+  so. `tests/test_pages.py` pins both cases and holds the node solver to the generator's `element_geometry()` /
+  `solve_from_elements()`.
 - **The shaded LOLA renderer is for the Moon-and-stars nights only** (`scripts/moon_render.py` → `site/js/moon.js`).
   The event pages' "At the Moon's edge" diagram was tried with it and reverted by choice: it stays a flat SVG
   crescent with a *hint* of the face — faint rim outlines of IAU-named craters ≥ 85 km
@@ -154,7 +157,7 @@ Rules that are easy to break:
   every city the event pages list, merged when two names are one place (< 5 km: the India list's name, else the
   more populous), plus `site/calendar.html` (city picker, nearest city, webcal / Google / copy link, a preview parsed
   from the feed). A feed holds the hand-picked occultations the city sees (the event file's real-limb row where the
-  city or an alias is listed, else `solve_from_elements` for cities in or near the world visibility region) and the
+  city or an alias is listed, else the event page's own `solve()` under node, `handpicked_rows` → `event_solver`, for cities in or near the world visibility region) and the
   star occultations visible in BINOCULARS for the next 12 months. The stars are solved by the page's own script under
   node (`star_events` → `scripts/feed_stars.js`, one process a core, ~6 s for every city), so a feed holds what the month
   page shows; `tests/test_feeds.py` holds them to `MonthModel.events` + `visible`. The Python that words the entries is unchanged,

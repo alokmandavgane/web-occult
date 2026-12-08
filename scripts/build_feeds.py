@@ -20,7 +20,7 @@ Jupiter's and Saturn's moon events are left out: several a night is not a calend
 Feeds are static, as fresh as the last deploy: events from PAST_DAYS ago onward. DTSTAMP comes from the data,
 not the clock, so a rebuild rewrites a feed only when its events change.
 
-    .venv/bin/python scripts/build_feeds.py      (also run by build_pages.py)
+    python3 scripts/build_feeds.py      (also run by build_pages.py)
 """
 
 import csv
@@ -34,8 +34,6 @@ import unicodedata
 import zoneinfo
 from concurrent.futures import ProcessPoolExecutor
 from datetime import datetime, timedelta, timezone
-
-import numpy as np
 
 from build_pages import FOOTER, OUT, ROOT, SITE, SITE_NAME, esc, head
 
@@ -201,9 +199,10 @@ def star_events(places, yms, workers=None):
 _W = {}
 
 
-def _init(now_s):
-    from occultation_event import _parse_t0
-    now = datetime.fromtimestamp(now_s, timezone.utc)
+def handpicked_records(now):
+    """The hand-picked occultations the feeds may list (not over PAST_DAYS ago), each with its elements, its own city
+    rows and its world visibility region."""
+    from build_pages import event_t0
     seed = json.loads((ROOT / "seed.json").read_text())
     events = []
     for e in seed["events"]:
@@ -215,8 +214,49 @@ def _init(now_s):
         events.append({"slug": e["slug"], "target": d["target"]["names"]["common"], "elements": d["elements"],
                        "generated": datetime.strptime(d["generated"], "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc),
                        "cities": {c["name"]: c for c in d["cities"]},
-                       "rings": [np.asarray(r, dtype=float) for r in d["maps"]["world"]["region"]],
-                       "t0": _parse_t0(d["elements"])})
+                       "rings": d["maps"]["world"]["region"],
+                       "t0": event_t0(d["elements"])})
+    return events
+
+
+def handpicked_rows(jobs, events, workers=None):
+    """What each place sees of each hand-picked occultation, before any wording: {slug: [(event index, the city name it
+    is listed under or None, contacts as UTC datetimes, the Moon's and Sun's (alt, az, sun alt) at each contact)]}.
+    Where the event's own list has the city (or an alias) the contacts are that row's, against the real limb; elsewhere
+    the event page's own solve() finds them, mean limb, for places in or near the event's visibility region — and its
+    geom() gives the altitudes, so a feed says what the page says. `jobs` are (name, lat, lon, slug, aliases)."""
+    from build_pages import event_solver
+    parse = lambda v: datetime.strptime(v, "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)
+    evs = [{"el": e["elements"], "rings": e["rings"]} for e in events]
+    where = {slug: (lat, lon) for _, lat, lon, slug, _ in jobs}
+    found, places = [], []                  # (slug, event, hit, contacts)
+    for name, lat, lon, slug, aliases in jobs:
+        listed = []
+        for i, e in enumerate(events):
+            hit = next((n for n in (name, *aliases) if n in e["cities"]), None)
+            if hit is None:
+                continue
+            listed.append(i)
+            row = e["cities"][hit]
+            if row["verdict"] == "visible" and row.get("contacts"):
+                found.append((slug, i, hit, {k: parse(v) for k, v in row["contacts"].items()}))
+        places.append([slug, lat, lon, listed])
+    for slug, i, minutes in event_solver(evs, places=places, workers=workers or os.cpu_count() or 1)["solved"]:
+        # to the whole second, as the event files store a contact
+        found.append((slug, i, None, {k: parse((events[i]["t0"] + timedelta(minutes=v)).strftime("%Y-%m-%dT%H:%M:%SZ")) for k, v in minutes.items()}))
+    at = event_solver(evs, at=[[i, *where[slug], [(t - events[i]["t0"]).total_seconds() / 60.0 for t in con.values()]]
+                               for slug, i, _, con in found])["at"]
+    out = {slug: [] for slug in where}
+    for (slug, i, hit, con), geo in zip(found, at):
+        out[slug].append((i, hit, con, dict(zip(con, (tuple(g) for g in geo)))))
+    for rows in out.values():
+        rows.sort(key=lambda r: r[0])
+    return out
+
+
+def _init(now_s):
+    now = datetime.fromtimestamp(now_s, timezone.utc)
+    events = handpicked_records(now)
     with open(ROOT / "catalog" / "moonband.csv", newline="") as f:          # labels are unique in the catalogue
         double = {r["label"]: r["double"] for r in csv.DictReader(f) if r["double"]}
     _W.update(now=now, events=events, double=double, asteroids=asteroid_records(now))
@@ -252,24 +292,10 @@ def merge_doubles(items, window=timedelta(hours=1)):
     return out
 
 
-def _near_region(rings, lat, lon, buf=4.0):
-    for a in rings:
-        dlon = (a[:, 1] - lon + 540) % 360 - 180
-        if np.any((np.abs(a[:, 0] - lat) < buf) & (np.abs(dlon) * max(0.2, math.cos(math.radians(lat))) < buf)):
-            return True
-        x, y = lon + dlon, a[:, 0]
-        xj, yj = np.roll(x, 1), np.roll(y, 1)
-        cross = ((y > lat) != (yj > lat)) & (lon < (xj - x) * (lat - y) / np.where(yj == y, 1e-12, yj - y) + x)
-        if np.count_nonzero(cross) % 2:
-            return True
-    return False
-
-
 def _city_events(args):
     from build_moonstars import compass, short_label, sky_text
-    from occultation_event import element_geometry, solve_from_elements
     from urllib.parse import quote
-    name, lat, lon, tzname, slug, aliases, star_rows, ast_rows = args
+    name, lat, lon, tzname, slug, aliases, star_rows, ast_rows, picked_rows = args
     tz = zoneinfo.ZoneInfo(tzname) if tzname else timezone.utc
     now = _W["now"]
     cutoff = now - timedelta(days=PAST_DAYS)
@@ -278,42 +304,27 @@ def _city_events(args):
     zabbr = lambda t: t.astimezone(tz).strftime("%Z") if tzname else "UTC"
     out = []
 
-    for e in _W["events"]:
-        hit = next((n for n in (name, *aliases) if n in e["cities"]), None)
-        if hit is not None:
-            row = e["cities"][hit]
-            if row["verdict"] != "visible" or not row.get("contacts"):
-                continue
-            con, exact = {k: parse(v) for k, v in row["contacts"].items()}, True
-            # the place in the fragment, not the query: these links are public, and every ?city= was crawled as a page
-            url = f"{SITE}/{e['slug']}#city={quote(hit)}"
-        else:
-            if not _near_region(e["rings"], lat, lon):
-                continue
-            r = solve_from_elements(e["elements"], lat, lon)
-            if not r["contacts"]:
-                continue
-            con, exact = {k: parse(v) for k, v in r["contacts"].items()}, False
-            url = f"{SITE}/{e['slug']}#lat={lat:.4f}&lon={lon:.4f}"
+    for i, hit, con, at in picked_rows:
+        e, exact = _W["events"][i], hit is not None
+        # the place in the fragment, not the query: these links are public, and every ?city= was crawled as a page
+        url = f"{SITE}/{e['slug']}#city={quote(hit)}" if exact else f"{SITE}/{e['slug']}#lat={lat:.4f}&lon={lon:.4f}"
         # the Moon at each contact: it can rise or set mid-event, leaving one half below the horizon (as on the page)
-        geom = element_geometry(e["elements"], lat, lon)
-        at = {k: geom((t - e["t0"]).total_seconds() / 60.0) for k, t in con.items()}
-        if not any(float(g["alt_m"]) > 0 for g in at.values()):
+        if not any(g[0] > 0 for g in at.values()):
             continue
         dk, rk = ("D2" if "D2" in con else "D1"), ("R1" if "R1" in con else "R2")
-        up_d, up_r = dk in at and float(at[dk]["alt_m"]) > 0, rk in at and float(at[rk]["alt_m"]) > 0
+        up_d, up_r = dk in at and at[dk][0] > 0, rk in at and at[rk][0] > 0
         seen = "both" if up_d == up_r else "rises" if up_r else "sets"
         keys = [k for k in ("D1", "D2", "R1", "R2") if k in con and (seen == "both" or (seen == "rises") == k.startswith("R"))]
         start, end = con[keys[0]], con[keys[-1]]
         if end < cutoff:
             continue
-        g = at[rk if seen == "rises" else dk]
+        alt_m, az_m, alt_s = at[rk if seen == "rises" else dk]
         parts = ([f"disappears at {hms(con[dk])}"] if seen != "rises" and dk in con else []) + \
                 ([f"reappears at {hms(con[rk])}"] if seen != "sets" and rk in con else [])
         half = {"both": "", "rises": "The Moon rises during the occultation: only the reappearance is above the horizon.\n",
                 "sets": "The Moon sets during the occultation: only the disappearance is above the horizon.\n"}[seen]
         desc = (f"{e['target']} {' and '.join(parts)} {zabbr(start)}, seen from {name}.\n" + half
-                + f"The Moon is {float(g['alt_m']):.0f}° up in the {compass(float(g['az_m']))} · {sky_text(float(g['alt_s']))}.\n"
+                + f"The Moon is {alt_m:.0f}° up in the {compass(az_m)} · {sky_text(alt_s)}.\n"
                 + ("Times against the real lunar limb.\n" if exact else "Times for the Moon's mean limb, ±2 s.\n")
                 + f"Map, timings and the view at the Moon's edge: {url}")
         out.append({"uid": f"occ-{e['slug']}-{slug}@{HOST}", "stamp": e["generated"], "start": start,
@@ -567,7 +578,8 @@ def build_all(seed, cities, workers=None):
     FEED_DIR.mkdir(parents=True, exist_ok=True)
     stars = star_events([(slugs[n], p["lat"], p["lon"]) for n, p in places.items()], star_months(now), workers)
     shadows = asteroid_rows([(slugs[n], p["lat"], p["lon"]) for n, p in places.items()], asteroid_records(now))
-    jobs = [(n, p["lat"], p["lon"], p["tz"], slugs[n], p["aliases"], stars[slugs[n]], shadows[slugs[n]]) for n, p in places.items()]
+    picked = handpicked_rows([(n, p["lat"], p["lon"], slugs[n], p["aliases"]) for n, p in places.items()], handpicked_records(now), workers)
+    jobs = [(n, p["lat"], p["lon"], p["tz"], slugs[n], p["aliases"], stars[slugs[n]], shadows[slugs[n]], picked[slugs[n]]) for n, p in places.items()]
     rows, written, total = [], 0, 0
     with ProcessPoolExecutor(max_workers=workers or os.cpu_count(), initializer=_init, initargs=(now.timestamp(),)) as ex:
         for name, slug, events in ex.map(_city_events, jobs, chunksize=4):

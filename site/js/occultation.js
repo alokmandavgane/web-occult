@@ -1,7 +1,8 @@
 (function () {
-  var D = JSON.parse(document.getElementById('limb-data').textContent), E = D.elements;
-  var C = 299792.458, T0 = Date.parse(E.t0), HALF = E.half_hours * 60, R0 = E.R0, VE = E.v_earth_km_s;
-  var OMEGA = E.era_rate_deg_per_min * Math.PI / 180 / 60, RAD = Math.PI / 180;
+  // The build runs the solver under node (scripts/event_solver.js: the half-visible check and the calendar feeds), so
+  // everything down to "in the browser only" must work without a document.
+  var D = null, E = null, C = 299792.458, RAD = Math.PI / 180, T0, HALF, R0, VE, OMEGA;
+  function setup(el) { E = el; T0 = Date.parse(E.t0); HALF = E.half_hours * 60; R0 = E.R0; VE = E.v_earth_km_s; OMEGA = E.era_rate_deg_per_min * Math.PI / 180 / 60; }
   function poly(c, t) { var v = 0; for (var i = c.length - 1; i >= 0; i--) v = v * t + c[i]; return v; }
   function dpoly(c, t) { var v = 0; for (var i = c.length - 1; i >= 1; i--) v = v * t + i * c[i]; return v; }
   function norm(v) { return Math.hypot(v[0], v[1], v[2]); }
@@ -62,7 +63,7 @@
     if (keys.length) { verdict = keys.some(function (k) { return geom(contacts[k]).altm > 0; }) ? 'visible' : 'moon_down'; }
     else verdict = best.altm > 0 ? 'miss' : 'moon_down';
     var ref = contacts.D2 !== undefined ? contacts.D2 : (contacts.D1 !== undefined ? contacts.D1 : best.m);
-    // twin of horizon_split(): when the Moon rises or sets mid-event only one half is above the horizon
+    // when the Moon rises or sets mid-event only one half is above the horizon (horizon_split() in the builder reads it the same way)
     var dk = contacts.D2 !== undefined ? 'D2' : 'D1', rk = contacts.R1 !== undefined ? 'R1' : 'R2', seen = 'both';
     if (verdict === 'visible') {
       var upD = contacts[dk] !== undefined && geom(contacts[dk]).altm > 0, upR = contacts[rk] !== undefined && geom(contacts[rk]).altm > 0;
@@ -72,6 +73,11 @@
     return { geom: geom, contacts: contacts, closest: best, verdict: verdict, at: geom(ref), ref: ref, seen: seen, dk: dk, rk: rk,
              hidden: (contacts.D2 !== undefined && contacts.R1 !== undefined) ? contacts.R1 - contacts.D2 : null };
   }
+  window.OccultEvent = { setup: setup, observer: observer, solve: solve };
+  if (typeof document === 'undefined') return;
+
+  // ---------- in the browser only ----------
+  D = JSON.parse(document.getElementById('limb-data').textContent); setup(D.elements);
   function localTime(m, secs) { return new Date(T0 + m * 60000).toLocaleTimeString('en-GB', { timeZone: D.tz, hour: '2-digit', minute: '2-digit', second: secs ? '2-digit' : undefined }); }
   function compass(az) { return ['N','NNE','NE','ENE','E','ESE','SE','SSE','S','SSW','SW','WSW','W','WNW','NW','NNW'][Math.floor(((az + 11.25) % 360) / 22.5) % 16]; }
   function lookText(g) { if (g.altm <= 0) return 'Moon below the horizon'; var h = g.altm < 15 ? ' (low)' : g.altm > 60 ? ' (high)' : ''; return g.altm.toFixed(0) + '° up' + h + ' in the ' + compass(g.azm) + ' · ' + skyText(g.alts); }

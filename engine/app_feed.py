@@ -32,7 +32,7 @@ import sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 from ephem_paths import DE431, REPO, require_de431  # noqa: E402
-from star_occultations import INSTRUMENTS, build_month, load_catalog, validate  # noqa: E402
+from instruments import INSTRUMENTS  # noqa: E402  (the engine itself is imported where it is used: `stale` is read by the site build)
 
 OUT_DIR = os.path.join(REPO, "data", "app", "v1")
 LAYER = "b"                                   # binoculars; fainter layers would be s (80 mm) and t (200 mm)
@@ -74,6 +74,7 @@ def slim(d):
 
 def build(start, n):
     from skyfield.api import load, load_file
+    from star_occultations import build_month, load_catalog
     require_de431()
     ts, eph, rows = load.timescale(), load_file(DE431), load_catalog()
     os.makedirs(OUT_DIR, exist_ok=True)
@@ -105,6 +106,7 @@ def build(start, n):
 def check(ym, samples):
     """The slimmed month's solver against direct Skyfield topocentric searches at random places."""
     from skyfield.api import load, load_file
+    from star_occultations import build_month, load_catalog, validate
     require_de431()
     ts, eph, rows = load.timescale(), load_file(DE431), load_catalog()
     d, ids = build_month(ym, rows, ts, eph, log=lambda s: None)

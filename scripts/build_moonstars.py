@@ -7,7 +7,7 @@
 
 The JS in SOLVER_JS (site/js/moonstars.js, shared by every month) is the browser twin of `MonthModel` / `visible` in
 engine/star_occultations.py — change them TOGETHER. The page prerenders New Delhi with the Python model (crawlers and first paint);
-the browser recomputes for the chosen place and instrument. Needs the repo's venv (numpy).
+the browser recomputes for the chosen place and instrument. Plain Python and node; the engine (venv) only makes the data.
 """
 
 import json
@@ -418,7 +418,7 @@ __FOOTER__
 
 def page_meta():
     """What every month page carries in #ms-meta besides its own data address and t0 — and what the prerender is given."""
-    from star_occultations import INSTRUMENTS
+    from instruments import INSTRUMENTS
     return {"defaultPlace": list(DEFAULT_PLACE), "defaultInstrument": DEFAULT_INSTRUMENT,
             "instruments": {k: list(v) for k, v in INSTRUMENTS.items()}}
 
@@ -445,7 +445,7 @@ def prerender(paths):
 
 
 def month_page(ym, d, cities, nav, pre):
-    from star_occultations import INSTRUMENTS
+    from instruments import INSTRUMENTS
     y, mo = (int(x) for x in ym.split("-"))
     label = f"{MONTHS[mo - 1]} {y}"
     slug = f"moon-stars-{ym}"
