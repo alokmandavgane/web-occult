@@ -503,8 +503,19 @@ def month_page(ym, d, cities, nav):
 from moon_render import MOON_JS  # noqa: E402  (shared with the event pages)
 
 
+def copy_app_feed():
+    """data/app/ -> site/data/app/: the Nightkit app's month files (engine/app_feed.py), published as they are."""
+    import shutil
+    src = ROOT / "data" / "app"
+    if src.exists():
+        shutil.rmtree(OUT / "data" / "app", ignore_errors=True)
+        shutil.copytree(src, OUT / "data" / "app")
+
+
 def build_all(cities, only=None):
     (OUT / "js").mkdir(exist_ok=True)
+    if not only:
+        copy_app_feed()
     (OUT / "js" / "moon.js").write_text(MOON_JS)
     files = sorted((ROOT / "data").glob("moon-stars-*.json"))
     yms = [f.stem[len("moon-stars-"):] for f in files]

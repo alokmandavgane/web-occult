@@ -87,6 +87,15 @@ Rules that are easy to break:
   they are stored to the second), Skyfield directly (< 0.5 s, measured 0.07), and run `site/js/moonstars.js` under
   node against `MonthModel.events`. The month page lists planets; the calendar feeds do not read `planets` (the
   hand-picked events already cover them: reading both would list an event twice).
+- **The Nightkit app's month files** (`engine/app_feed.py build` → `data/app/v1/`, copied to `site/data/app/v1/` by
+  `copy_app_feed` in build_moonstars): ten years from `START`, one file a calendar year (`b-<year>.json`) plus
+  `manifest.json` (sizes and hashes; no timestamp, so a rebuild with nothing new is byte-identical). A month in them
+  is the portal's own month dict with two cuts: stars to V 6.5 (the binocular dark-limb limit, which `visible()` never
+  exceeds) and no `lib`. The app bundles them and runs its own port of `MonthModel` / `visible`, so its answers are the
+  page's. They are the same for every user: never add a place to the request. `tests/test_app_feed.py` holds every
+  month the portal also publishes to the portal's numbers. Months past 2028 exist only here; `app_feed.py check
+  <ym>` runs one against Skyfield (2031-06: 0.21 s, 2036-11: 0.32 s). Earth's rotation that far ahead is a forecast
+  of ΔT: rebuild every few years. `v1` is a public address the shipped app reads: a format change is a `v2` beside it.
   Layout: a month calendar (a phase Moon and the count of visible events per night) above one card per
   *observing night* (noon to noon, so 01:30 stays with the evening before), each with a drawn Moon whose numbered
   marks sit at the contacts' position angles. The Moons come from `site/js/moon.js` (`MoonRender`, ~4.6 KB), which

@@ -13,6 +13,7 @@ engine/            the computation (Python, Skyfield):
   satellite_events.py    Jupiter / Saturn moon phenomena -> data/<planet>-moons-<year>.json
   lunar_limb.py          the Moon's real limb from the LRO LOLA DEM
   star_occultations.py   catalogue merge + one month of star occultations -> data/moon-stars-<YYYY-MM>.json
+  app_feed.py            ten years of those months, cut to binocular depth, for the Nightkit app -> data/app/v1/
   moon_texture.py        LOLA relief image for the Moon renderer -> site/img/moon-relief-360.png (40 KB)
   moon_craters.py        IAU crater rims (USGS gazetteer) for the event diagram -> catalog/moon-craters.json
   grs_transits.py        Great Red Spot central-meridian transits (catalog/grs.json longitude) -> data/jupiter-grs.json
