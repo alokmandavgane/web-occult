@@ -2,6 +2,7 @@
 Data files only — no DE431 needed."""
 import json
 import os
+import shutil
 import sys
 from datetime import datetime, timedelta, timezone
 
@@ -37,7 +38,10 @@ def _asteroid_feed(lat, lon):
                      "drop": ev["drop"], "dur": ev["dur_max_s"]})
     bf._W.update(asteroids=recs)
     cutoff = datetime(2000, 1, 1, tzinfo=timezone.utc)
-    return d, recs, bf.asteroid_events("Test", "test", lat, lon, UTC, lambda t: "UTC", cutoff), local
+    if not shutil.which("node"):
+        pytest.skip("node not installed")
+    rows = bf.asteroid_rows([("test", lat, lon)], recs)["test"]          # the page's own solver, as the build runs it
+    return d, recs, bf.asteroid_events("Test", "test", rows, UTC, lambda t: "UTC", cutoff), local
 
 
 def test_asteroid_feed_entries_are_the_paths_that_reach_the_place():
@@ -169,7 +173,7 @@ def test_feed_lists_each_double_once():
     lat, lon, tz = build_feeds.collect_cities(seed)[FEED_CITY]
     now = datetime(2026, 9, 14, tzinfo=timezone.utc)
     stars = build_feeds.star_events([("x", lat, lon)], build_feeds.star_months(now))["x"]
-    _, _, evs = build_feeds._city_events((FEED_CITY, lat, lon, tz, "x", [], stars))
+    _, _, evs = build_feeds._city_events((FEED_CITY, lat, lon, tz, "x", [], stars, []))
     uids = [e["uid"] for e in evs]
     assert len(uids) == len(set(uids))
     assert sum(" and its companion" in e["summary"] for e in evs) >= 1, "pick a city whose feed has a double"
@@ -180,7 +184,7 @@ def test_feed_keeps_only_the_half_above_the_horizon():
     build_feeds._init(datetime(2026, 9, 14, tzinfo=timezone.utc).timestamp())
     seed = json.load(open(os.path.join(HERE, "..", "seed.json")))
     lat, lon, tz = build_feeds.collect_cities(seed)["Mexico City, MX"]
-    _, _, evs = build_feeds._city_events(("Mexico City, MX", lat, lon, tz, "mexico-city-mx", [], []))
+    _, _, evs = build_feeds._city_events(("Mexico City, MX", lat, lon, tz, "mexico-city-mx", [], [], []))
     e = next(x for x in evs if x["uid"].startswith("occ-jupiter-2026-10-06-"))
     assert e["summary"] == "The Moon occults Jupiter (reappearance only)"
     assert e["start"] == datetime(2026, 10, 6, 8, 54, 35, tzinfo=timezone.utc)

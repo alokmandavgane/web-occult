@@ -63,35 +63,39 @@ def star_label(st):
     return "Gaia DR3 …" + st["gaia"][-7:]
 
 
-def erf(x):
-    """Abramowitz & Stegun 7.1.26, good to 1.5e-7 — and the same arithmetic as the page's erf(), so the two round alike."""
-    sg = -1.0 if x < 0 else 1.0
-    x = abs(x)
-    t = 1.0 / (1.0 + 0.3275911 * x)
-    y = 1.0 - ((((1.061405429 * t - 1.453152027) * t + 1.421413741) * t - 0.284496736) * t + 0.254829592) * t * math.exp(-x * x)
-    return sg * y
-
-
-def chance(ev, s):
-    """The probability that the shadow covers this place, the way occultation software reads a prediction: the true path is
-    the predicted one shifted sideways by a normal error of its 1σ, so a place d km from the centre line is inside with
-    probability Φ((R − d)/σ) − Φ((−R − d)/σ). Without a σ the path is taken as exact. Twin of JS chance()."""
-    R, sig, d = ev["el"]["R"], ev["sigma_km"] or 0.0, abs(s["d"])
-    if not sig > 0:
-        return 1.0 if d <= R else 0.0
-    return (erf((R - d) / (sig * math.sqrt(2))) - erf((-R - d) / (sig * math.sqrt(2)))) / 2
-
-
-def pct(p):
-    """A probability as the page shows it: whole percent, never a flat 0 or 100. Twin of JS pct()."""
-    r = r0(p * 100)
-    return ">99%" if r >= 100 else "<1%" if r <= 0 else f"{r}%"
+def simplify(points, tol):
+    """Douglas-Peucker on (lat, lon) degrees: keep the ends, then the point farthest from the line between them if it is
+    more than `tol` away, and so on either side of it. The engine's simplify() in plain Python (a test holds the two
+    together), so drawing the thumbnails needs no numpy. A closed ring starts and ends at one place, so its first
+    baseline has no direction: distance is measured from that point instead."""
+    pts = [(float(p[0]), float(p[1])) for p in points]
+    if len(pts) < 3:
+        return [list(p) for p in pts]
+    keep = [False] * len(pts)
+    keep[0] = keep[-1] = True
+    stack = [(0, len(pts) - 1)]
+    while stack:
+        i, j = stack.pop()
+        if j <= i + 1:
+            continue
+        (ax, ay), (bx, by) = pts[i], pts[j]
+        dx, dy = bx - ax, by - ay
+        L = math.hypot(dx, dy)
+        best, k = -1.0, i + 1
+        for n in range(i + 1, j):
+            px, py = pts[n]
+            d = math.hypot(px - ax, py - ay) if L < 1e-12 else abs(dx * (py - ay) - dy * (px - ax)) / L
+            if d > best:
+                best, k = d, n
+        if best > tol:
+            keep[k] = True
+            stack += [(i, k), (k, j)]
+    return [[round(p[0], 3), round(p[1], 3)] for p, kp in zip(pts, keep) if kp]
 
 
 def path_d(proj, runs, close=False, tol=0.14):
     """SVG path data for [lat, lon] runs, simplified to `tol` degrees and in whole map units (a card map is 132 px for 400
     units, so a unit is a third of a pixel and 0.08° is a third of a pixel too) — the data files keep full precision."""
-    from asteroid_occultations import simplify
     parts = []
     for run in runs:
         xy = []
@@ -112,7 +116,6 @@ def world_url():
     """A coarse world outline (rings of [lat, lon]) for the world inset: one small file, written once and fetched by the
     event page — too big to sit in every page's HTML."""
     if not _WORLD:
-        from asteroid_occultations import simplify
         g = json.loads((ROOT / "geo" / "world.json").read_text())
         rings = []
         for r in g["land"]:
@@ -1480,9 +1483,17 @@ __JS__
 """
 
 
-def lib_url():
+def lib_file():
+    """site/js/asteroid.js, written from LIB_JS: what the pages load, and what the build runs under node."""
+    js = OUT / "js" / "asteroid.js"
     (OUT / "js").mkdir(parents=True, exist_ok=True)
-    (OUT / "js" / "asteroid.js").write_text(LIB_JS)
+    if not js.exists() or js.read_text() != LIB_JS:
+        js.write_text(LIB_JS)
+    return js
+
+
+def lib_url():
+    lib_file()
     return _hash(LIB_JS)
 
 

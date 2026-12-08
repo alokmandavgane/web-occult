@@ -10,7 +10,8 @@ A feed holds what is worth an entry in someone's calendar, seen from that city:
     STAR_MONTHS months: exactly the rows the Moon & stars page lists for that city with binoculars, because the
     page's own script works them out (site/js/moonstars.js under node, scripts/feed_stars.js; tests/test_feeds.py
     holds them to the engine's `MonthModel.events` + `visible`).
-  - the asteroid shadows that pass over the city: `asteroid_occultations.local` from each event's elements, kept when
+  - the asteroid shadows that pass over the city: the page's own solve() on each event's elements (site/js/asteroid.js
+    under node, scripts/feed_asteroids.js), kept when
     the place is inside the path or within its 1-sigma margin, with the star at least AST_ALT_MIN up and the sky dark.
     About thirty a year for a place in India, half of them inside the path — the entry says which, and links the
     finder chart and the path as KML.
@@ -218,18 +219,7 @@ def _init(now_s):
                        "t0": _parse_t0(d["elements"])})
     with open(ROOT / "catalog" / "moonband.csv", newline="") as f:          # labels are unique in the catalogue
         double = {r["label"]: r["double"] for r in csv.DictReader(f) if r["double"]}
-    asteroids = []
-    for path in sorted((ROOT / "data").glob("asteroids-*.json")):
-        d = json.loads(path.read_text())
-        gen = datetime.strptime(d["generated"], "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)
-        for ev in d["events"]:
-            t0 = datetime.strptime(ev["el"]["t0"], "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)
-            if t0 < now - timedelta(days=PAST_DAYS):
-                continue
-            asteroids.append({"ym": d["month"], "bbox": d["bbox"], "gen": gen, "t0": t0, "id": ev["id"], "el": ev["el"],
-                              "sigma_km": ev["sigma_km"], "sigma_s": ev["sigma_s"], "ast": ev["asteroid"],
-                              "star": ev["star"], "drop": ev["drop"], "dur": ev["dur_max_s"]})
-    _W.update(now=now, events=events, double=double, asteroids=asteroids)
+    _W.update(now=now, events=events, double=double, asteroids=asteroid_records(now))
 
 
 def merge_doubles(items, window=timedelta(hours=1)):
@@ -279,7 +269,7 @@ def _city_events(args):
     from build_moonstars import compass, short_label, sky_text
     from occultation_event import element_geometry, solve_from_elements
     from urllib.parse import quote
-    name, lat, lon, tzname, slug, aliases, star_rows = args
+    name, lat, lon, tzname, slug, aliases, star_rows, ast_rows = args
     tz = zoneinfo.ZoneInfo(tzname) if tzname else timezone.utc
     now = _W["now"]
     cutoff = now - timedelta(days=PAST_DAYS)
@@ -356,9 +346,44 @@ def _city_events(args):
         items.append({"key": _W["double"].get(ev["label"], ev["label"]), "vmag": ev["vmag"], "short": label, "rec": rec,
                       "line": f"Its companion {label} (magnitude {ev['vmag']:.1f}) {what}."})
     out += merge_doubles(items)
-    out += asteroid_events(name, slug, lat, lon, hms, zabbr, cutoff)
+    out += asteroid_events(name, slug, ast_rows, hms, zabbr, cutoff)
     out.sort(key=lambda x: (x["start"], x["uid"]))
     return name, slug, out
+
+
+def asteroid_records(now):
+    """Every asteroid event the feeds may list, from the month files: those not yet PAST_DAYS old. The order is the
+    one asteroid_rows() numbers them in."""
+    out = []
+    for path in sorted((ROOT / "data").glob("asteroids-*.json")):
+        d = json.loads(path.read_text())
+        gen = datetime.strptime(d["generated"], "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)
+        for ev in d["events"]:
+            t0 = datetime.strptime(ev["el"]["t0"], "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)
+            if t0 < now - timedelta(days=PAST_DAYS):
+                continue
+            out.append({"ym": d["month"], "bbox": d["bbox"], "gen": gen, "t0": t0, "id": ev["id"], "el": ev["el"],
+                        "sigma_km": ev["sigma_km"], "sigma_s": ev["sigma_s"], "ast": ev["asteroid"],
+                        "star": ev["star"], "drop": ev["drop"], "dur": ev["dur_max_s"]})
+    return out
+
+
+def asteroid_rows(places, records):
+    """The asteroid shadows worth each place's calendar, solved by the page's own script under node
+    (scripts/feed_asteroids.js runs site/js/asteroid.js): inside the path or within its 1-sigma margin, the star at
+    least AST_ALT_MIN up and the Sun no higher than AST_SUN_MAX. `places` are (slug, lat, lon). Returns
+    {slug: [(index into records, the page's solve(), km to the centre line, its bearing, the chance as the page words it)]}."""
+    import shutil
+    import subprocess
+    from build_asteroids import lib_file
+    if not shutil.which("node"):
+        sys.exit("build_feeds: node is needed (the page's own solver works out the feeds' asteroid shadows)")
+    job = {"places": [list(p) for p in places], "pad": AST_PAD_DEG, "alt_min": AST_ALT_MIN, "sun_max": AST_SUN_MAX,
+           "events": [{"el": a["el"], "sigma_km": a["sigma_km"], "bbox": a["bbox"]} for a in records]}
+    run = subprocess.run(["node", str(ROOT / "scripts" / "feed_asteroids.js"), str(lib_file())], input=json.dumps(job), capture_output=True, text=True)
+    if run.returncode:
+        sys.exit("build_feeds: the asteroid solver failed\n" + run.stderr)
+    return {slug: [tuple(r) for r in rows] for slug, rows in json.loads(run.stdout).items()}
 
 
 def asteroid_alarm(edge_km):
@@ -371,30 +396,21 @@ def asteroid_alarm(edge_km):
     return int(min(AST_ALARM_MAX, 15 * math.ceil(want / 15)))
 
 
-def asteroid_events(name, slug, lat, lon, hms, zabbr, cutoff):
+def asteroid_events(name, slug, rows, hms, zabbr, cutoff):
     """The asteroid shadows that reach this place: inside the path, or within the 1-sigma margin where a chord from
-    the edge is the most valuable observation of all."""
-    from asteroid_occultations import local, to_centre
-    from build_asteroids import chance, pct
+    the edge is the most valuable observation of all. `rows` are this place's from asteroid_rows()."""
     from build_moonstars import compass, sky_text
     out = []
-    for a in _W["asteroids"]:
-        lon0, lat0, lon1, lat1 = a["bbox"]
-        if not (lon0 - AST_PAD_DEG <= lon <= lon1 + AST_PAD_DEG and lat0 - AST_PAD_DEG <= lat <= lat1 + AST_PAD_DEG):
-            continue
+    for i, s, ground, brg, p in rows:        # p: the same number the event page shows
+        a = _W["asteroids"][i]
         R, sig = a["el"]["R"], a["sigma_km"] or 0.0
-        s = local(a["el"], lat, lon)
-        if abs(s["d"]) > R + sig or s["star_alt"] < AST_ALT_MIN or s["sun_alt"] > AST_SUN_MAX:
-            continue
         t = a["t0"] + timedelta(seconds=s["tau"])
         if t < cutoff:
             continue
-        ground, brg = to_centre(a["el"], lat, lon)
         inside = abs(s["d"]) <= R
         who = f"({a['ast']['number']}) {a['ast']['name']}"
         url = f"{SITE}/asteroid?e={a['id']}"        # the page with the map, the pin and the download, not the month list
         edge = 0.0 if inside else ground * (abs(s["d"]) - R) / abs(s["d"])
-        p = pct(chance({"el": a["el"], "sigma_km": a["sigma_km"]}, s))      # the same number the event page shows
         where = (f"You're inside the path, {ground:.0f} km from the centre line. The star vanishes for up to {s['dur']:.1f} s."
                  if inside else
                  f"The edge is {edge:.0f} km to the {compass(brg)}. A miss is likely, but an edge timing is very valuable.")
@@ -550,7 +566,8 @@ def build_all(seed, cities, workers=None):
     slugs = city_slugs(places)
     FEED_DIR.mkdir(parents=True, exist_ok=True)
     stars = star_events([(slugs[n], p["lat"], p["lon"]) for n, p in places.items()], star_months(now), workers)
-    jobs = [(n, p["lat"], p["lon"], p["tz"], slugs[n], p["aliases"], stars[slugs[n]]) for n, p in places.items()]
+    shadows = asteroid_rows([(slugs[n], p["lat"], p["lon"]) for n, p in places.items()], asteroid_records(now))
+    jobs = [(n, p["lat"], p["lon"], p["tz"], slugs[n], p["aliases"], stars[slugs[n]], shadows[slugs[n]]) for n, p in places.items()]
     rows, written, total = [], 0, 0
     with ProcessPoolExecutor(max_workers=workers or os.cpu_count(), initializer=_init, initargs=(now.timestamp(),)) as ex:
         for name, slug, events in ex.map(_city_events, jobs, chunksize=4):

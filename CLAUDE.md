@@ -159,7 +159,8 @@ Rules that are easy to break:
   node (`star_events` → `scripts/feed_stars.js`, one process a core, ~6 s for every city), so a feed holds what the month
   page shows; `tests/test_feeds.py` holds them to `MonthModel.events` + `visible`. The Python that words the entries is unchanged,
   and the switch left all 516 feeds byte-identical. Asteroid shadows are in as well (`asteroid_events`, linking to `/asteroid?e=<id>` — the map, the pin and the
-  download, not the month list): `asteroid_occultations.local` per event
+  download, not the month list): the page's own `solve()` per event
+  (`asteroid_rows` → `scripts/feed_asteroids.js` runs `site/js/asteroid.js` under node, with the page's `chance()` / `pct()`)
   from the month files, kept when the place is inside the path or within its 1σ margin with the star ≥ `AST_ALT_MIN` up and the
   Sun ≤ `AST_SUN_MAX` — about 30 a year for an Indian city, half inside the path, and the summary says which;
   the VALARM lead is per event, not the shared `ALARM_MIN`: inside the path you are already standing in the right place, so 30
@@ -265,7 +266,8 @@ Rules that are easy to break:
   |JPL − MPC| / √2 for that event (MPC's orbit from its API, cached in `catalog/asteroid-mpc.json`) and 10 mas
   (`ORBIT_FLOOR_MAS`: JPL's and MPC's paths differ by RMS 14 mas over the 44 Occult-checked events; JPL's formal σ is ~10×
   smaller — never show it alone). ~65–90 events a month; IOTA-India's Sep–Oct lists: 38 of 46 listed, the rest narrower
-  than their 1σ or off India. Pages stay under ~50 KB gz by simplifying paths at draw time (`path_d`) and drawing the
+  than their 1σ or off India. Pages stay under ~50 KB gz by simplifying paths at draw time (`path_d`, with the builder's own plain-Python
+  `simplify`, held to the engine's by a test, so the asteroid builder imports no numpy) and drawing the
   thumbnail land from one shared file (`land_svg` → `img/map-<audience>-thumb.svg`); the data keeps full precision. `groundAt(el, tau, off)` in the shared JS is the twin of the
   engine's `ground()` — light time to the ground point and the normal taken across the motion RELATIVE to the turning
   Earth, three passes — and `toOffset(el, lat, lon, target)` Newton-walks to the line `target` km from the axis. The tests
@@ -279,8 +281,9 @@ Rules that are easy to break:
   which returns each card's place-dependent words and the nights with a slot per card) for New Delhi's first view, and
   `_you_expected()` in the test file states what `you()` must say, with floor(x + 0.5) rounding; `you()` ends with the whole km to drive to the path (0 inside it, -1 with the star down), which the twin test
   compares like the rest, so keep it an integer. The verdict has five classes: `below`, `in`, `near` (edge within 1σ, "worth watching"), `chance` (within 2σ,
-  "a long shot") and `out`, and carries a **probability** (`chance()` / `pct()`, twins, JS and Python, the same
-  Abramowitz–Stegun `erf()` on both sides so they round alike): Φ((R − |d|)/σ) − Φ((−R − |d|)/σ), the path shifted sideways by a
+  "a long shot") and `out`, and carries a **probability** (`chance()` / `pct()` in the page JS, the only copy the build
+  uses — the feeds call it under node; the test file states them again, with the same Abramowitz–Stegun `erf()` so the
+  two round alike): Φ((R − |d|)/σ) − Φ((−R − |d|)/σ), the path shifted sideways by a
   normal 1σ error, shown as whole percent and never 0 or 100 (`<1%`, `>99%`). It is on the cards, the event page, the pin,
   the stations and the feed entries. No published source gives Occult4's or OccultWatcher's own formula; this is the standard
   reading of a 1σ path, and their numbers for a place differ from ours because their orbits and σ do. Selection (feeds, "Only

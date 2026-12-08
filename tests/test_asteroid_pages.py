@@ -24,6 +24,32 @@ sys.path.insert(0, os.path.join(REPO, "engine"))
 import build_asteroids as ba  # noqa: E402
 from asteroid_occultations import local, to_centre  # noqa: E402
 
+# The page's chance() and pct(), stated here: nothing in the build computes them in Python any more.
+def _erf(x):
+    """Abramowitz & Stegun 7.1.26, good to 1.5e-7 — and the same arithmetic as the page's erf(), so the two round alike."""
+    sg = -1.0 if x < 0 else 1.0
+    x = abs(x)
+    t = 1.0 / (1.0 + 0.3275911 * x)
+    y = 1.0 - ((((1.061405429 * t - 1.453152027) * t + 1.421413741) * t - 0.284496736) * t + 0.254829592) * t * math.exp(-x * x)
+    return sg * y
+
+
+def _chance(ev, s):
+    """The probability that the shadow covers this place, the way occultation software reads a prediction: the true path is
+    the predicted one shifted sideways by a normal error of its 1σ, so a place d km from the centre line is inside with
+    probability Φ((R − d)/σ) − Φ((−R − d)/σ). Without a σ the path is taken as exact."""
+    R, sig, d = ev["el"]["R"], ev["sigma_km"] or 0.0, abs(s["d"])
+    if not sig > 0:
+        return 1.0 if d <= R else 0.0
+    return (_erf((R - d) / (sig * math.sqrt(2))) - _erf((-R - d) / (sig * math.sqrt(2)))) / 2
+
+
+def _pct(p):
+    """A probability as the page shows it: whole percent, never a flat 0 or 100."""
+    r = ba.r0(p * 100)
+    return ">99%" if r >= 100 else "<1%" if r <= 0 else f"{r}%"
+
+
 COMPASS = ["N", "NNE", "NE", "ENE", "E", "ESE", "SE", "SSE", "S", "SSW", "SW", "WSW", "W", "WNW", "NW", "NNW"]
 
 
@@ -41,7 +67,7 @@ def _you_expected(ev, s, tc):
     if s["star_alt"] < 0:
         return "below", "The star is below your horizon then", f"Star {r0(-s['star_alt'])}° below the horizon", "", -1
     edge = ground * (d - R) / d if d > 0 else 0.0
-    p = ba.pct(ba.chance(ev, s))
+    p = _pct(_chance(ev, s))
     if d <= R:
         return "in", (f"You're inside the path, {r0(ground)} km from the centre line. "
                       f"The star vanishes for up to {r1(s['dur'])} s"), look, p, 0
@@ -297,24 +323,45 @@ def test_path_colours_follow_occult4():
     assert used == {"Centre line": "centre", "North edge": "edge", "South edge": "edge", "North 1 sigma": "sigma", "South 1 sigma": "sigma"}
 
 
+@pytest.mark.skipif(not shutil.which("node"), reason="node not installed")
 def test_chance_reads_a_1_sigma_path():
     """The chance a place sees the occultation: the predicted path shifted sideways by a normal error of its 1σ. The page's
-    erf() is an approximation shared with Python so the two halves round alike; it must still be the error function, and
-    the chance must behave the way an observer reads a prediction."""
+    erf() is an approximation, stated again in `_erf` so the test rounds as the page does; it must still be the error
+    function, and the page's chance() must behave the way an observer reads a prediction."""
     def ev(R, sig):
         return {"el": {"R": R}, "sigma_km": sig}
     for i in range(-200, 201):
-        assert abs(ba.erf(i / 50) - math.erf(i / 50)) < 2e-7, i / 50
+        assert abs(_erf(i / 50) - math.erf(i / 50)) < 2e-7, i / 50
+    cases = [(10, 20, 0), (50, 2, 0), (50, 2, 50), (50, 2, -56), (10, 5, 7), (10, 5, -7), (10, 0, 9.9), (10, None, 10.1)]
+    js = ("var window = {};\n" + ba.LIB_JS + "\nvar A = window.OccultAsteroids;\n"
+          "console.log(JSON.stringify(JSON.parse(process.argv[1]).map(function (c) { var p = A.chance({ el: { R: c[0] }, sigma_km: c[1] }, { d: c[2] }); return [p, A.pct(p)]; })));")
+    page = json.loads(subprocess.run(["node", "-e", js, json.dumps(cases)], capture_output=True, text=True, check=True).stdout)
+    for (R, sig, d), (p, shown) in zip(cases, page):
+        assert abs(p - _chance(ev(R, sig), {"d": d})) < 1e-12 and shown == _pct(p), (R, sig, d, p, shown)
+    got = {c: r for c, r in zip(cases, page)}
     # a path whose 1σ is twice its half-width: even the centre line is a 38% chance
-    assert abs(ba.chance(ev(10, 20), {"d": 0}) - math.erf(0.5 / math.sqrt(2))) < 1e-6
-    assert ba.pct(ba.chance(ev(10, 20), {"d": 0})) == "38%"
+    assert abs(got[(10, 20, 0)][0] - math.erf(0.5 / math.sqrt(2))) < 1e-6 and got[(10, 20, 0)][1] == "38%"
     # a well-determined path: all but certain inside, a coin toss on the edge, next to nothing 3σ outside it
-    assert ba.pct(ba.chance(ev(50, 2), {"d": 0})) == ">99%"
-    assert ba.pct(ba.chance(ev(50, 2), {"d": 50})) == "50%"
-    assert ba.pct(ba.chance(ev(50, 2), {"d": -56})) == "<1%"
+    assert got[(50, 2, 0)][1] == ">99%" and got[(50, 2, 50)][1] == "50%" and got[(50, 2, -56)][1] == "<1%"
     # which side of the path does not matter, and without a σ the path is taken as exact
-    assert ba.chance(ev(10, 5), {"d": 7}) == ba.chance(ev(10, 5), {"d": -7})
-    assert ba.chance(ev(10, 0), {"d": 9.9}) == 1.0 and ba.chance(ev(10, None), {"d": 10.1}) == 0.0
+    assert got[(10, 5, 7)][0] == got[(10, 5, -7)][0]
+    assert got[(10, 0, 9.9)][0] == 1.0 and got[(10, None, 10.1)][0] == 0.0
+
+
+def test_thumbnail_simplify_is_the_engines():
+    """build_asteroids.simplify is the engine's Douglas-Peucker in plain Python, so the builder needs no numpy. On real
+    paths and on a closed ring it must keep exactly the same points."""
+    from asteroid_occultations import simplify as engine
+    paths = sorted(glob.glob(os.path.join(REPO, "data", "asteroids-*.json")))
+    if not paths:
+        pytest.skip("no asteroid month files")
+    runs = [run for ev in json.load(open(paths[0]))["events"][:25] for key in ("centre", "left", "right") for run in ev["lines"].get(key, [])]
+    ring = [[math.sin(i / 7) * 3 + math.cos(i / 3), math.cos(i / 7) * 3 + math.sin(i / 5)] for i in range(200)]
+    runs.append(ring + ring[:1])
+    assert len(runs) > 50
+    for run in runs:
+        for tol in (0.01, 0.12, 0.18, 0.8):
+            assert ba.simplify(run, tol) == engine(run, tol)
 
 
 @pytest.mark.skipif(not shutil.which("node"), reason="node not installed")
