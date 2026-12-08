@@ -6,10 +6,10 @@ A feed holds what is worth an entry in someone's calendar, seen from that city:
   - the hand-picked lunar occultations (planets and bright stars). Where the city is in the event's own list the
     times are that list's (real lunar limb); elsewhere they are solved from the event's elements — the solver the
     page runs, mean limb, ±2 s — for cities in or near the event's visibility region. Kept when the Moon is up.
-  - lunar occultations of catalogue stars visible in BINOCULARS (`star_occultations.visible`) over the next
-    STAR_MONTHS months: exactly the rows the Moon & stars page lists for that city with binoculars. A cheap screen
-    on the solver's 2-minute grid picks the candidates, then `MonthModel.events` solves them exactly
-    (tests/test_feeds.py checks the screen never drops an event the full solve keeps).
+  - lunar occultations of catalogue stars visible in BINOCULARS over the next
+    STAR_MONTHS months: exactly the rows the Moon & stars page lists for that city with binoculars, because the
+    page's own script works them out (site/js/moonstars.js under node, scripts/feed_stars.js; tests/test_feeds.py
+    holds them to the engine's `MonthModel.events` + `visible`).
   - the asteroid shadows that pass over the city: `asteroid_occultations.local` from each event's elements, kept when
     the place is inside the path or within its 1-sigma margin, with the star at least AST_ALT_MIN up and the sky dark.
     About thirty a year for a place in India, half of them inside the path — the entry says which, and links the
@@ -150,41 +150,49 @@ def ics_calendar(name, tzname, events):
     return "\r\n".join(fold(x) for x in L) + "\r\n"
 
 
-# ------------------------------------------------------------------------------------------ the star screen
+# ------------------------------------------------------------------------------------------ the stars, by the page's solver
 
-def screen(model, stars, lat, lon, instrument, step=2.0):
-    """Stars that COULD pass `visible` from this place: contacts by linear interpolation on the solver's own grid,
-    judged with every threshold eased (0.3 mag, 0.2° of Moon and Sun altitude, either limb near a cusp)."""
-    from star_occultations import C_KMS, INSTRUMENTS, R_MOON_KM, visible
-    _, dark, bright = INSTRUMENTS[instrument]
-    model.observer(lat, lon)
-    grid = np.arange(-180, model.d["total_min"] + 180 + 1e-9, step)
-    UM, DIST, _, _, VOBS = model.geom_vec(grid)
-    SDM = np.degrees(np.arcsin(R_MOON_KM / DIST)) * 3600
-    half = int(round(180 / step))
-    keep = []
-    for star in stars:
-        label, vmag, u, tg = star
-        c = int(round((tg + 180) / step))
-        w = slice(max(0, c - half), min(len(grid), c + half + 1))
-        us = u[None, :] + VOBS[w] / C_KMS
-        us = us / np.linalg.norm(us, axis=1)[:, None]
-        marg = np.degrees(np.arccos(np.clip(np.sum(UM[w] * us, axis=1), -1, 1))) * 3600 - SDM[w]
-        if marg.min() > 3.0:
-            continue
-        g, neg = grid[w], marg < 0
-        cons = {}
-        for i in np.nonzero(neg[1:] != neg[:-1])[0]:
-            m = g[i] + (g[i + 1] - g[i]) * marg[i] / (marg[i] - marg[i + 1])
-            cc = dict(model.circumstances(m, u))
-            cc["moon_alt"] += 0.2
-            cc["sun_alt"] -= 0.2
-            if cc["cusp"] < 2:
-                cc["limb"] = "bright" if bright >= dark - 2.5 * max(0.0, cc["illum"] - 0.4) else "dark"
-            cons["D" if neg[i + 1] else "R"] = cc
-        if cons and visible({"vmag": vmag - 0.3, "contacts": cons}, instrument):
-            keep.append(star)
-    return keep
+def star_months(now):
+    """The month files the feeds read: from the month holding `now` less PAST_DAYS, STAR_MONTHS ahead."""
+    first = datetime(now.year, now.month, 1) - timedelta(days=PAST_DAYS)
+    yms, (y, m) = [], (first.year, first.month)
+    for _ in range(STAR_MONTHS + 1):
+        yms.append(f"{y}-{m:02d}")
+        y, m = (y + 1, 1) if m == 12 else (y, m + 1)
+    return [ym for ym in dict.fromkeys(yms) if (ROOT / "data" / f"moon-stars-{ym}.json").exists()]
+
+
+def star_events(places, yms, workers=None):
+    """Every star occultation the feeds' instrument shows from each place, solved by the page's own script under node
+    (scripts/feed_stars.js): what a reader of the month page sees is what their calendar holds, from one solver.
+    `places` are (slug, lat, lon). Returns {slug: [(ym, t0, ev)]}, ev = {label, vmag, graze, vis: {D, R}} with each
+    contact as the page computes it."""
+    import shutil
+    import subprocess
+    import tempfile
+    from build_moonstars import page_meta, solver_file
+    if not shutil.which("node"):
+        sys.exit("build_feeds: node is needed (the page's own solver works out the feeds' star occultations)")
+    files = [ROOT / "data" / f"moon-stars-{ym}.json" for ym in yms]
+    t0 = [datetime.strptime(json.loads(f.read_text())["t0"], "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc) for f in files]
+    n = max(1, min(workers or os.cpu_count() or 1, len(places)))
+    solver, meta = str(solver_file()), json.dumps(page_meta())     # written once: the processes below read it together
+    out = {}
+    with tempfile.TemporaryDirectory() as tmp:
+        runs = []
+        for i in range(n):
+            part = os.path.join(tmp, f"places-{i}.json")
+            with open(part, "w") as f:
+                json.dump([list(p) for p in places[i::n]], f)
+            runs.append(subprocess.Popen(["node", str(ROOT / "scripts" / "feed_stars.js"), solver, meta,
+                                          INSTRUMENT, part] + [str(f) for f in files], stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True))
+        for run in runs:
+            text, err = run.communicate()
+            if run.returncode:
+                sys.exit("build_feeds: the star solver failed\n" + err)
+            for slug, rows in json.loads(text).items():
+                out[slug] = [(yms[i], t0[i], {"label": label, "vmag": vmag, "graze": graze, "vis": vis}) for i, label, vmag, graze, vis in rows]
+    return out
 
 
 # ------------------------------------------------------------------------------------------ per-city work (workers)
@@ -194,7 +202,6 @@ _W = {}
 
 def _init(now_s):
     from occultation_event import _parse_t0
-    from star_occultations import INSTRUMENTS, MonthModel
     now = datetime.fromtimestamp(now_s, timezone.utc)
     seed = json.loads((ROOT / "seed.json").read_text())
     events = []
@@ -209,20 +216,6 @@ def _init(now_s):
                        "cities": {c["name"]: c for c in d["cities"]},
                        "rings": [np.asarray(r, dtype=float) for r in d["maps"]["world"]["region"]],
                        "t0": _parse_t0(d["elements"])})
-    lim = INSTRUMENTS[INSTRUMENT][1]      # the dark-limb limit: no fainter star can pass `visible` with this instrument
-    first = datetime(now.year, now.month, 1) - timedelta(days=PAST_DAYS)
-    yms = []
-    y, m = first.year, first.month
-    for _ in range(STAR_MONTHS + 1):
-        yms.append(f"{y}-{m:02d}")
-        y, m = (y + 1, 1) if m == 12 else (y, m + 1)
-    months = []
-    for ym in dict.fromkeys(yms):
-        f = ROOT / "data" / f"moon-stars-{ym}.json"
-        if f.exists():
-            d = json.loads(f.read_text())
-            months.append((ym, datetime.strptime(d["t0"], "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc), MonthModel(d),
-                           [s for s in MonthModel.star_list(d) if s[1] <= lim]))
     with open(ROOT / "catalog" / "moonband.csv", newline="") as f:          # labels are unique in the catalogue
         double = {r["label"]: r["double"] for r in csv.DictReader(f) if r["double"]}
     asteroids = []
@@ -236,7 +229,7 @@ def _init(now_s):
             asteroids.append({"ym": d["month"], "bbox": d["bbox"], "gen": gen, "t0": t0, "id": ev["id"], "el": ev["el"],
                               "sigma_km": ev["sigma_km"], "sigma_s": ev["sigma_s"], "ast": ev["asteroid"],
                               "star": ev["star"], "drop": ev["drop"], "dur": ev["dur_max_s"]})
-    _W.update(now=now, events=events, months=months, double=double, asteroids=asteroids)
+    _W.update(now=now, events=events, double=double, asteroids=asteroids)
 
 
 def merge_doubles(items, window=timedelta(hours=1)):
@@ -285,9 +278,8 @@ def _near_region(rings, lat, lon, buf=4.0):
 def _city_events(args):
     from build_moonstars import compass, short_label, sky_text
     from occultation_event import element_geometry, solve_from_elements
-    from star_occultations import visible
     from urllib.parse import quote
-    name, lat, lon, tzname, slug, aliases = args
+    name, lat, lon, tzname, slug, aliases, star_rows = args
     tz = zoneinfo.ZoneInfo(tzname) if tzname else timezone.utc
     now = _W["now"]
     cutoff = now - timedelta(days=PAST_DAYS)
@@ -341,34 +333,28 @@ def _city_events(args):
 
     verb = {"D": "disappears", "R": "reappears"}
     items = []
-    for ym, t0, model, stars in _W["months"]:
-        cands = screen(model, stars, lat, lon, INSTRUMENT)
-        if not cands:
+    for ym, t0, ev in star_rows:
+        vis = ev["vis"]
+        keys = [k for k in ("D", "R") if k in vis]
+        times = {k: t0 + timedelta(minutes=vis[k]["m"]) for k in keys}
+        if max(times.values()) < cutoff:
             continue
-        for ev in model.events(cands, lat, lon):
-            vis = visible(ev, INSTRUMENT)
-            keys = [k for k in ("D", "R") if k in vis]
-            if not keys:
-                continue
-            times = {k: t0 + timedelta(minutes=vis[k]["m"]) for k in keys}
-            if max(times.values()) < cutoff:
-                continue
-            c0 = vis[keys[0]]
-            label = short_label(ev["label"])
-            what = " and ".join(f"{verb[k]} at {hms(times[k])} at the {vis[k]['limb']} limb" for k in keys)
-            url = f"{SITE}/moon-stars-{ym}"
-            desc = (f"{label} (magnitude {ev['vmag']:.1f}) {what} {zabbr(times[keys[0]])}, seen from {name}.\n"
-                    f"The Moon is {c0['moon_alt']:.0f}° up in the {compass(c0['moon_az'])} · {sky_text(c0['sun_alt'])}. Binoculars show it.\n"
-                    + ("A graze: the star skims the Moon's edge and may flicker.\n" if ev["graze"] else "")
-                    + f"Every occultation this month, for anywhere: {url}")
-            start = times[keys[0]]
-            end = times[keys[-1]] if len(keys) == 2 else start + timedelta(minutes=2)
-            # the same star can be occulted twice in a 31-day month: the minute of the first contact keeps them apart
-            uid = hashlib.sha1(f"{ym}|{ev['label']}|{int(start.timestamp() // 60)}".encode()).hexdigest()[:12]
-            rec = {"uid": f"star-{uid}-{slug}@{HOST}", "stamp": t0, "start": start, "end": end,
-                   "summary": f"The Moon hides {label} · mag {ev['vmag']:.1f}", "description": desc, "url": url}
-            items.append({"key": _W["double"].get(ev["label"], ev["label"]), "vmag": ev["vmag"], "short": label, "rec": rec,
-                          "line": f"Its companion {label} (magnitude {ev['vmag']:.1f}) {what}."})
+        c0 = vis[keys[0]]
+        label = short_label(ev["label"])
+        what = " and ".join(f"{verb[k]} at {hms(times[k])} at the {vis[k]['limb']} limb" for k in keys)
+        url = f"{SITE}/moon-stars-{ym}"
+        desc = (f"{label} (magnitude {ev['vmag']:.1f}) {what} {zabbr(times[keys[0]])}, seen from {name}.\n"
+                f"The Moon is {c0['moon_alt']:.0f}° up in the {compass(c0['moon_az'])} · {sky_text(c0['sun_alt'])}. Binoculars show it.\n"
+                + ("A graze: the star skims the Moon's edge and may flicker.\n" if ev["graze"] else "")
+                + f"Every occultation this month, for anywhere: {url}")
+        start = times[keys[0]]
+        end = times[keys[-1]] if len(keys) == 2 else start + timedelta(minutes=2)
+        # the same star can be occulted twice in a 31-day month: the minute of the first contact keeps them apart
+        uid = hashlib.sha1(f"{ym}|{ev['label']}|{int(start.timestamp() // 60)}".encode()).hexdigest()[:12]
+        rec = {"uid": f"star-{uid}-{slug}@{HOST}", "stamp": t0, "start": start, "end": end,
+               "summary": f"The Moon hides {label} · mag {ev['vmag']:.1f}", "description": desc, "url": url}
+        items.append({"key": _W["double"].get(ev["label"], ev["label"]), "vmag": ev["vmag"], "short": label, "rec": rec,
+                      "line": f"Its companion {label} (magnitude {ev['vmag']:.1f}) {what}."})
     out += merge_doubles(items)
     out += asteroid_events(name, slug, lat, lon, hms, zabbr, cutoff)
     out.sort(key=lambda x: (x["start"], x["uid"]))
@@ -563,7 +549,8 @@ def build_all(seed, cities, workers=None):
     places = feed_cities(cities, world_rank(seed))
     slugs = city_slugs(places)
     FEED_DIR.mkdir(parents=True, exist_ok=True)
-    jobs = [(n, p["lat"], p["lon"], p["tz"], slugs[n], p["aliases"]) for n, p in places.items()]
+    stars = star_events([(slugs[n], p["lat"], p["lon"]) for n, p in places.items()], star_months(now), workers)
+    jobs = [(n, p["lat"], p["lon"], p["tz"], slugs[n], p["aliases"], stars[slugs[n]]) for n, p in places.items()]
     rows, written, total = [], 0, 0
     with ProcessPoolExecutor(max_workers=workers or os.cpu_count(), initializer=_init, initargs=(now.timestamp(),)) as ex:
         for name, slug, events in ex.map(_city_events, jobs, chunksize=4):

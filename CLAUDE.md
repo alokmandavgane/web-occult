@@ -149,14 +149,15 @@ Rules that are easy to break:
   `valid_until`, and months past that simply have no spot rows. Refresh it from Sky & Telescope / JUPOS each
   apparition, extend `valid_until`, re-run the engine. Project Pluto's 2026 table holds L2 ≈ 80° all year with no
   drift, so by late 2026 its times run ~30 min early against the JUPOS trend — don't "fix" ours to match it.
-- **Calendar feeds** (`scripts/build_feeds.py`, run by the main build, ~1 min on 12 cores): `site/ics/<city>.ics` for
+- **Calendar feeds** (`scripts/build_feeds.py`, run by the main build, ~15 s on 12 cores): `site/ics/<city>.ics` for
   every city the event pages list, merged when two names are one place (< 5 km: the India list's name, else the
   more populous), plus `site/calendar.html` (city picker, nearest city, webcal / Google / copy link, a preview parsed
   from the feed). A feed holds the hand-picked occultations the city sees (the event file's real-limb row where the
   city or an alias is listed, else `solve_from_elements` for cities in or near the world visibility region) and the
-  star occultations visible in BINOCULARS for the next 12 months. The star path screens on the solver's 2-minute
-  grid and then runs `MonthModel.events` on the survivors; `tests/test_feeds.py` fails if the screen ever drops an
-  event the full solve keeps. Asteroid shadows are in as well (`asteroid_events`, linking to `/asteroid?e=<id>` — the map, the pin and the
+  star occultations visible in BINOCULARS for the next 12 months. The stars are solved by the page's own script under
+  node (`star_events` → `scripts/feed_stars.js`, one process a core, ~6 s for every city), so a feed holds what the month
+  page shows; `tests/test_feeds.py` holds them to `MonthModel.events` + `visible`. The Python that words the entries is unchanged,
+  and the switch left all 516 feeds byte-identical. Asteroid shadows are in as well (`asteroid_events`, linking to `/asteroid?e=<id>` — the map, the pin and the
   download, not the month list): `asteroid_occultations.local` per event
   from the month files, kept when the place is inside the path or within its 1σ margin with the star ≥ `AST_ALT_MIN` up and the
   Sun ≤ `AST_SUN_MAX` — about 30 a year for an Indian city, half inside the path, and the summary says which;

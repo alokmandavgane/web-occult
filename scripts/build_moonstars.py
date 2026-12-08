@@ -423,14 +423,21 @@ def page_meta():
             "instruments": {k: list(v) for k, v in INSTRUMENTS.items()}}
 
 
+def solver_file():
+    """site/js/moonstars.js, written from SOLVER_JS: what the page loads, and what the build runs under node."""
+    js = OUT / "js" / "moonstars.js"
+    (OUT / "js").mkdir(parents=True, exist_ok=True)
+    if not js.exists() or js.read_text() != SOLVER_JS.lstrip():      # never rewritten under a process that is reading it
+        js.write_text(SOLVER_JS.lstrip())
+    return js
+
+
 def prerender(paths):
     """Each month's first view (New Delhi, the default instrument) from the page's own script under node: the night
     cards, the calendar and the count line. There is no Python copy of the renderer to keep in step."""
     if not shutil.which("node"):
         sys.exit("build_moonstars: node is needed to prerender the Moon-and-stars pages (the page's own script writes them)")
-    js = OUT / "js" / "moonstars.js"
-    js.write_text(SOLVER_JS.lstrip())
-    run = subprocess.run(["node", str(ROOT / "scripts" / "prerender_moonstars.js"), str(js), json.dumps(page_meta())] + [str(p) for p in paths],
+    run = subprocess.run(["node", str(ROOT / "scripts" / "prerender_moonstars.js"), str(solver_file()), json.dumps(page_meta())] + [str(p) for p in paths],
                          capture_output=True, text=True)
     if run.returncode:
         sys.exit("build_moonstars: prerender failed\n" + run.stderr)

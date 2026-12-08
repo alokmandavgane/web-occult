@@ -1,4 +1,4 @@
-"""Calendar feeds: the star screen never drops what the full solve keeps, and the iCalendar text is well formed.
+"""Calendar feeds: the stars the page's solver gives them are the engine's, and the iCalendar text is well formed.
 Data files only — no DE431 needed."""
 import json
 import os
@@ -97,19 +97,31 @@ def _visible_set(model, stars, lat, lon):
     return out
 
 
-@pytest.mark.parametrize("ym", MONTHS)
-def test_screen_keeps_every_visible_event(ym):
-    path = os.path.join(HERE, "..", "data", f"moon-stars-{ym}.json")
-    if not os.path.exists(path):
-        pytest.skip(f"no data for {ym}")
-    d = json.load(open(path))
-    model = MonthModel(d)
+def test_feed_stars_are_the_engines():
+    """The feeds' star occultations come from the page's own script under node (scripts/feed_stars.js). They must be
+    the engine's: for each place and month the same stars pass `visible`, with the same contacts to 0.05 s."""
+    import shutil
+    if not shutil.which("node"):
+        pytest.skip("node not installed")
+    months = [ym for ym in MONTHS if os.path.exists(os.path.join(HERE, "..", "data", f"moon-stars-{ym}.json"))]
+    assert months
+    got = build_feeds.star_events([(f"p{i}", lat, lon) for i, (lat, lon) in enumerate(PLACES)], months, workers=2)
     lim = INSTRUMENTS[build_feeds.INSTRUMENT][1]
-    stars = [s for s in MonthModel.star_list(d) if s[1] <= lim]
-    for lat, lon in PLACES:
-        full = _visible_set(model, stars, lat, lon)
-        cands = build_feeds.screen(model, stars, lat, lon, build_feeds.INSTRUMENT)
-        assert _visible_set(model, cands, lat, lon) == full, (ym, lat, lon)
+    compared = 0
+    for ym in months:
+        d = json.load(open(os.path.join(HERE, "..", "data", f"moon-stars-{ym}.json")))
+        model = MonthModel(d)
+        stars = [s for s in MonthModel.star_list(d) if s[1] <= lim]
+        for i, (lat, lon) in enumerate(PLACES):
+            mine = _visible_set(model, stars, lat, lon)
+            theirs = {ev["label"]: ev["vis"] for m, _, ev in got[f"p{i}"] if m == ym}
+            assert set(mine) == set(theirs), (ym, lat, lon)
+            for label, vis in mine.items():
+                assert set(vis) == set(theirs[label]), (ym, label)
+                for k, m in vis.items():
+                    assert abs(m - theirs[label][k]["m"]) * 60 < 0.05, (ym, label, k)
+                    compared += 1
+    assert compared >= 15
 
 
 def test_ics_is_folded_and_escaped():
@@ -155,7 +167,9 @@ def test_feed_lists_each_double_once():
     build_feeds._init(datetime(2026, 9, 14, tzinfo=timezone.utc).timestamp())
     seed = json.load(open(os.path.join(HERE, "..", "seed.json")))
     lat, lon, tz = build_feeds.collect_cities(seed)[FEED_CITY]
-    _, _, evs = build_feeds._city_events((FEED_CITY, lat, lon, tz, "x", []))
+    now = datetime(2026, 9, 14, tzinfo=timezone.utc)
+    stars = build_feeds.star_events([("x", lat, lon)], build_feeds.star_months(now))["x"]
+    _, _, evs = build_feeds._city_events((FEED_CITY, lat, lon, tz, "x", [], stars))
     uids = [e["uid"] for e in evs]
     assert len(uids) == len(set(uids))
     assert sum(" and its companion" in e["summary"] for e in evs) >= 1, "pick a city whose feed has a double"
@@ -166,7 +180,7 @@ def test_feed_keeps_only_the_half_above_the_horizon():
     build_feeds._init(datetime(2026, 9, 14, tzinfo=timezone.utc).timestamp())
     seed = json.load(open(os.path.join(HERE, "..", "seed.json")))
     lat, lon, tz = build_feeds.collect_cities(seed)["Mexico City, MX"]
-    _, _, evs = build_feeds._city_events(("Mexico City, MX", lat, lon, tz, "mexico-city-mx", []))
+    _, _, evs = build_feeds._city_events(("Mexico City, MX", lat, lon, tz, "mexico-city-mx", [], []))
     e = next(x for x in evs if x["uid"].startswith("occ-jupiter-2026-10-06-"))
     assert e["summary"] == "The Moon occults Jupiter (reappearance only)"
     assert e["start"] == datetime(2026, 10, 6, 8, 54, 35, tzinfo=timezone.utc)
