@@ -96,7 +96,7 @@ Rules that are easy to break:
   is the portal's own month dict with two cuts: stars to V 6.5 (the binocular dark-limb limit, which `visible()` never
   exceeds) and no `lib`. The app bundles them and runs its own port of `MonthModel` / `visible`, so its answers are the
   page's. They are the same for every user: never add a place to the request. `tests/test_app_feed.py` holds every
-  month the portal also publishes to the portal's numbers. Months past 2028 exist only here; `app_feed.py check
+  month the portal also publishes to the portal's numbers. Months past 2029 exist only here; `app_feed.py check
   <ym>` runs one against Skyfield (2031-06: 0.21 s, 2036-11: 0.32 s). Earth's rotation that far ahead is a forecast
   of ΔT, so they are rebuilt once a year: the site build prints a NOTE when they are over 14 months old (`stale`), and
   README.md "The app's month files" has the steps, the copy into Nightkit included. `v1` is a public address the shipped app reads: a format change is a `v2` beside it.

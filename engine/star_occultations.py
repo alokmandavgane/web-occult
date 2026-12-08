@@ -18,7 +18,7 @@ hipparcos2_dec31_hp9.8.csv (Gaia archive public.hipparcos_newreduction), bsc5_ca
 Usage (repo root):
   .venv/bin/python engine/star_occultations.py catalog
   .venv/bin/python engine/star_occultations.py month 2026-10 [--validate]
-  .venv/bin/python engine/star_occultations.py range 2026-09 2028-12
+  .venv/bin/python engine/star_occultations.py range 2026-09 2029-12
 """
 
 import argparse

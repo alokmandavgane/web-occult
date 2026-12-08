@@ -168,11 +168,20 @@ def _seen_in_the_dark(model, planet, step_lat=5, step_lon=7.5):
     return places
 
 
+# A pass the geometry allows but nobody would go out for. Each needs its reason; the test fails when one goes stale.
+NOT_WORTH_A_PAGE = {
+    ("Mercury", "2029-09-09"): "V 2.5 beside a 1% Moon at most 7 degrees up in twilight, Southern Ocean south of Australia only",
+}
+# Telescope planets: the event pages do not do them (engine/occultation_event.py has no such target). The month
+# pages list their passes for the reader's place.
+MONTH_PAGES_ONLY = ("Uranus", "Neptune")
+
+
 def test_no_watchable_planet_pass_is_missing_from_the_hand_picked_list():
     """The home page, the event pages and the calendar feeds list planets from seed.json alone. The month
     files find every pass with no hand-picking, so they say when the list has a gap: a pass someone can watch
     in a dark sky that seed.json lacks fails here. (December 2026: the passes it lacks are within 12 degrees
-    of the Sun, or seen only from the Southern Ocean in daylight.)"""
+    of the Sun, or seen only from the Southern Ocean in daylight.) Uranus and Neptune are not the list's to hold."""
     import datetime as dt
     import sys
     sys.path.insert(0, os.path.join(REPO, "engine"))
@@ -182,6 +191,7 @@ def test_no_watchable_planet_pass_is_missing_from_the_hand_picked_list():
     listed = lambda name, day: any((name.lower(), day + dt.timedelta(days=k)) in picked for k in (-1, 0, 1))
     first = min(day for _, day in picked)                   # the list starts there: earlier passes are not gaps
     passes = unlisted = control = 0
+    excused = set()
     for path in sorted(glob.glob(os.path.join(REPO, "data", "moon-stars-*.json"))):
         d = json.load(open(path))
         model = None
@@ -194,12 +204,19 @@ def test_no_watchable_planet_pass_is_missing_from_the_hand_picked_list():
                 if control == 0 and p[0] in ("Mars", "Jupiter", "Saturn"):          # the rule is not vacuous
                     control = len(_seen_in_the_dark(MonthModel(d), p, 10, 15))
                 continue
+            if p[0] in MONTH_PAGES_ONLY:
+                continue
             unlisted += 1
             model = model or MonthModel(d)
             places = _seen_in_the_dark(model, p)
+            if (p[0], f"{when:%Y-%m-%d}") in NOT_WORTH_A_PAGE:
+                assert places, f"{p[0]} {when:%Y-%m-%d} needs no excuse any more: take it out of NOT_WORTH_A_PAGE"
+                excused.add((p[0], f"{when:%Y-%m-%d}"))
+                continue
             assert not places, (f"{p[0]} {when:%Y-%m-%d %H:%M} UT can be watched in a dark sky "
                                 f"but is not in seed.json", places[:8])
     assert passes >= 25 and unlisted >= 5 and control > 0, (passes, unlisted, control)
+    assert excused == set(NOT_WORTH_A_PAGE), set(NOT_WORTH_A_PAGE) - excused
 
 
 @needs_de431

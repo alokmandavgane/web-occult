@@ -83,7 +83,7 @@ python3.11 -m venv .venv && .venv/bin/pip install -r requirements.txt
 .venv/bin/python engine/occultation_event.py venus-2026-09-14   # one
 .venv/bin/python engine/occultation_event.py --scan 2026-09-11 2030-01-01 --seed   # candidates
 .venv/bin/python engine/satellite_events.py 2027 --planet saturn --config
-.venv/bin/python engine/star_occultations.py range 2026-09 2028-12        # ~4 s a month
+.venv/bin/python engine/star_occultations.py range 2026-09 2029-12        # ~4 s a month
 .venv/bin/python engine/asteroid_occultations.py orbits                   # refresh the JPL orbits (then re-run the months)
 .venv/bin/python engine/asteroid_occultations.py range 2026-09 2027-08    # needs the Gaia G 12.5 file (`stars`)
 .venv/bin/python -m pytest tests
